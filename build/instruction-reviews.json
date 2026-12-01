@@ -1213,8 +1213,8 @@
             "evidence": "Steps 1–10, Agent details and Definition of done. Step 2 records actor, date, action, observed outcome and a timecode or artifact."
           },
           "links": {
-            "state": "unknown",
-            "reason": "Public teaching targets and dashboard task references were checked. The GitHub HTML view for the opening standard returned 503 on this reader. Its maintained source was readable through the GitHub contents API and public raw URL. The ordinary link remains open for readback.",
+            "state": "pass",
+            "reason": "The teaching pages and registered task references supported the named steps. The opening-standard link initially returned 503. Its ordinary GitHub page and the pinned revision returned 200 on retry, and the source matched the maintained file.",
             "evidence": "Maintained opening standard, Step 7 and definitive article guide. The released task registry contained the referenced task slugs, and this candidate’s query and fragment opened its exact guide."
           },
           "evidence": {
