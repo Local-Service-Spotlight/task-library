@@ -35,6 +35,12 @@ Your best post is less useful if no one can find it. This guide helps you link e
 7. Refresh the report after the edits and open the changed canonical pages as a visitor. Confirm the intended body links, final targets and fragments. A plugin’s count from yesterday does not verify today’s links.
 8. Save the inspected denominator, relevant link additions, remaining orphans, unknown pages and next owners. Report coverage separately from findings; do not promise rankings or traffic from link counts.
 
+### Follow the link as a reader
+
+Open the source page and follow its link. A link to a directory can land at the top of a long page. If the reader must scroll to a named card and open a case or PDF, record both steps. If the destination links back, record whether it reaches the same story or the subject’s home.
+
+Check the visible page when the crawl misses a name. People and projects can appear in cards, table rows or a second content block. On a contact or resources page, a link can lead to a specific account of the work. A repeated footer credit can look like article text in the HTML. Check its placement on the rendered page before counting it as an editorial link. Record how many published pages you actually checked.
+
 ## Definition of done (QA checklist)
 
 - [ ] The published inventory and crawl are reconciled, with scope, date and missing coverage stated.
