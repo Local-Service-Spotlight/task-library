@@ -3702,15 +3702,39 @@
       }
     },
     "publish-seo-tree-site-directory": {
-      "source_sha256": "68e26a43dc6b4549ddbdc2e83b8292edff8221bd771689fcc7b3eaf20a86d1e3",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "96f2fef804356e1ce58645ddd61b8d25f0bd79206bc4bd53009c5491d7ea2faf",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "da13df6027ef6a6b9e72892758905472e41d356925c4b444235de25ff66b894a",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex, independent instruction and reader review",
+      "scope": "Written instructions, their public source links, mobile and desktop views of the built guide, and its first-run prompt download. Contributor status, article certification and real executions have separate evidence.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening explains how a linked map helps readers find their next page. Its third sentence names the first two inputs and links the maintained guide for the checked page list.",
+            "evidence": "“Help readers see what your site covers and where to go next. This guide builds a linked map of your real pages and proof. Start with your checked page list and the home page that names the person or business.” Estimated Flesch–Kincaid grade 2.9 across 40 words in three sentences. The four-step visual, from checked hierarchy to public directory, was visible on the first 390 × 844 and 1280 × 800 screens."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "A site editor can start from the verified hierarchy, identify the existing directory owner and route, test readers’ paths and record anything still missing. The guide distinguishes access, first-run verification and optional scheduling.",
+            "evidence": "“Start when” and “Inputs” define the trigger and authorized source. Steps 1–7 cover selection, visual and text construction, destination checks, release and readback. “Check a service-area directory” separates links in the main list from those reachable only in the menu or footer. The QA checklist requires a verified guide or a reason it is missing for each town."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The prerequisite, maintained methods and receiving tasks lead to material that teaches the work named in each link. The Asset Tracker is linked at the point where the worker records each result.",
+            "evidence": "Checked the 16 distinct destinations. The prerequisite opened “Map content hierarchically (root → trunk → branches → leaves)”. The handoff links opened “Fit every new piece into the tree structure” and “Build a Money Tree site diagram”. The SEO Tree site directory, Article Guidelines, Asset Tracker and Google’s structured data introduction opened with the expected subject."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The instructions distinguish links to real guides from card counts, local service coverage from a physical office, and a project account from a template. They require permission for a work example and identify the limits of the teaching example.",
+            "evidence": "“For a local work example, record who did the job, where it took place and which account or photo the owner has cleared for that site.” The example is marked “Fictional teaching example.” The final section preserves the real-run evidence gap and the contributor’s needs-work status."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The editor saves the checked map, release evidence and open repairs. The next placement task consumes the accepted directory. The Money Tree task receives offer branches for measurement, and the site owner gets the release receipt.",
+            "evidence": "“Publish through the existing authorized source rail and verify the ordinary anonymous URL” in step 7. “Handoff and Content Factory context” places this work in Post. “Record the real execution” keeps retries and failures with the same execution ID, starting revision and next owner."
+          }
+        }
       }
     },
     "remove-duplicate-thin-pages": {

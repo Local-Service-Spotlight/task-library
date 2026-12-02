@@ -9,7 +9,7 @@ status: needs-work
 
 # Publish an SEO Tree site directory
 
-Help readers see what your site covers and where to go next. This guide builds a linked map of your real pages and proof. Start with your checked page list and the home page that names the person or business.
+Help readers see what your site covers and where to go next. This guide builds a linked map of your real pages and proof. Start with [your checked page list](https://local-service-spotlight.github.io/task-library/?task=map-content-hierarchically-root-trunk-branches-leaves#task-map-content-hierarchically-root-trunk-branches-leaves) and the home page that names the person or business.
 
 **The path:** Checked hierarchy → Clickable map + text list → Source and visual checks → Public directory
 
@@ -31,12 +31,19 @@ Help readers see what your site covers and where to go next. This guide builds a
 6. Check every node’s destination, the text/visual agreement, public-safe source facts and the rendered page. Unknown destinations stay held or clearly labeled. Search-friendly markup can clarify visible facts but does not guarantee indexing, rankings or a search feature. Keep client metrics and private evidence out of public hidden data as well as visible copy.
 7. Publish through the existing authorized source rail and verify the ordinary anonymous URL at the current required sizes. Save the source revision, date, checked links and remaining gaps. Use the directory for future page-placement decisions and send measured offer-link questions to the Money Tree task.
 
+### Check a service-area directory
+
+Start with the towns the business confirms it serves. Open each town link from the main list as a signed-out visitor. Record the town, the final URL and the canonical URL in the [Asset Tracker](https://blitzmetrics.com/the-asset-tracker/) or its linked worklist. Two cards can open the same guide, and a card can send a reader straight back to the directory. Count distinct town guides reached from the main list. Record any others found only in the menu or footer.
+
+On each guide, follow the link back to the directory and check what its label promises. Compare any advertised total with the verified town list. A service area and a physical branch are different facts. For a local work example, record who did the job, where it took place and which account or photo the owner has cleared for that site. If only the town name changes between guides, record the missing local evidence.
+
 ## Definition of done (QA checklist)
 
 Quality assurance (QA) means checking the actual result against its agreed requirements. Follow the [Article Guidelines](https://localservicespotlight.com/article-guidelines/).
 
 - [ ] The directory preserves its real source and route and represents the scoped published structure honestly.
 - [ ] Clickable visual, text outline and actual destinations match, with meaningful first-screen content.
+- [ ] For a service-area directory, each town in scope has a verified guide or a recorded reason it is missing. The main list, menu and footer counts identify where readers can reach each distinct guide. Return links, count labels and any local job claims have been checked.
 - [ ] Proof types and public/private boundaries remain truthful; normal public readback is recorded.
 - [ ] The exact output, source revision, reviewer evidence and remaining owner action are saved.
 - [ ] For any reader-facing output, the short grade-five opening states the reader’s useful outcome and supporting method or proof. The body delivers that promise; a useful authentic visual appears in the first screen. Retain exact text and quoted reviewer evidence.
