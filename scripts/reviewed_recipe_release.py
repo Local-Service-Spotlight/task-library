@@ -106,9 +106,7 @@ def check_first_publication(directory, read_public):
         return {'status': 'other editorial revision'}
     wanted = reference['reviewedRecipes']
     previous = recipe_hashes(json.loads(read_public('data.json')), wanted)
-    if previous == wanted:
-        return {'status': 'reviewed recipes already published'}
-    if previous != reference['previousRecipes']:
+    if previous != wanted and previous != reference['previousRecipes']:
         raise ValueError('Public recipes differ from both reviewed states; review the current release')
     generated = json.loads((Path(directory) / 'data.json').read_bytes())
     if recipe_hashes(generated, wanted) != wanted:
@@ -125,5 +123,5 @@ def check_first_publication(directory, read_public):
             live_svg[f'{name}#inline-svg-{index}'] = digest(source)
     if live_svg != svg:
         raise ValueError('Referenced visual sources differ from the public preimage')
-    return {'status': 'reviewed first publication', 'nativeFiles': len(files),
+    return {'status': 'reviewed recipe release', 'nativeFiles': len(files),
             'generatedContentSha256': digest(json_bytes(files)), 'retainedVisuals': svg}

@@ -139,9 +139,15 @@ def main():
     args = parser.parse_args()
     if args.check_reviewed_recipes and not args.dashboard_dir:
         parser.error('--check-reviewed-recipes requires a local --dashboard-dir')
-    native_build = (os.environ.get('GITHUB_ACTIONS') == 'true' and
-                    os.environ.get('GITHUB_REPOSITORY', '').lower() == 'local-service-spotlight/task-library' and
-                    os.environ.get('GITHUB_WORKFLOW') == 'Build & deploy Task Library')
+    # The first release passed on main. Verify this retirement push once, then
+    # leave later daily and unrelated builds on their normal offline archive check.
+    native_build = False
+    if (os.environ.get('GITHUB_ACTIONS') == 'true' and
+            os.environ.get('GITHUB_REPOSITORY', '').lower() == 'local-service-spotlight/task-library' and
+            os.environ.get('GITHUB_WORKFLOW') == 'Build & deploy Task Library' and
+            os.environ.get('GITHUB_EVENT_NAME') == 'push'):
+        event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_bytes())
+        native_build = event.get('before') == 'd4f2c6e1e468bfecb4e627666c1030ec4ce4a93f'
     if args.retries < 1:
         parser.error('--retries must be at least 1')
 

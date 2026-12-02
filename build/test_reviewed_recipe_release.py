@@ -52,10 +52,11 @@ class FirstRecipePublication(unittest.TestCase):
                          'index.html': (directory / 'index.html').read_bytes()}
             with patch.object(release, 'REFERENCE', reference):
                 result = release.check_first_publication(directory, responses.__getitem__)
-                self.assertEqual(result['status'], 'reviewed first publication')
+                self.assertEqual(result['status'], 'reviewed recipe release')
                 responses['index.html'] = b'<h1>Guide</h1><svg><circle r="3"/></svg>'
                 with self.assertRaisesRegex(ValueError, 'public preimage'):
                     release.check_first_publication(directory, responses.__getitem__)
                 responses['data.json'] = release.json_bytes(reviewed)
+                responses['index.html'] = (directory / 'index.html').read_bytes()
                 self.assertEqual(release.check_first_publication(directory, responses.__getitem__)['status'],
-                                 'reviewed recipes already published')
+                                 'reviewed recipe release')
