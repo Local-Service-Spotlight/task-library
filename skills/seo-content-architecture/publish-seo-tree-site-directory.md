@@ -56,6 +56,7 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 - [ ] The directory preserves its real source and route and represents the scoped published structure honestly.
 - [ ] Clickable visual, text outline and actual destinations match, with meaningful first-screen content.
 - [ ] For a service-area directory, each town in scope has a verified guide or a recorded reason it is missing. The main list, menu and footer counts identify where readers can reach each distinct guide. Return links, count labels and any local job claims have been checked.
+- [ ] On each town or service page, compare service names, prices and eligibility rules in cards, visible FAQs and structured answers with the business’s current service or pricing page. Label planning ranges as such. If a link promises a quote, check that it opens the business’s current quote request. On copies, correct outdated provider IDs and offer links using the business’s official pages.
 - [ ] Proof types and public/private boundaries remain truthful; normal public readback is recorded.
 - [ ] The exact output, source revision, reviewer evidence and remaining owner action are saved.
 - [ ] For any reader-facing output, the short grade-five opening states the reader’s useful outcome and supporting method or proof. The body delivers that promise; a useful authentic visual appears in the first screen. Retain exact text and quoted reviewer evidence.
