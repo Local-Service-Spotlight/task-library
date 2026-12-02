@@ -3702,37 +3702,37 @@
       }
     },
     "publish-seo-tree-site-directory": {
-      "source_sha256": "375555d532267750601f1e49076cfb51830a79a744bbf3bec8dcf7706a3b9fad",
+      "source_sha256": "b9294a884d2541559da9df311a0ebd3fe9c26da52b4213677d2383e378bda6f0",
       "reviewed_at": "2026-12-02",
       "reviewer": "Home Codex, independent written-instruction and reader review",
-      "scope": "Exact written source, real destinations, two rendered openings and photo sections, and both saved prompts. Protected publishing, live verification and executions are separate.",
+      "scope": "Exact directory guide, its cited destinations, first screens, new checklist item and saved downloads at two widths. Protected publication and field execution have separate records.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "The opening explains what a reader can find and what the worker needs to start. The title and four visible stages fit the first screen at both tested widths.",
-            "evidence": "I opened the 390 × 844 and 1280 × 800 first screens and the written guide. The reader sees the checked hierarchy, clickable map and text list, verification and public directory."
+            "reason": "The opening says what the map lets a reader find and gives the worker a concrete starting point.",
+            "evidence": "The guide begins “Help readers see what your site covers and where to go next.” It then ties the map to the checked page list and the person’s or business’s home. I read the three sentences and viewed the four visible stages at 390 × 844 and 1280 × 800. A manual Flesch–Kincaid Grade Level check yielded about 2.9 (40 words, 45 syllables and three sentences)."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The steps run from a checked page list through publishing and signed-out verification. Each town check specifies an observation that a worker can repeat.",
-            "evidence": "The check for location names substituted into the same copy is preserved. The new photo section groups different crops and file formats, labels unknown locations, and asks for the actual job source and permission."
+            "reason": "The worker can compare a repeated claim on a real service card, in the visible FAQ and in the structured answer with the same business’s maintained service or pricing page.",
+            "evidence": "I compared the full old and new guides. One acceptance checkbox was inserted. It distinguishes planning ranges, checks the actual destination for a link promising a quote, and calls for correcting an outdated provider ID or offer link on a copy. Existing prerequisites, private tracking, builder protection and the authorized publishing step remain visible."
           },
           "links": {
             "state": "pass",
-            "reason": "The input guide, tracker, inspection documentation and receiving tasks match their labels.",
-            "evidence": "I reconciled 19 link placements against 17 distinct reached destinations. The 17 destinations returned HTTP 200. Task titles and public documentation support the hierarchy, URL inspection, future page placement and offer-link handoffs."
+            "reason": "Each named prerequisite, primary reference and receiving task leads to the matching resource.",
+            "evidence": "I counted all 21 Markdown link occurrences, 19 distinct label-and-URL pairs and 17 distinct URLs. All 17 current destinations returned 200. I checked the recorded titles, including the hierarchy prerequisite, Asset Tracker, page-placement guide, Money Tree and Google’s structured-data reference. Article Guidelines appears three times with the same label."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The instructions keep pictures, first-person records and reader demand distinct. A shared image does not attribute a job to a town.",
-            "evidence": "The example caption identifies a company gallery picture with an unverified local job. Won jobs and search impressions each need a source and date range in the private tracker. The resulting public wording includes no customer, personal or financial detail. The contributor status remains needs-work."
+            "reason": "The item uses observable facts from the business’s own pages and preserves the difference between an indicative range and an offer for a particular job.",
+            "evidence": "I compared the new item with the signed private source reviews for the actual service-name, identity and price discrepancies. The public item gives no client name, rate, private detail, financial outcome or ranking claim. The existing teaching example is identified as fictional. The checkbox and public-proof notes were legible at both checked widths and the modal fit the viewport."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The publisher receives the confirmed hierarchy, discrepancies, owner preference and verification result. The approved directory flows to the page-placement task and relevant offer links flow to Money Tree.",
-            "evidence": "The two saved first-run prompts each include the new photo steps, the existing location-copy check and the downstream handoff. Their 14,874 bytes match exactly at SHA-256 1d9bcf88d997ff53e8a03a72a484a76b8b18783ed97d84d7fda6d30447a1a6f4."
+            "reason": "The directory and remaining discrepancies go to the existing publisher and page-placement tasks, and measured offer questions go to the Money Tree task.",
+            "evidence": "Both saved first-run prompts contain the exact generated guide and the new item once. The downloads are identical (15,278 bytes, SHA-256 ecae581f39d3d33fab3946b5465340dbfa7ff8f330d971c160eb78f0583405aa). Both scripts-off archives passed ZIP integrity and contained the same source guide with its generated library context. The contributor’s needs-work status and real-execution requirements are unchanged."
           }
         }
       }
