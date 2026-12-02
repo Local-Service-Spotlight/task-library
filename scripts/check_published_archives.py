@@ -4,6 +4,7 @@
 import argparse
 from io import BytesIO
 import json
+import os
 from pathlib import Path, PurePosixPath
 import sys
 import time
@@ -106,7 +107,7 @@ def local_reader(directory):
     return read
 
 
-def http_reader(base_url, timeout):
+def http_reader(base_url, timeout, require_requested_url=False):
     base = base_url.rstrip('/') + '/'
 
     def read(relative):
@@ -116,6 +117,8 @@ def http_reader(base_url, timeout):
             'Cache-Control': 'no-cache',
         })
         with urlopen(request, timeout=timeout) as response:
+            if require_requested_url and response.geturl() != url:
+                raise ValueError(f'Public reference redirected: {url}')
             if response.status != 200:
                 raise ValueError(f'{url}: HTTP {response.status}')
             return response.read()
@@ -131,7 +134,14 @@ def main():
     parser.add_argument('--retries', type=int, default=1)
     parser.add_argument('--retry-delay', type=float, default=5)
     parser.add_argument('--timeout', type=float, default=30)
+    parser.add_argument('--check-reviewed-recipes', action='store_true',
+                        help='Check this specific recipe release against its reviewed and public inputs')
     args = parser.parse_args()
+    if args.check_reviewed_recipes and not args.dashboard_dir:
+        parser.error('--check-reviewed-recipes requires a local --dashboard-dir')
+    native_build = (os.environ.get('GITHUB_ACTIONS') == 'true' and
+                    os.environ.get('GITHUB_REPOSITORY', '').lower() == 'local-service-spotlight/task-library' and
+                    os.environ.get('GITHUB_WORKFLOW') == 'Build & deploy Task Library')
     if args.retries < 1:
         parser.error('--retries must be at least 1')
 
@@ -140,6 +150,10 @@ def main():
     for attempt in range(1, args.retries + 1):
         try:
             result = validate(reader)
+            if args.dashboard_dir and (args.check_reviewed_recipes or native_build):
+                from reviewed_recipe_release import check_first_publication, PUBLIC_BASE
+                result['reviewedRelease'] = check_first_publication(
+                    args.dashboard_dir, http_reader(PUBLIC_BASE, args.timeout, require_requested_url=True))
             print(json.dumps({'status': 'pass', **result}, sort_keys=True))
             return 0
         except Exception as exc:
