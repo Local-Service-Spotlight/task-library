@@ -35,7 +35,13 @@ Help readers see what your site covers and where to go next. This guide builds a
 
 Start with the towns the business confirms it serves. Open each town link from the main list as a signed-out visitor. Record the town, the final URL and the canonical URL in the [Asset Tracker](https://blitzmetrics.com/the-asset-tracker/) or its linked worklist. Two cards can open the same guide, and a card can send a reader straight back to the directory. Count distinct town guides reached from the main list. Record any others found only in the menu or footer.
 
-On each guide, follow the link back to the directory and check what its label promises. Compare any advertised total with the verified town list. A service area and a physical branch are different facts. For a local work example, record who did the job, where it took place and which account or photo the owner has cleared for that site. If only the town name changes between guides, record the missing local evidence.
+On each guide, follow the link back to the directory and check what its label promises. Compare any advertised total with the verified town list. A service area and a physical branch are different facts. If only the town name changes between guides, record the missing local evidence.
+
+### Check job photos by town
+
+Compare the pictures shown on the town pages. The same photo can appear in different crops, sizes or file formats. Group those copies together and label each use in the tracker. If the image comes from the company gallery and its town is unverified, write “Company gallery photo. Local project photo unverified.” To document a local job, link a public photo or firsthand account that identifies who did the work and where. Check the owner's permission for that use. A local account can document a job even when the page still shows a shared photo.
+
+Choose where to gather local proof next. Compare jobs the company actually won in each town over a stated period with dated search evidence for that town, such as impressions for queries naming it. Record the source and date range for each in the private tracker. Mark missing figures unknown. Search interest helps set priorities. It cannot establish where a job took place.
 
 ### Check copies on another domain
 

@@ -3702,37 +3702,37 @@
       }
     },
     "publish-seo-tree-site-directory": {
-      "source_sha256": "c85363d08e833ad3ec0221cc429be38e8e014d35faa6557880e7edd8d670b9bc",
+      "source_sha256": "375555d532267750601f1e49076cfb51830a79a744bbf3bec8dcf7706a3b9fad",
       "reviewed_at": "2026-12-02",
       "reviewer": "Home Codex, independent written-instruction and reader review",
-      "scope": "Full written directory guide, its source destinations, mobile and desktop views of the built candidate, and the saved first-run text. Public release, protected package verification, completed executions and article certification have separate evidence.",
+      "scope": "Exact written source, real destinations, two rendered openings and photo sections, and both saved prompts. Protected publishing, live verification and executions are separate.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "The opening tells the reader what the directory will help them find and names the two inputs needed to start. The title and four-step map fit the first screen on mobile and desktop.",
-            "evidence": "The guide starts “Help readers see what your site covers and where to go next.” It asks for the checked page list and the home page naming the subject. I inspected the opening at 390 × 844 and 1280 × 800. The four labels run from checked hierarchy to public directory."
+            "reason": "The opening explains what a reader can find and what the worker needs to start. The title and four visible stages fit the first screen at both tested widths.",
+            "evidence": "I opened the 390 × 844 and 1280 × 800 first screens and the written guide. The reader sees the checked hierarchy, clickable map and text list, verification and public directory."
           },
           "recipe": {
             "state": "pass",
-            "reason": "A worker can follow an existing directory from its source through construction, checks and release. The treatment of pages on another domain begins by comparing their main content and applies the owner’s preference only to equivalent pages.",
-            "evidence": "Steps 1–7 specify the inputs, scope, visual and text outputs, keyboard links, signed-out checks and release record. The subsection “Check copies on another domain” distinguishes declared canonicals, sitemaps and indexing directives from the indexed URL Inspection report. It says to keep a live builder input usable. I read the subsection in both rendered views and the saved first-run text."
+            "reason": "The steps run from a checked page list through publishing and signed-out verification. Each town check specifies an observation that a worker can repeat.",
+            "evidence": "The check for location names substituted into the same copy is preserved. The new photo section groups different crops and file formats, labels unknown locations, and asks for the actual job source and permission."
           },
           "links": {
             "state": "pass",
-            "reason": "The prerequisite, methods and receiving tasks describe the work each link promises. The link for inspecting what Google selected opens the official documentation.",
-            "evidence": "All 17 distinct written-guide destinations returned HTTP 200. I checked the titles of the hierarchy, future-placement and Money Tree tasks, the Asset Tracker and the official URL Inspection guide. Google’s documentation distinguishes the indexed result from the live test."
+            "reason": "The input guide, tracker, inspection documentation and receiving tasks match their labels.",
+            "evidence": "I reconciled 19 link placements against 17 distinct reached destinations. The 17 destinations returned HTTP 200. Task titles and public documentation support the hierarchy, URL inspection, future page placement and offer-link handoffs."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The recipe asks for observable destinations, proof the owner has cleared and an explicit unknown when a fact cannot be verified. It does not treat a declared canonical as proof that Google chose it.",
-            "evidence": "The text says “Mark missing inspection results unknown.” It also distinguishes served towns from branch offices and labels the fictional example. The original needs-work status remains visible. Both saved downloads contained the exact rendered guide and matched at 14,048 bytes."
+            "reason": "The instructions keep pictures, first-person records and reader demand distinct. A shared image does not attribute a job to a town.",
+            "evidence": "The example caption identifies a company gallery picture with an unverified local job. Won jobs and search impressions each need a source and date range in the private tracker. The resulting public wording includes no customer, personal or financial detail. The contributor status remains needs-work."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The publisher receives explicit pairs, the intended canonical and conflicting signals. The guide identifies what to retest after a change and who uses the approved directory next.",
-            "evidence": "The final mirror paragraph calls for reopening both pages and checking the builder still reads its source. Step 7 assigns public readback. The placement task receives the accepted map, Money Tree receives the offer branches and the site owner receives the dated release receipt. Each execution keeps its original ID."
+            "reason": "The publisher receives the confirmed hierarchy, discrepancies, owner preference and verification result. The approved directory flows to the page-placement task and relevant offer links flow to Money Tree.",
+            "evidence": "The two saved first-run prompts each include the new photo steps, the existing location-copy check and the downstream handoff. Their 14,874 bytes match exactly at SHA-256 1d9bcf88d997ff53e8a03a72a484a76b8b18783ed97d84d7fda6d30447a1a6f4."
           }
         }
       }
