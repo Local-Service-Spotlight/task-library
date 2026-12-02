@@ -37,6 +37,12 @@ Start with the towns the business confirms it serves. Open each town link from t
 
 On each guide, follow the link back to the directory and check what its label promises. Compare any advertised total with the verified town list. A service area and a physical branch are different facts. For a local work example, record who did the job, where it took place and which account or photo the owner has cleared for that site. If only the town name changes between guides, record the missing local evidence.
 
+### Check copies on another domain
+
+If another domain mirrors part of the directory, open each known pair of pages and compare the main content. For equivalent pages, record which URL the owner wants shown in search. On each domain, check the final URL, the declared canonical, sitemap inclusion, crawl access in `robots.txt`, and any `noindex` in the page or response headers. Use the indexed result in [Google’s URL Inspection tool](https://support.google.com/webmasters/answer/9012289) to record the last crawl and Google-selected canonical where available. Mark missing inspection results unknown.
+
+If the builder reads a live source page, keep that input usable. Give the authorized publisher the affected URL pairs, the expected canonical and any conflicting signals. After an approved change, reopen both pages and verify the builder can still read the content it needs.
+
 ## Definition of done (QA checklist)
 
 Quality assurance (QA) means checking the actual result against its agreed requirements. Follow the [Article Guidelines](https://localservicespotlight.com/article-guidelines/).
