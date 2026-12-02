@@ -139,15 +139,17 @@ def main():
     args = parser.parse_args()
     if args.check_reviewed_recipes and not args.dashboard_dir:
         parser.error('--check-reviewed-recipes requires a local --dashboard-dir')
-    # The first release passed on main. Verify this retirement push once, then
-    # leave later daily and unrelated builds on their normal offline archive check.
+    # Only the push from the reviewed main revision uses the public preimage check.
+    # Later daily builds continue to use their normal archive validation.
     native_build = False
     if (os.environ.get('GITHUB_ACTIONS') == 'true' and
             os.environ.get('GITHUB_REPOSITORY', '').lower() == 'local-service-spotlight/task-library' and
             os.environ.get('GITHUB_WORKFLOW') == 'Build & deploy Task Library' and
             os.environ.get('GITHUB_EVENT_NAME') == 'push'):
         event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_bytes())
-        native_build = event.get('before') == 'd4f2c6e1e468bfecb4e627666c1030ec4ce4a93f'
+        from reviewed_recipe_release import REFERENCE
+        previous_main = json.loads(REFERENCE.read_bytes())['firstPublicationFrom']
+        native_build = event.get('before') == previous_main
     if args.retries < 1:
         parser.error('--retries must be at least 1')
 
@@ -160,6 +162,8 @@ def main():
                 from reviewed_recipe_release import check_first_publication, PUBLIC_BASE
                 result['reviewedRelease'] = check_first_publication(
                     args.dashboard_dir, http_reader(PUBLIC_BASE, args.timeout, require_requested_url=True))
+                if native_build and result['reviewedRelease']['status'] != 'reviewed recipe release':
+                    raise ValueError('Editorial sources differ from the reviewed transition')
             print(json.dumps({'status': 'pass', **result}, sort_keys=True))
             return 0
         except Exception as exc:

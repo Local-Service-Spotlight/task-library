@@ -1,4 +1,4 @@
-"""Compare the first publication of the two reviewed recipes with the native reference build."""
+"""Compare a reviewed recipe release with its public preimage and reference build."""
 from datetime import datetime
 from hashlib import sha256
 from io import BytesIO
