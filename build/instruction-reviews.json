@@ -3810,45 +3810,39 @@
       }
     },
     "step-1-inventory-content-and-establish-gct-per-page": {
-      "source_sha256": "c4e5716f22deff21d3430005a3813a3d4d9436747e97aee5f892a8c528e911ee",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Exact written instructions only; article, setup and accepted results remain separate. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/inventory-guide-2026-10-02.md Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "d14f7327e72f8bd8f849052b25d7ec2e30b09f5f37a4f2e234e9cea87b8d19da",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex, independent written-instruction and reader review",
+      "scope": "Exact written source, public destination records, four local rendered views, two saved prompts and both scripts-off source downloads. Production release, actual execution and client outcomes require separate evidence.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "Exact opening quoted: page list, missing-page value and explained owned internal-linking connection; final body supplies the promised method.",
-            "evidence": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/inventory-guide-2026-10-02.md"
+            "reason": "The first three sentences give the action, the reason to take it and its place in the maintained internal-linking process. The four-step opening diagram is legible at both widths.",
+            "evidence": "“Make one list of your live pages before you change their links. This helps you spot missing pages and see who each page helps.” The next sentence connects that list to the next page a reader needs. Approximate Flesch–Kincaid grade 4.4 for these three sentences (41 words, 51 syllables, splitting the hyphenated term). I read both opening captures at 390 × 844 and 1280 × 800."
           },
           "recipe": {
             "state": "pass",
-            "reason": "Trigger, source inputs, count/disposition reconciliation, identity checks, ordered steps and measurable partial/done boundary.",
-            "evidence": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/inventory-guide-2026-10-02.md"
+            "reason": "A worker starts from the dated inventory, exports, sitemap and crawl, reconciles each difference, and assigns an owner and next action before handing off. The guide treats access, installation and any scheduled job separately.",
+            "evidence": "“Check previous addresses” requires the exact sourced old address, a signed-out status check, the redirect destination and status, then a separate check of the replacement’s canonical and content. It calls for another visit after an approved change. The new section is readable in both rendered views with no horizontal overflow."
           },
           "links": {
             "state": "pass",
-            "reason": "Owned parent, GCT, Content Factory and installation bodies read; Step2/3 source inputs read and reciprocal links checked;16 destinations200.",
-            "evidence": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/inventory-guide-2026-10-02.md"
+            "reason": "The maintained concept articles and prerequisite and receiving tasks match their labels and roles.",
+            "evidence": "I reconciled the 18 distinct label-and-address combinations in the guide with 16 distinct public URLs. All 18 checks returned HTTP 200. I checked the destination titles and resolved library task names, including the hierarchy guide, opening review, taxonomy and money-page/orphan planning."
           },
           "evidence": {
             "state": "pass",
-            "reason": "Dated source revisions, opening quotes, count method and unknown states retained; fictional CSV is not a real result.",
-            "evidence": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/inventory-guide-2026-10-02.md"
+            "reason": "A broken address or an absent sitemap entry requires investigation. The former-address section requires actual source, response and replacement evidence. The example identifies its limits.",
+            "evidence": "The fictional 40-page export and 38-page crawl use reserved example.invalid addresses. The prior public guide did not contain the former-address check. The revised guide retains an unresolved replacement when no matching page is available. It distinguishes contributor status and real-run acceptance."
           },
           "handoff": {
             "state": "pass",
-            "reason": "Dated source/reconciliation package, opening reviews and issue owners feed taxonomy and link planning.",
-            "evidence": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/inventory-guide-2026-10-02.md"
+            "reason": "The publisher receives a documented former address and a decision to make. The dated inventory passes to taxonomy and link planning with unresolved rows, actual owners and their next actions.",
+            "evidence": "The guide places page planning in Process and link checking in Post. Both saved first-run prompts contain the exact new section and receiving tasks (15,382 bytes each, SHA-256 e857cf2f8fe7b6bef4968b47b0357d59db315e3686171fbb3948a8ad1ac769d3). Both scripts-off source downloads opened, passed ZIP checks and contain the complete guide with its generated library context."
           }
         }
-      },
-      "incrementalReview": {
-        "beforeSourceSha256": "fe4d7dc7a7712e4d85a06a7e990f298030f1df4302809267ea6a778fa060c0d9",
-        "previousReviewDate": "2026-10-02",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
       }
     },
     "step-2-fix-categories-and-tags-in-wordpress": {
