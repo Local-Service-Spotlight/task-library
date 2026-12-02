@@ -1,0 +1,56 @@
+{
+  "editorialSources": {
+    "skills/content-factory-post/place-content-on-seo-tree-with-proper-links.md": "18c30bbd1266f43090c656b838260b85dba44e8fd053e94d33740647a2913f8b",
+    "skills/content-factory-process/create-or-update-a-definitive-article.md": "70bfdc25138dc36fd01fe3f3ce742c4b46c2668798c06d37c38db130bbf20f93"
+  },
+  "previousRecipes": {
+    "create-or-update-a-definitive-article": "d4c717c162fc5570582bb4b9650221f47c4a7774cee30bd5472ff8f718b701d3",
+    "place-content-on-seo-tree-with-proper-links": "33e42014e277fdf01a0b255dfad44a822a14bb306abacd7026b786184ac6c9e1"
+  },
+  "referencedVisuals": {
+    "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
+    "index.html#inline-svg-2": "83c02cc5e6bad8444261894022569c6ce3b0575bf4e610debce2d8556efe3d43",
+    "index.html#inline-svg-3": "e3c34f766c79a90cd0c1a084343ff01f053fec6268d11d56d103b8ccfd755086",
+    "pack-builder.html#inline-svg-1": "b70f2b8eeb05dd81de9abfb0a590212f3ccc88edef6d6b077d92f6bb04652a21",
+    "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
+  },
+  "reviewedFiles": {
+    "TaskLibrary-Skills-all.zip": "e48c6e8c84b981c4c1da3466bb002de4e93b82e71bb9570c003c23584bfc3d75",
+    "TaskLibrary-Skills-ready.zip": "5c01abfcaca3f2e1d24ccefc27839acf861725383a46b124f70108fe36817ee9",
+    "app.js": "dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073",
+    "data.json": "43b0302effeb0290954f64cef11e266bf879383a4030fa559a04442d05d0a557",
+    "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
+    "index.html": "cb53aa005964530a9cd667c665e44f20ed59494b1b4c73ceefb58c7a9ceffa92",
+    "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
+    "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
+    "learning-paths.json": "3a45ed6909a4495478bf13d3b0d729192793bb37f38c4de7f56c65c5a92a6d75",
+    "library-index.html": "d7e9ce30700df88225dd20cf20f2bb33b9520529ccc466db2a9dcd3c1b28b960",
+    "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
+    "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
+    "maintenance/proof-resolution-2026-10-14.html": "2f16a3d8321cc45637e332580a3caa23c1cbe20e46d60b9ef3fd29d347313748",
+    "maintenance/revenue-ready-download-2026-10-17.html": "ef899cacdd3c97330ffca667ee3de6fb01381e79db790b6ae44d0facf0a6e239",
+    "maintenance/seo-hub-supporting-guides-2026-10-15.html": "e7d5d07065e48909a3425f4d25464e812e407bc1c33fcfd7814d2b6a61a05876",
+    "maintenance/site-build-proof-2026-10-14.html": "5ebcface7db306a1b6556238579f0ef47e15e2318a287b7776120595ed74772f",
+    "maintenance/site-guide-seo-placement-2026-10-15.html": "8ec35acfdee6373e196781063da6f682835810772ddcb6baaa1d198216869076",
+    "maintenance/two-task-certification-2026-10-15.html": "a706f21d6c749b38be3953c94bbc9970b0288daf312ba252a7e37967d6800a69",
+    "maintenance/wordpress-runtime-routing-2026-10-12.html": "395126b767b2949454030b7c19b1d91cc186eb96f9c9f1930098711dc9fe022d",
+    "meta-orbits.json": "87e675cc4819015196e914507b2161c3666f2e6a04f190ca1b669b82d8480c67",
+    "pack-builder.html": "5e3d709ef3a95b363a9c86367d38da6405575688ffc910b703d451b335cc1feb",
+    "packs/dealcon.zip": "dab401bbbe503e014a2c0c51e238a885e3226c9fa20d5421bee899c1af29c097",
+    "packs/digital-plumbing.zip": "9c246646e5eebcb8ec4814658495122fc586505f6b9f78152b526b958261f590",
+    "packs/dollar-a-day.zip": "1ee92a923359814992f1bf8174600928d11417f68a53fb812694734aee16155f",
+    "packs/index.json": "032d0ac1195a2c4585cf10d8381aedd8e47eb90b8343ad5e94a50b9e2b77af16",
+    "packs/website-qa.zip": "47fbec4d14cf5d4bad15951483cb672a75e4e8c23782041e18a6d576b79970c3",
+    "packs/wichita-google-ads.zip": "f3e1686860285c28300bee5e4d8251b9075341256c5d539d1ed1be15dac8a182",
+    "training.css": "abe9c40b0e3a6f5124b1bf5eba93c476cc09cbd4450261cc77bf82edc88b1147",
+    "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
+    "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
+    "verification-queue.csv": "6db05d253afe1b28d52554f7ea160ca2c1b3ec4ae8758959f99a00e8f87ac95c",
+    "verification-queue.html": "04a5f4fcb8e0f8bf429391f73e1e1c0978b4eefc48a31799368eb742fc9fdf28",
+    "verification-queue.json": "35d62386702f0f2c557891a6884938d51b49f857779968ac7e5899609958a7b8"
+  },
+  "reviewedRecipes": {
+    "create-or-update-a-definitive-article": "9ab77c0317ce4ad6137c956e3a81342aacbe7dc37edc73b859040542ca997ab4",
+    "place-content-on-seo-tree-with-proper-links": "4aed710616e09954323237c62ad935fef1de6beab8369b49a9db509f463f25bd"
+  }
+}

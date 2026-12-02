@@ -145,37 +145,37 @@
       }
     },
     "place-content-on-seo-tree-with-proper-links": {
-      "source_sha256": "5ac2d7126d8cc3ff38f02d2bf87076f700dfd1d067b4f4951cba53a031bf408b",
-      "reviewed_at": "2026-10-15",
-      "reviewer": "Codex independent review, configured gpt-6.1-sol high",
-      "scope": "All five written instruction requirements independently pass for the exact revised placement guide, including linked opening, partial inbound-placement rule, limited historical example, corrected fictional/historical footer, current public task routes and real Post handoff. Historical acceptance does not certify current recipe execution or novice setup.",
+      "source_sha256": "18c30bbd1266f43090c656b838260b85dba44e8fd053e94d33740647a2913f8b",
+      "reviewed_at": "2026-12-01",
+      "reviewer": "Home Codex, independent source and dashboard reviewer",
+      "scope": "Reviewed the exact written guide, current public source targets, mobile and desktop candidate routes, and saved first-run text. Current production use, publication and new-user setup retain their separate evidence requirements.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "The three plain sentences state the findability problem, useful link placement and first action; the third links the maintained SEO Tree concept map. Heuristic FK grade 4.20 is a diagnostic, not evidence of novice success. This task places an already prepared page; the rendered page visual remains a separate output check.",
-            "evidence": "A useful page can still be hard to find. This guide helps you connect it to the main topic and the next thing a reader needs. Start with the [SEO Tree topic map](https://blitzmetrics.com/seo-tree/) to find the page that already owns that topic."
+            "reason": "The opening explains the findability problem, what a useful connection does for readers, and where to find the existing topic owner. Its linked SEO Tree guide explains this placement.",
+            "evidence": "“A useful page can still be hard to find. This guide helps you connect it to the main topic and the next thing a reader needs.” The third sentence links the SEO Tree topic map."
           },
           "recipe": {
             "state": "pass",
-            "reason": "Trigger, page/map/GCT inputs, actual edit authority, role/parent decision, ordered changes, final-destination checks and inventory output are repeatable. A pending required inbound edit is explicitly partial. No installation or schedule is inferred.",
-            "evidence": "Inputs; First-run prompt; Steps 1-8; Definition of done; If a required inbound edit is pending, report a partial placement with its owner and next action. Do not call that result fully connected."
+            "reason": "The inputs and eight steps tell the editor how to distinguish a subject from an alias, verify the right home, record its proof in the existing Asset Tracker and test both links under the owner’s permissions.",
+            "evidence": "Steps 2–8 and Definition of done. The new coverage check records distinct subjects and pending items. A pending inbound edit stays partial."
           },
           "links": {
             "state": "pass",
-            "reason": "Current HTTP200 public dataset and renderer were independently read. All nine exact task query/fragment URLs match their actual deployed task records; renderer selects the exact slug and opens its row. Maintained guide bodies support the named GCT, entity, process, article-checklist and meta-record relationships. Content Factory stage-3-post exists and explains this Post handoff. Historical directory source supports the limited example.",
-            "evidence": "https://local-service-spotlight.github.io/task-library/data.json sha256:418d98f30396270042e68bf2d5ac59aa41b4d129c83e651163950570929ec0df; https://local-service-spotlight.github.io/task-library/app.js sha256:dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073; https://localservicespotlight.com/content-factory/#stage-3-post; https://westerntradingpost.com/collector-guides/"
+            "reason": "The topic, entity-linking, writing and other named public teaching pages supported their stated use. The checked dashboard deep links name registered tasks, and the exact placement route opened its guide in the candidate.",
+            "evidence": "SEO Tree, Entity Linking and the Content Factory. The article checklist task and current guide resolve by the exact task slug. The Western Trading Post collector directory returned the expected public heading."
           },
           "evidence": {
             "state": "pass",
-            "reason": "Fictional Maple Cycle remains labeled. One checked historical Collector Guides delivery is added with precise accepted navigation/editability and missing-return-link/original-revision limits. The guide requires real-run records and does not count teaching/review derivatives as new executions.",
-            "evidence": "Checked historical example \u2014 limited navigation acceptance; Write up the real run. The recorded check found no upward directory links in the five guide bodies. The original recipe revision and full link inventory were not recovered."
+            "reason": "The Maple Cycle map is explicitly fictional. The separately labeled collector directory case limits the observed result to navigation and recipient-confirmed editing. Neither example claims a current run or search result.",
+            "evidence": "Examples and Checked historical example. The guide explicitly records missing upward body links, original recipe revision and complete link inventory."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The publisher/checklist receives the placement and link evidence; a different page owner receives an exact pending inbound edit. The guide correctly serves Post after Process preparation; neighboring list order does not invent prerequisites.",
-            "evidence": "The publisher receives the page placement and link evidence, then runs Check the full article checklist. A different page owner gets only the specific pending inbound edit when needed."
+            "reason": "The guide identifies the publisher and the next article-checklist task. An external inbound edit stays with its existing owner until an actual save and public readback.",
+            "evidence": "Handoff and Content Factory context. The returned artifact includes the parent, proof reference, inbound source, links and checked date."
           }
         }
       }
@@ -1195,45 +1195,39 @@
       }
     },
     "create-or-update-a-definitive-article": {
-      "source_sha256": "a3ce33a7cdfcec5ae5eab37cf8a7649efda92fc240e90c286fe2b8c18dc59ce3",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Exact current instruction file, with five explicit requirement checks. All five instruction checks pass. Link checks combine current public HTTP/index reads with ordinary anonymous-browser bodies; earlier HTTP 403 challenges are preserved as checking-method limits. Article semantics, rendered output, setup and real execution acceptance are not certified. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "70bfdc25138dc36fd01fe3f3ce742c4b46c2668798c06d37c38db130bbf20f93",
+      "reviewed_at": "2026-12-01",
+      "reviewer": "Home Codex, independent source and dashboard reviewer",
+      "scope": "Reviewed the exact written guide, current public source targets, mobile and desktop candidate routes, and saved first-run text. Current production use, publication and new-user setup retain their separate evidence requirements.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "Give the team steps; save time and check work; connect the guide to turning knowledge into useful content. Independent meaning review passed.",
-            "evidence": "Use this guide to give your team one clear set of steps for a job. That saves time and helps people check their work. It is part of our Content Factory: turn what you know into a guide others can use. Approximate reading diagnostic: 3.27; Flesch-Kincaid with Pyphen syllable approximation, not grade certification. Three sentences."
+            "reason": "Three short sentences explain the task, why it saves the team time, and how the guide fits into the Content Factory. The linked process guide supported this relationship.",
+            "evidence": "“Use this guide to give your team one clear set of steps for a job. That saves time and helps people check their work.” The third sentence connects the guide to the Content Factory."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The instructions state a repeatable contract with inputs, checks and a setup boundary. This is a document review, not proof of a successful run.",
-            "evidence": "Use this when; Inputs; Steps 1-10; Definition of done. Source ownership, supported publication and first-run access are explicit. First-run setup says the file does not install an app, connect an account or create a schedule."
+            "reason": "The recipe moves from finding the current owner to collecting firsthand evidence, building the task guide and checking the final artifact. Publisher, consent and missing evidence are explicit.",
+            "evidence": "Steps 1–10, Agent details and Definition of done. Step 2 records actor, date, action, observed outcome and a timecode or artifact."
           },
           "links": {
             "state": "pass",
-            "reason": "Combined current-page checks cover every maintained concept and task target named by this exact revision. Initial HTTP 403 responses were automated-checker limits, not bad-link evidence.",
-            "evidence": "2026-09-17 direct HTTP and deployed-index review matched Article Guidelines, the maintained opening standard, recipe/meta guide, execution ledger, exact Step 7, checklist, final-QA and self task routes. Same-day ordinary anonymous browser DOM review confirmed the final URL, heading and visible body support the stated purpose for Content Factory, GCT, Meta Article Prompt, Entity Linking, SEO Tree and Definitive Article Guide. The earlier 403 observations remain recorded as a fetch-method limitation."
+            "reason": "The teaching pages and registered task references supported the named steps. The opening-standard link initially returned 503. Its ordinary GitHub page and the pinned revision returned 200 on retry, and the source matched the maintained file.",
+            "evidence": "Maintained opening standard, Step 7 and definitive article guide. The released task registry contained the referenced task slugs, and this candidate’s query and fragment opened its exact guide."
           },
           "evidence": {
             "state": "pass",
-            "reason": "Examples are labeled as teaching material and actual-run proof is required. Fictional examples do not count as completed tasks.",
-            "evidence": "Example(s) explicitly says fictional. Write up the real run requires exact recipe revision, observed results, honest partial/failed states and one stable execution ID. Real-example and setup gaps remain separate."
+            "reason": "The photo-request example is labeled fictional. The guide names an earlier execution ID and instructs the reader to use its actual record. Current execution and measured results remain unverified.",
+            "evidence": "Examples, proof checklist and Review and evidence still needed. Missing proof is called out, and new examples must identify the actor and supporting source."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The checked artifact, receiving function and actual Process-stage context are explicit.",
-            "evidence": "The publishing/task owner receives the checked guide and evidence; checklist and final formatting tasks are named components. Handoff and Content Factory context distinguishes Produce, Process, Post and Promote."
+            "reason": "The publishing or task owner receives the checked guide and evidence, with checklist review and final publishing QA named as next tasks. Source-only staging stays distinct from publication.",
+            "evidence": "Handoff and Content Factory context; Definition of done and Write up the real run. The guide calls for the actual final source, destination readback and remaining owner."
           }
         }
-      },
-      "incrementalReview": {
-        "beforeSourceSha256": "790c9779a5e71b48fe2a982f52781e96f5085038dea232055793588a656c2b77",
-        "previousReviewDate": "2026-09-17",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
       }
     },
     "maintain-canonical-honor-and-story-leaves": {
@@ -3562,27 +3556,27 @@
           "opening": {
             "state": "pass",
             "reason": "The opening states what the guide does, why it helps, and its connection to the maintained SEO Tree in plain language. The approximate FK grade is 3.27. I inspected the normal rendered desktop and phone screenshots: the five-step diagram is fully in the first viewport, its labels fit, and no horizontal overflow or clipping is visible.",
-            "evidence": "Quote: \u2018Help readers find what they need on a page you already have. Use this guide to choose where a new fact, video or story fits. The SEO Tree maps your site: it helps you pick the right page and link to the next step.\u2019 Readability.json: 44 words, 3 sentences, estimated FK grade 3.27 (approximate vowel-group screen). Preview receipts: desktop 1280 \u00d7 800, visual box y=327.6 h=187.2; phone 390 \u00d7 844, visual box y=481.8 h=203.4; pathInsideViewport=true and overflow=false in both. I visually inspected preview-guide-desktop.png and preview-guide-phone.png."
+            "evidence": "Quote: ‘Help readers find what they need on a page you already have. Use this guide to choose where a new fact, video or story fits. The SEO Tree maps your site: it helps you pick the right page and link to the next step.’ Readability.json: 44 words, 3 sentences, estimated FK grade 3.27 (approximate vowel-group screen). Preview receipts: desktop 1280 × 800, visual box y=327.6 h=187.2; phone 390 × 844, visual box y=481.8 h=203.4; pathInsideViewport=true and overflow=false in both. I visually inspected preview-guide-desktop.png and preview-guide-phone.png."
           },
           "recipe": {
             "state": "pass",
             "reason": "The trigger, page/source inputs, permissions and owner, search/compare/decision sequence, edit and publication limits, measurable checks, decision record, and accepting handoff are clear enough to repeat. It distinguishes a task recipe from a hub, offer, or distinct case story.",
-            "evidence": "Inputs; Steps 1\u20139; Definition of done. Step 8 requires work within existing authority and an anonymous public check; Step 9 keeps a sent handoff open until acceptance or records its pending owner."
+            "evidence": "Inputs; Steps 1–9; Definition of done. Step 8 requires work within existing authority and an anonymous public check; Step 9 keeps a sent handoff open until acceptance or records its pending owner."
           },
           "links": {
             "state": "pass",
             "reason": "Browser fallback returned 200 for all seven filtered BlitzMetrics destinations; direct scripted requests returned 403 for those same destinations. The new knowledge-system-maintenance link returned 200 and its page teaches the upkeep process named in the meta section. Task Library routes returned the app shell, so I matched each exact slug to its title and mapped article in dashboard/data.json instead of treating the shell as proof of the selected guide.",
-            "evidence": "SEO Tree meaning matches the opening\u2019s site-map relationship. Source rows confirm: enhance-existing\u2026 \u2192 \u2018Enhance existing articles before creating new ones\u2019 (/seo-tree); step-1 inventory \u2192 internal-linking; map hierarchy \u2192 /seo-tree; remove duplicate thin pages \u2192 /seo-tree; create/update recipe \u2192 definitive-article-guide; step-4 links \u2192 internal-linking. Bryce story and program proof-section returned 200; the dated review fragment was found in browser fallback text. maintenance-link.txt returned 200, title \u2018How LSS Keeps Its Task Guides Useful\u2019; its opening says to keep guides current, save lessons, and fix the main guide."
+            "evidence": "SEO Tree meaning matches the opening’s site-map relationship. Source rows confirm: enhance-existing… → ‘Enhance existing articles before creating new ones’ (/seo-tree); step-1 inventory → internal-linking; map hierarchy → /seo-tree; remove duplicate thin pages → /seo-tree; create/update recipe → definitive-article-guide; step-4 links → internal-linking. Bryce story and program proof-section returned 200; the dated review fragment was found in browser fallback text. maintenance-link.txt returned 200, title ‘How LSS Keeps Its Task Guides Useful’; its opening says to keep guides current, save lessons, and fix the main guide."
           },
           "evidence": {
             "state": "pass",
             "reason": "The fictional plumber case is labeled. The Bryce case is supported by the dated independent record and states that recipe timing/version and receiver acceptance were unknown; it disclaims current recipe certification, setup, and sales results.",
-            "evidence": "The example says the existing Bryce story gained a captioned one-minute video and audit example, and that the program proof section links back. The source record supports those scoped outputs. It says the original start time and exact recipe version were not recovered and the next worker\u2019s acceptance was unconfirmed. The source review limits acceptance to the released files/proof section, not the whole current program page or business outcomes."
+            "evidence": "The example says the existing Bryce story gained a captioned one-minute video and audit example, and that the program proof section links back. The source record supports those scoped outputs. It says the original start time and exact recipe version were not recovered and the next worker’s acceptance was unconfirmed. The source review limits acceptance to the released files/proof section, not the whole current program page or business outcomes."
           },
           "handoff": {
             "state": "pass",
             "reason": "The guide identifies the next recipe task for accepted recipe changes, the link-placement task for a link plan, the story/offer publishing or distribution role, the inventory as the owner record, and the outstanding acceptance state.",
-            "evidence": "\u2018Create or update the owning recipe\u2019 and \u2018Place the accepted links\u2019 are linked receiving tasks. Step 9 says to give the checked page, decision record, and open issues to the named receiver and keep the handoff open until acceptance. Content Factory context states that support work can span stages without inventing unrelated assets."
+            "evidence": "‘Create or update the owning recipe’ and ‘Place the accepted links’ are linked receiving tasks. Step 9 says to give the checked page, decision record, and open issues to the named receiver and keep the handoff open until acceptance. Content Factory context states that support work can span stages without inventing unrelated assets."
           }
         }
       },
@@ -3663,7 +3657,7 @@
           "recipe": {
             "state": "pass",
             "reason": "Trigger requires inventory and bounded crawl. Source/map/access inputs, incoming-path definition, per-page disposition, current-source guarded edits and recrawl make the result repeatable. Coverage gaps prevent false zero-orphan results; useful navigation and utility/campaign exceptions remain valid. Installation/access/scheduling are separate.",
-            "evidence": "Steps1-7; Inputs; Definition of done. \u201cAn outgoing link from the orphan does not itself create an incoming route.\u201d \u201cDo not claim \u2018zero orphans\u2019 when the inventory or rendered crawl remains incomplete.\u201d"
+            "evidence": "Steps1-7; Inputs; Definition of done. “An outgoing link from the orphan does not itself create an incoming route.” “Do not claim ‘zero orphans’ when the inventory or rendered crawl remains incomplete.”"
           },
           "links": {
             "state": "pass",
@@ -3673,7 +3667,7 @@
           "evidence": {
             "state": "pass",
             "reason": "The repair-story/thank-you example is explicitly fictional. It distinguishes one connected content page from a justified campaign exception. Required records retain source/coverage/authority and no real-run or ranking proof is invented. A relevant replacement is required for redirects; an appropriate not-found result remains valid when none exists.",
-            "evidence": "\u201cFictional teaching example. This is not a client result or proof of a completed run.\u201d Step3 preserves utility/campaign roles; step5 refuses an irrelevant nearest-hub redirect; Google site-move/removal guidance supports relevant replacement versus404/410."
+            "evidence": "“Fictional teaching example. This is not a client result or proof of a completed run.” Step3 preserves utility/campaign roles; step5 refuses an irrelevant nearest-hub redirect; Google site-move/removal guidance supports relevant replacement versus404/410."
           },
           "handoff": {
             "state": "pass",
@@ -3735,7 +3729,7 @@
           "recipe": {
             "state": "pass",
             "reason": "Trigger and inventory/map/source inputs identify suspects without treating word count as a verdict. Exact authorized disposition, source owner/recovery copy, protected unique material, meaningful route map and old/new live-function checks give a repeatable measurable contract. A canonical hint does not delete content or guarantee Google selection.",
-            "evidence": "Inputs; Steps1-7; Definition of done. \u201cMissing measurement is unknown, not proof that a page has no value.\u201d \u201cThe existing source/redirect owner, recovery copy and explicit authority for the exact consolidation, deletion or route change.\u201d"
+            "evidence": "Inputs; Steps1-7; Definition of done. “Missing measurement is unknown, not proof that a page has no value.” “The existing source/redirect owner, recovery copy and explicit authority for the exact consolidation, deletion or route change.”"
           },
           "links": {
             "state": "pass",
@@ -3750,7 +3744,7 @@
           "handoff": {
             "state": "pass",
             "reason": "The authorized source/route owner receives exact disposition and recovery plan; link QA receives actual live destination checks; measurement receives accepted release date, affected URLs and known baseline. Process evaluates source value; Post saves/checks approved changes. The guide creates no permission, scheduler or compulsory promotion.",
-            "evidence": "Handoff and Content Factory context; exact disposition/recovery plan \u2192 source/route owner; live destination checks \u2192 link QA; accepted date/URLs/baseline \u2192 measurement."
+            "evidence": "Handoff and Content Factory context; exact disposition/recovery plan → source/route owner; live destination checks → link QA; accepted date/URLs/baseline → measurement."
           }
         }
       }
@@ -3766,12 +3760,12 @@
           "opening": {
             "state": "pass",
             "reason": "Exact three-sentence opening explains the reader outcome, method and useful linked first action; the full method delivers its promise. Reviewed actual Chrome preview at CSS1280x800 and390x844 in unchanged deployed layout: initial purpose and four relevant path cards are readable; actual linked body opening was separately brought into view and matched candidate. No observed horizontal overflow. Preview does not prove public delivery or real use.",
-            "evidence": "Help readers see the proof behind your claims. This guide turns vague text into facts they can check. Use our [article guide](https://localservicespotlight.com/article-guidelines/) to match each claim with a real source and make the page clear. Body: Turn vague claims into inspectable facts, with the reader\u2019s useful context and actual evidence. The body supplies claim-to-source mapping, narrowing/removal when proof is absent, truthful author voice, dated attributed examples, relevant visuals and observed before/after checks."
+            "evidence": "Help readers see the proof behind your claims. This guide turns vague text into facts they can check. Use our [article guide](https://localservicespotlight.com/article-guidelines/) to match each claim with a real source and make the page clear. Body: Turn vague claims into inspectable facts, with the reader’s useful context and actual evidence. The body supplies claim-to-source mapping, narrowing/removal when proof is absent, truthful author voice, dated attributed examples, relevant visuals and observed before/after checks."
           },
           "recipe": {
             "state": "pass",
             "reason": "The trigger is vague/unsupported content regardless of authorship tool. Exact source/author/reader/GCT, permissions/dates and builder/media constraints feed seven ordered steps and measurable claim/visual checks. Unsupported proof is removed/narrowed; first person is authorized and sourced. A rewrite itself does not prove ranking lift or create account access/scheduling.",
-            "evidence": "Inputs; Steps1-7; Definition of done. \u201cDo not claim to detect AI authorship from writing style.\u201d \u201cNever invent an \u2018I did this\u2019 experience.\u201d \u201cA more credible page is not by itself proof of a measured ranking lift.\u201d"
+            "evidence": "Inputs; Steps1-7; Definition of done. “Do not claim to detect AI authorship from writing style.” “Never invent an ‘I did this’ experience.” “A more credible page is not by itself proof of a measured ranking lift.”"
           },
           "links": {
             "state": "pass",
@@ -3786,7 +3780,7 @@
           "handoff": {
             "state": "pass",
             "reason": "The existing owning-page function receives related hub improvements; opening/context receives exact text and evidence; the page owner receives reviewed source and remaining proof gaps; measurement receives only actual released changes. Process proof/rewrite and Post source/render checks are explained explicitly, with no unsolicited promotion or schedule.",
-            "evidence": "Handoff and Content Factory context: exact opening/evidence \u2192 opening review; reviewed source/gaps \u2192 page owner; only actual released changes \u2192 measurement."
+            "evidence": "Handoff and Content Factory context: exact opening/evidence → opening review; reviewed source/gaps → page owner; only actual released changes → measurement."
           }
         }
       }

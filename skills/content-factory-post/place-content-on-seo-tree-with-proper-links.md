@@ -33,7 +33,7 @@ A useful page can still be hard to find. This guide helps you connect it to the 
 5. Follow the [entity-linking guide](https://blitzmetrics.com/entity-linking/): use verified identity pages for people and managed brands, owned explainers for methods and tools, and precise primary sources when they substantiate a claim or needed action. Do not invent a person’s domain.
 6. Add a relevant link from the parent or a suitable existing supporting page to the new piece within the authorized edit scope. Do not publish an inbound link from a live page to a private or unpublished target; stage that edit until target visibility is checked. If the edit is outside scope, give the responsible owner the exact sentence, target, and reason; keep inbound placement pending.
 7. Save through the site’s supported source. Check each final destination and any fragment after #. Confirm the live body links when publication is in scope; draft links remain draft-only checks.
-8. Update the inventory with this page’s role, primary parent, actual inbound source, links, and checked date. If no parent fits, state whether the content or map needs a decision rather than inventing a branch.
+8. Update the existing Asset Tracker row with this page’s role, primary parent, actual inbound source, proof reference, links and checked date. Match aliases using a second fact, such as company and date or place and region. Record a conflicting owner before changing a link. If no parent fits, state whether the content or map needs a decision rather than inventing a branch.
 
 ## Definition of done (QA checklist)
 
@@ -41,7 +41,7 @@ A useful page can still be hard to find. This guide helps you connect it to the 
 - [ ] A useful upward body link reaches the final canonical URL for the correct main explanation.
 - [ ] At least one real relevant inbound path is saved and verified, or its exact pending owner/action is stated; no live source exposes a private target.
 - [ ] New links and named anchors reach the intended content; no unsupported duplicate hub or redirect alias was made.
-- [ ] The inventory records the actual placement and verification state.
+- [ ] The Asset Tracker entry identifies one subject, the supporting evidence, one owner URL and the verified placement. A network-wide pass records the source list and distinct subjects checked out of the full known set, including pending or inaccessible items.
 
 If a required inbound edit is pending, report a partial placement with its owner and next action. Do not call that result fully connected.
 

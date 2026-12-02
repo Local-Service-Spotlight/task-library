@@ -27,7 +27,7 @@ Use this guide to give your team one clear set of steps for a job. That saves ti
 
 ## Steps
 1. Search the live site, canonical directory and Task Library. Improve the current owner when it exists. Keep a topic hub, story, reference and task recipe distinct; do not create a new definitive page simply because an old article lacks a wrapper.
-2. Read the full current procedure and available execution proof. Identify what is missing or false. Verify changing technical claims against current primary product docs while linking owned training for explanations.
+2. Read the full current procedure and available execution proof. In the existing Asset Tracker, match the subject to the owner and source. For a firsthand example, record who did the work, the date, the action and observed result, and the exact timecode or artifact supporting that account. Identify what is missing or false. Verify changing technical claims against current primary product docs while linking owned training for explanations.
 3. Write a specific opening in two or three plain sentences at grade 5. Say what the page helps the reader do and why it matters. In those same sentences, explain one useful connection to the larger process, a needed earlier task, or the next step, and link its maintained guide when available. Explain first-use terms and include a topic-specific meaningful lead visual.
 4. Write the full task contract: trigger/start, inputs/access, true prerequisite outputs, ordered decisions, measurable deliverable, acceptance checks and the actual next task/owner. Fix bad old steps rather than preserving them inside a new template.
 5. Include a useful worked example. Prefer relevant verified run evidence; when none exists, label a concrete teaching example as fictional and keep the real-run evidence gap explicit. Neither a fictional result nor a contributor label certifies execution.
@@ -36,6 +36,8 @@ Use this guide to give your team one clear set of steps for a job. That saves ti
 8. Use a topic-specific lead visual in served markup. For a connected subject, show the real dependencies, feedback and SEO Tree placement in the map, link useful nodes, and put the text equivalent directly below it. Show the Content Factory context lower down with the real stage, prerequisite, output and handoff. Add relevant third-party evidence and the Agent details section before the FAQ and footer. Have an independent reviewer check meaning, source fidelity and all applicable requirements.
 9. Publish/update through the supported route when already authorized and checks pass, or finish the reviewable draft when staging is the scope. Read back the saved source and normal public canonical URL separately. Check meaningful lead visibility/no overflow at 1440×860 and 390×844, including first paint without JavaScript, with silent media and evidence tied to the final revision.
 10. Write the meta article for the actual attempt and record its state under one execution ID. Give the next owner the checked artifact, evidence and open gaps. For a verified lesson that changes the recipe, update the GitHub source, article steps and Agent details. Update the checklist that would have caught the issue and name the software check that detects staleness, its owner and trigger. Then check the library card, first-run prompt and download against the new revision as each surface is released.
+
+Use the [Nine Triangles operating reference](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/skills/nine-triangles/references/canonical-framework.md) when a real run changes the recipe. Learn, Do, Teach supplies the example. Content, Checklist, Software connects the article correction to this task and its consuming system. Metrics, Analysis, Action uses the next measured result to decide whether the change worked.
 
 ## Agent details for the article you produce
 
@@ -53,7 +55,7 @@ Save the exact opening and artifact revision in the existing run receipt. Have t
 
 ## Definition of done (QA checklist)
 
-- [ ] One canonical owner and correct page role are preserved.
+- [ ] One canonical owner and correct page role are preserved. The Asset Tracker entry points to the evidence and this Task Library recipe. A firsthand claim can be traced to a permitted source.
 - [ ] The full useful recipe, grade-5 opening and worked example are source-grounded; real-run gaps remain explicit. The first two or three sentences explain what, why and a useful linked connection.
 - [ ] The canonical article, exact task link, GitHub source revision, visual and text equivalent, and all five Agent details fields agree.
 - [ ] The release follows the supported publishing source. Any card, first-run prompt or download awaiting sync has an explicit pending state.
