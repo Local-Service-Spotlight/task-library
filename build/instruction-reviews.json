@@ -145,37 +145,37 @@
       }
     },
     "place-content-on-seo-tree-with-proper-links": {
-      "source_sha256": "18c30bbd1266f43090c656b838260b85dba44e8fd053e94d33740647a2913f8b",
-      "reviewed_at": "2026-12-01",
-      "reviewer": "Home Codex, independent source and dashboard reviewer",
-      "scope": "Reviewed the exact written guide, current public source targets, mobile and desktop candidate routes, and saved first-run text. Current production use, publication and new-user setup retain their separate evidence requirements.",
+      "source_sha256": "8e59912299403d0baf29269c485ba8cc91d6a625a3934de564d89e783ea8904d",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent source and visitor reviewer",
+      "scope": "One source guide, its rendered previews and downloads, and the three American Classic Painters pages cited in its new example.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "The opening explains the findability problem, what a useful connection does for readers, and where to find the existing topic owner. Its linked SEO Tree guide explains this placement.",
-            "evidence": "“A useful page can still be hard to find. This guide helps you connect it to the main topic and the next thing a reader needs.” The third sentence links the SEO Tree topic map."
+            "reason": "The opening explains why a published page can be hard to find and directs the editor to the existing topic owner.",
+            "evidence": "I read the introduction, inputs and first-run prompt. Together they identify the existing page, business goal, authority and expected two-way reader journey."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The inputs and eight steps tell the editor how to distinguish a subject from an alias, verify the right home, record its proof in the existing Asset Tracker and test both links under the owner’s permissions.",
-            "evidence": "Steps 2–8 and Definition of done. The new coverage check records distinct subjects and pending items. A pending inbound edit stays partial."
+            "reason": "The steps give the editor a reproducible way to resolve one canonical home and verify links in both directions.",
+            "evidence": "The eight steps address alias disambiguation, source reading, reciprocal placement, destination checks and updating the Asset Tracker. The example identifies both Ballard anchors and the SEE MORE control on the mobile service page."
           },
           "links": {
             "state": "pass",
-            "reason": "The topic, entity-linking, writing and other named public teaching pages supported their stated use. The checked dashboard deep links name registered tasks, and the exact placement route opened its guide in the candidate.",
-            "evidence": "SEO Tree, Entity Linking and the Content Factory. The article checklist task and current guide resolve by the exact task slug. The Western Trading Post collector directory returned the expected public heading."
+            "reason": "The three example links reach the service, the Ballard write-up and the preparation guide.",
+            "evidence": "I checked the service and story paragraphs in retained public HTML and reviewed the phone and desktop click records. All 16 tested Markdown links resolved with HTTP 200."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The Maple Cycle map is explicitly fictional. The separately labeled collector directory case limits the observed result to navigation and recipient-confirmed editing. Neither example claims a current run or search result.",
-            "evidence": "Examples and Checked historical example. The guide explicitly records missing upward body links, original recipe revision and complete link inventory."
+            "reason": "The company describes white walls throughout the Ballard home and includes the kitchen among rooms painted.",
+            "evidence": "The source names white as the homeowner’s color choice and describes the kitchen receiving a fresh coat. The service places the Ballard link under Huge Interior Paint Selection and Variety for Your Home. The lowercase interior painting link in the last authored project paragraph returns to the service. The public example makes no ranking or sales claim. Both saved viewport images show the new example."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The guide identifies the publisher and the next article-checklist task. An external inbound edit stays with its existing owner until an actual save and public readback.",
-            "evidence": "Handoff and Content Factory context. The returned artifact includes the parent, proof reference, inbound source, links and checked date."
+            "reason": "The guide assigns pending edits to their actual owners and gives operators an executable download.",
+            "evidence": "Both saved 13,448-byte prompts share SHA-256 2cecf137e64252d658014d35b357f24d254b536464fb22c4469986cf3d3fd05f. Both scripts-off archives passed CRC; each contains the full generated guide also present in the corresponding prompt. The guide specifies what to retain in the Asset Tracker and where subsequent runs get recorded."
           }
         }
       }

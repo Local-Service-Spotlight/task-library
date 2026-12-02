@@ -47,11 +47,13 @@ If a required inbound edit is pending, report a partial placement with its owner
 
 ## Example(s)
 
-**Fictional teaching example — no site was edited.** Maple Cycle has a main “Repair quotes” guide and a smaller story, “What happened when a photo missed the bent part.”
+### From an interior painting service to a finished job
 
-The story links up with “how our repair quotes work.” The guide links down with “a quote changed after inspection” beside the section explaining why photos are only a starting point. A booking page is linked where the reader is ready to arrange a visit.
+On [American Classic Painters’ interior painting page](https://americanclassicpainters.com/services/interior-painting/), the paint selection section links to the [white walls in its Ballard home project](https://americanclassicpainters.com/works/interior-painting-project-ballard-seattle-wa/). The company describes the white finish it used in the kitchen and other rooms. Follow “interior painting” in the closing paragraph to return to the service.
 
-The sample map is `Repair quotes guide ↔ inspection story → booking step`. It does not link every page to every other page. If the guide’s editor has not yet saved the inbound link, the story’s inventory row says “upward link checked; inbound edit pending,” not “fully connected.”
+A reader who wants to know what happens before painting can follow a different link. On a phone, tap “SEE MORE” under “Why Hire a Professional Painting Company,” then open [how the crew prepares walls and protects furniture](https://americanclassicpainters.com/blog/surface-preparation-interior-exterior-painting-property-seattle-wa/).
+
+For your own project, if the story links to the service but the service editor still needs to add the link back, record the verified direction and the editor’s next action in the Asset Tracker. Mark the pair complete after a reader can follow both links in the published text.
 
 ### Checked historical example — limited navigation acceptance
 
@@ -93,5 +95,5 @@ Keep one stable execution ID for the actual task run. Retries, checks and change
 
 ## Review and evidence still needed
 
-The original contributor status in the header is preserved. It does not certify this proposed rewrite or prove that this account, publication, message, player or check has run. The Maple Cycle teaching example is fictional. The checked historical collector example supports only its named navigation and recipient-confirmed editing scope. Current-recipe execution and new-user use still need their own evidence.
+The original contributor status in the header is preserved. It does not certify this proposed rewrite or prove that this account, publication, message, player or check has run. The Ballard example verifies the public service and project links. The checked historical collector example supports only its named navigation and recipient-confirmed editing scope. Current-recipe execution and new-user use still need their own evidence.
 - The live site map and authorized inbound source edits must be verified for the real page.
