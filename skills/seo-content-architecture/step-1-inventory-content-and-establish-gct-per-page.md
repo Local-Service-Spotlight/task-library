@@ -33,6 +33,12 @@ Make one list of your live pages before you change their links. This helps you s
 6. Retain the exact first two or three sentences and their source revision, then bring forward the [Review the opening and context](https://local-service-spotlight.github.io/task-library/?task=step-7-write-hook-and-establish-context#task-step-7-write-hook-and-establish-context) semantic review. Check grade-five context, why the reader should care, useful outcome and the body’s supporting mechanism. Save quoted reviewer evidence; unchecked pages stay unknown and failures go to the existing owner.
 7. Flag missing purpose, orphan candidates, possible duplicates, weak proof and unresolved roles as separate findings. A missing brief requires investigation, not automatic deletion or consolidation. Save the dated inventory, source exports, crawl date, count reconciliation and evidence links as one handoff package. Keep the prior snapshot. Assign each unresolved gap to an owner or mark the owner unknown. A partial package may support planning, but it is not a completed inventory.
 
+### Check previous addresses
+
+Look for former URLs in a dated site export, an earlier inventory or an approved redirect map. A current sitemap can omit them. Use the exact addresses in the source. Open each one as a signed-out visitor, record its HTTP status, then follow any redirects and record the final URL and status. Open the documented replacement separately. Check its status, declared canonical URL and whether its heading and content answer the same reader need.
+
+In the existing inventory, keep the old URL, its source, the observed result and the verified replacement together. If an old URL is broken or leads elsewhere, send that row to the site’s publishing owner for a redirect decision. When there is no equivalent page, mark the replacement unresolved. Do not guess a former address or send a retired location to the homepage by default. After an approved change ships, open the old URL again and record the result.
+
 ## Definition of done (QA checklist)
 
 Quality assurance (QA) means checking the actual result against its agreed requirements. Follow the [Article Guidelines](https://localservicespotlight.com/article-guidelines/).
