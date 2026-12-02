@@ -1237,15 +1237,39 @@
       "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate."
     },
     "audit-internal-links-between-all-blog-posts": {
-      "source_sha256": "7e5dc14fe7ee507dc40d96b8a49ad4e22fb49b07f2c20a277975e786a500145e",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "8f84ed2a876b96039c6c22d34d57c381e0705a8b7b9ee9d6128330805fd3bbd3",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "353713320e83a6bf1d654674d1e34aae0344b946367d0b3f6a4c4fa23490cb70",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent source and visitor reviewer",
+      "scope": "One exact written guide, its preview, source links and saved downloads. Live publication and the first execution have separate evidence.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening tells an editor why a missing path matters and what to gather first.",
+            "evidence": "I read the first three sentences, then viewed the 390px and 1280px previews: a full post list, a link map, relevant fixes and a fresh check. The worker can start from the published inventory even when the crawler missed a post."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The new passage gives observable tests for a subject-specific source, a catalog entry and a return link.",
+            "evidence": "The Git comparison is a single insertion of one heading and two paragraphs after the existing eighth step. It asks the reader to follow each click, look past the first content block, note a named card or PDF, tell a return to a home from a return to the exact page, and record the inspected denominator. The scope and authorization for editing and resolving other-owner placements remain intact."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The unchanged source citations lead to the matching methods and task.",
+            "evidence": "Ten distinct Markdown label-and-URL pairs represent nine URLs; two labels use the same entity-linking article. All ten recorded reads returned 200. The two app links resolve to the named tasks. I opened the separately printed slashless Website QA Audit reference and confirmed its redirect to the 200 canonical article."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The proposed distinctions correspond to actual visitor paths, while the worked bicycle example stays clearly fictional.",
+            "evidence": "I independently checked the previously recorded catalog-to-named-PDF route, a repeated footer reference and an article-level contact resource that led to an attributable dated build account. The new public writing includes no client, private asset or results claim. I inspected the new text in both actual screenshots; both paragraphs fit their scrolling task panel at 390 and 1280 pixels."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The receiving content owner gets the linked map, coverage and exact gaps; another site retains control of its pending placement.",
+            "evidence": "I reopened both saved prompts (12,060 bytes each, SHA-256 6273eab4156ba950c2633d264d3456887f1d0693e59ee05c22a4bc72e8f8e087) and both scripts-off ZIPs. Both ZIPs pass CRC and contain the identical generated named guide in full in each prompt. The added section appears once. The guide sends actual runs to their meta record and identifies the supplied example as a teaching example."
+          }
+        }
       }
     },
     "check-all-cta-buttons-lead-to-correct-destinations": {
