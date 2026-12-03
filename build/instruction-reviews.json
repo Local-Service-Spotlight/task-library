@@ -3349,44 +3349,37 @@
       }
     },
     "set-up-digital-plumbing-pixels-tracking": {
-      "source_sha256": "db0deb4723ebfca9db3308d3097f40da24f104f3914bbc074b11c367a4857977",
-      "reviewed_at": "2026-12-02",
-      "reviewer": "Home Codex incremental destination review",
-      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
-      "incrementalReview": {
-        "beforeSourceSha256": "460b5521f011a85d5fddd32f88ba536df76971d516411f13b60e967673dd0a43",
-        "previousReviewDate": "2026-10-13",
-        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
-        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
-      },
+      "source_sha256": "816219ea5fd82051ccc28fd49df3d0659940cf24bb1e6a08087f0f9edb14e799",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact source, case evidence, phone and desktop previews, destination results and downloaded prompts.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "The reader starts with the business result an ad should produce.",
-            "evidence": "You need to know what an ad did for your business. This guide helps you check the path from a click or view to the result you care about."
+            "reason": "The opening asks whether the business receives the quote request.",
+            "evidence": "The phone preview puts the goal and measurement check first."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The guide traces a defined event through the systems that receive it.",
-            "evidence": "Name the result: an on-platform view, a submitted lead, a call, a booking or a purchase. Draw the actual path and its evidence points."
-          },
-          "evidence": {
-            "state": "pass",
-            "reason": "The fictional empty form shows why a button click can overcount leads.",
-            "evidence": "Fictional teaching example: A shop wants quote requests from its website. The existing form sends to a test inbox under the agreed test plan."
-          },
-          "handoff": {
-            "state": "pass",
-            "reason": "The next planner gets the tested path and any missing measurement.",
-            "evidence": "Send the checked measurement record to the campaign owner for set 1 day budget per ad set. Route specific installation or consent defects to the actual site/integration owner using the maintained Digital Plumbing tasks."
+            "reason": "Editors can trace a page action to the receiving system and identify missing evidence.",
+            "evidence": "The steps distinguish a preview, the published setup, the analytics event and the business record."
           },
           "links": {
             "state": "pass",
-            "reason": "The method and the practitioner accounts are labeled separately.",
-            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I113."
+            "reason": "The tracking method and promotion decision each have a direct guide.",
+            "evidence": "All thirteen destinations returned HTTP 200. The tracker points to Digital Plumbing."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The real product example claims only the verified landing result.",
+            "evidence": "Both layouts showed the correct selected finish and order option for each link. The separate quote example is labeled fictional."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The campaign owner receives a record of the checked steps and remaining gaps.",
+            "evidence": "The phone and desktop prompt files matched byte for byte."
           }
         }
       }

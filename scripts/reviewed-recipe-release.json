@@ -1,10 +1,10 @@
 {
   "editorialSources": {
-    "skills/content-factory-process/step-10-embed-source-video.md": "90ac457222a4ef7e96118fe9c084e5583be575981e71cce9a440ab745e3d81ab"
+    "skills/dollar-a-day-campaigns/set-up-digital-plumbing-pixels-tracking.md": "816219ea5fd82051ccc28fd49df3d0659940cf24bb1e6a08087f0f9edb14e799"
   },
-  "firstPublicationFrom": "7e8a7aea02d55db09bd36c4e14b5ed00ff8d064c",
+  "firstPublicationFrom": "cf57f74deb48e5cac977438faea1b02d0b7e241f",
   "previousRecipes": {
-    "step-10-embed-source-video": "b23d20c3baa71ee78d08958de401becb6970047d790236652125d86112e57d08"
+    "set-up-digital-plumbing-pixels-tracking": "329420bc6f9f2c11059bdff963b61527dceb80da6b155695bb6752f9629efa2d"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -14,16 +14,16 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "d07f16861651196ff52c6c4eb3d0def3166e67cdc683bd7c88daa016fc07da2d",
-    "TaskLibrary-Skills-ready.zip": "85d94f85ce50749f1dcded5a6636d83a5675142fb1b70a22ed5519ca50ead2be",
+    "TaskLibrary-Skills-all.zip": "2926b3d65b862162d620ae5be42eaf0cf6df3640f835ba696c86ed0a6a826864",
+    "TaskLibrary-Skills-ready.zip": "50e8593b9585b2662b127ce960130809df426dbed629ca17f497a06cea1157cb",
     "app.js": "dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073",
-    "data.json": "2b2d11d5ce8c3009e210423382ed1151db8e76a8112e0d5baaef300cfaccef08",
+    "data.json": "275731a97df5d4c7d86abe070a5598e33fbb08eee5f57ce8a6ea21800258cfff",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "cb53aa005964530a9cd667c665e44f20ed59494b1b4c73ceefb58c7a9ceffa92",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "299497d36f875afcd03034b1e3ab603b344b9dc0ab9c28a018e94ca21461a94e",
-    "library-index.html": "5a1d15e06311a7a35c01ce9d507da82470963b10ce23338b0101b7c4d2854fec",
+    "learning-paths.json": "2edf3f6ad22faa49b516ffcdc89d2d7cd386efd7278e0c4fdb60ab427811cd25",
+    "library-index.html": "a221079904c2dbb8f8d4729a9aba8ffd7c82fdd4da2b961fe2ecd3db6ef44b1d",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
     "maintenance/proof-resolution-2026-10-14.html": "2f16a3d8321cc45637e332580a3caa23c1cbe20e46d60b9ef3fd29d347313748",
@@ -33,22 +33,22 @@
     "maintenance/site-guide-seo-placement-2026-10-15.html": "8ec35acfdee6373e196781063da6f682835810772ddcb6baaa1d198216869076",
     "maintenance/two-task-certification-2026-10-15.html": "a706f21d6c749b38be3953c94bbc9970b0288daf312ba252a7e37967d6800a69",
     "maintenance/wordpress-runtime-routing-2026-10-12.html": "395126b767b2949454030b7c19b1d91cc186eb96f9c9f1930098711dc9fe022d",
-    "meta-orbits.json": "1af8f822c81468f7097aaec8d2b0a40fffd61ea554de3427bedb8530dba42c4e",
+    "meta-orbits.json": "cee3a4ab681351dfaf26b6de80eede14d3437c6a544d7758f08206c68495677b",
     "pack-builder.html": "5e3d709ef3a95b363a9c86367d38da6405575688ffc910b703d451b335cc1feb",
     "packs/dealcon.zip": "ae12c0de03c0afab3def5e211158ff3761e6dce95386c13956cfcae6f733f068",
     "packs/digital-plumbing.zip": "9c246646e5eebcb8ec4814658495122fc586505f6b9f78152b526b958261f590",
-    "packs/dollar-a-day.zip": "f6ceed9bbf92128d1f36724bbee8d04bf1ac4b81e8bbe36aed02df9ebb8621f5",
+    "packs/dollar-a-day.zip": "c71f8c218a9be68ef14fc5a525d00b661e27aed9a340977f3c0f1f452e886f4b",
     "packs/index.json": "032d0ac1195a2c4585cf10d8381aedd8e47eb90b8343ad5e94a50b9e2b77af16",
     "packs/website-qa.zip": "8e5b2f2094c2191024c82bbba90f1ad3639aef0f14cdffab877a38f9fe74b2b0",
     "packs/wichita-google-ads.zip": "4b033918f3d1420d2d8d3b0e101893afbcb9dd910d16eb94178f84396878b326",
     "training.css": "abe9c40b0e3a6f5124b1bf5eba93c476cc09cbd4450261cc77bf82edc88b1147",
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
-    "verification-queue.csv": "45c25bee32b4c5065e8dd833e57278ee2441be3c700db7822d3993b64633c6fa",
-    "verification-queue.html": "8d209d518487e95951df750542264900fe2c36c0824ad9ea8e9f02fb7a28a646",
-    "verification-queue.json": "af63e1f102f8db4aee4c980def3131e25cb84c74326c8e7e8b52dec15efd4dad"
+    "verification-queue.csv": "ba964a052d20ac494eeef0ed9d3625b90a7c7355b308616c269d9dde8c306c6a",
+    "verification-queue.html": "c59da1038b62dfc2e375d131f5bdd62f1d74caf54b8fbf621693845e5582a7d9",
+    "verification-queue.json": "a78844acdf2d0e025b348be59bef870eec3aa23127475e5a8edfd6e435f80363"
   },
   "reviewedRecipes": {
-    "step-10-embed-source-video": "dc0aadcc73b132c11e57a085919dc5eeda835f71e591dffb6392617e855df506"
+    "set-up-digital-plumbing-pixels-tracking": "c141b6d1dd3283cf5b28b7c77f3699c89a84a39f79eee9db1dd6578beb15fc2f"
   }
 }
