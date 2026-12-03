@@ -9,7 +9,7 @@ status: needs-work
 
 # Create Dollar a Day ad creatives
 
-An ad works best with a clear point worth sharing. This guide helps you turn a post with real response into files for a small test. Start with the source post and its measured results.
+Use the [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/) to pick a post worth testing. This guide helps you turn that post into ad files. Start with the post and a dated record of how people responded.
 
 **The path:** Measured source → Placement brief → Useful variants → Checked creative handoff.
 
@@ -26,7 +26,7 @@ An ad works best with a clear point worth sharing. This guide helps you turn a p
 > Prepare the requested ad files from this source and dated organic evidence. Keep the claim true, inspect current placement specs, and make clearly tracked variants. Return checked assets and a test hypothesis. Keep untested ideas labeled and do not spend or launch outside the separate campaign scope.
 
 ## Steps
-1. Read the organic evidence and why this content was chosen under [Dollar a Day](https://blitzmetrics.com/dad/). A view, share or comment is a signal, not proof of sales. If no evidence exists, prepare a clearly untested concept only if requested, and route validation to Post rather than marking it a winner.
+1. Open the original post and record what people did before any paid promotion. State the dates, the comparison you used and why the response warrants a test. If the goal is sales, check orders separately. If evidence is missing, label any requested concept untested and send it back to the posting owner for measurement.
 2. Write a brief for each actual placement: purpose, asset type, ratio, duration, text fields, landing page and rights. Check current provider requirements; Facebook feed, Stories and YouTube formats do not share one universal size.
 3. Keep the source’s supported claim and context. Adapt it for sound-off understanding with readable text/captions. Do not add a new performance promise just because the asset is now an ad.
 4. Create the agreed variants, commonly two or three under the source method. Change one meaningful feature such as the opening crop or headline, and record the difference. Variant results are unknown until tested.
@@ -74,7 +74,8 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Definitive article & links
 
-- Dedicated canonical article: not mapped in this source record. Use the maintained owned training below until that article gap is reviewed.
+- [Dollar-a-Day campaign method](https://blitzmetrics.com/dollar-a-day/)
+- [Practitioner interviews and examples](https://blitzmetrics.com/dad/)
 - Exact task: [Create Dollar a Day ad creatives](https://local-service-spotlight.github.io/task-library/?task=create-dollar-a-day-ad-creatives#task-create-dollar-a-day-ad-creatives)
 - Writing standard: [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Google video-ad specifications](https://support.google.com/google-ads/answer/13547298?hl=en-GB)
@@ -83,4 +84,4 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 ## Review and evidence still needed
 
 The source contributor status is preserved. It is not certification of this draft or proof of account access, completed work or a live outcome. The worked example teaches the method and is explicitly fictional.
-- Dedicated article is unmapped; real metrics, rights and placement/account eligibility require project evidence. Meta specification page required login in this review.
+- The dedicated creative guide still needs a confirmed article. Check the project’s actual metrics, rights and placement eligibility. An earlier reviewer needed to sign in to see Meta’s specifications. Check the current requirements for the placement you plan to use.

@@ -1,18 +1,12 @@
 {
   "editorialSources": {
-    "skills/strategy-measurement/gct-goals-content-targeting.md": "4b6cc03db674a3124b558c2e88827147edaafe5bff347585bfcfa448ce7fe3ed",
-    "skills/strategy-measurement/management-communicate-iterate-delegate.md": "88f6129d900772d97eaa9a623f5864e2a3a87b9d28d63a8b6183ff6802db288d",
-    "skills/strategy-measurement/personal-efficiency-do-delegate-delete.md": "67a73f9fd08f7d9a92e37d44ecc7f320e1469de71f56848265a34c6458da9e06",
-    "skills/strategy-measurement/systematization-content-checklists-software.md": "f67db1bb4b45d614d4811300803ec0c70398ca31f5a6841c8f3ea1ea75234f50",
-    "skills/strategy-measurement/three-pillars-marketing-operations-finance.md": "07debc531618f914a8e5deeb4e14694cf0be581dec25387d203d0590c0f0daa4"
+    "skills/content-factory-process/create-dollar-a-day-ad-creatives.md": "d1c6adc8645ea52994879ad35fa82810a588595d1a021a62d2c2aad97aaa682e",
+    "skills/website-qa-audit/verify-xml-sitemap-exists-and-in-robotstxt.md": "d11b14431c027b88741a7a86e67980f87b0330e313ad21e69a3e745eb3bf2b2a"
   },
-  "firstPublicationFrom": "bd55e2fd11f96f81a756e88e8732b5810aae3495",
+  "firstPublicationFrom": "9f2eeb74cf9383700b127981a13bf71bcf250897",
   "previousRecipes": {
-    "gct-goals-content-targeting": "1bbd4ac01fbf8ce3dfdd6791d228fc465c0b1d802e3b201a8a22a59109aa650a",
-    "management-communicate-iterate-delegate": "2f61158b73c7a39ccf27cea5540ccff6c48d533286fc7c496ea48641b1434d7d",
-    "personal-efficiency-do-delegate-delete": "3df807120173b5abda6016999ceea8fb177653da989dc33df73fa695c90e73c7",
-    "systematization-content-checklists-software": "ae09352a24512da76d2015cfd3f5b7d52bfee8281824de47721ce7a3806d168f",
-    "three-pillars-marketing-operations-finance": "8a7157b4a9e06707fc5c0cc17b74f3e31a2858bf3f9b9a1dce32566495faf8cd"
+    "create-dollar-a-day-ad-creatives": "da49b89c71ebf4c108eaa45d4ac322bed719c4220207f794b80dcfa66c1666fd",
+    "verify-xml-sitemap-exists-and-in-robotstxt": "e4d0be7453c935055404dafafabfd5392077f2c797ff7c0d247a40fa7a0a0883"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -22,15 +16,15 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "aae9cf42206115058aae366f013ea2fd8c2509aada3bce90489e8aef8dccc4de",
-    "TaskLibrary-Skills-ready.zip": "c451c1b14bae7b36b69c6ff103565f88f2685b52362de7d86c5e501a5ee3f3ce",
+    "TaskLibrary-Skills-all.zip": "6e4cc92baf0e0fa83818d8008d24b516336d6d5057c3e298e48e04fb1ae705e7",
+    "TaskLibrary-Skills-ready.zip": "cfa8905ed72b5e6020c1c20057815b5142aa70b25a213e11035e5667fae98974",
     "app.js": "dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073",
-    "data.json": "93478c4283059e4574d12c10db0c02a906120d7351c492b1bc9cec71c33a9f23",
+    "data.json": "dee8aea692682ec8cef5333ac1f313ab226b9040c0dc7ba9044644076819bb3d",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "cb53aa005964530a9cd667c665e44f20ed59494b1b4c73ceefb58c7a9ceffa92",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "0b170acd58cf7fc4103314ad5713acbf336b4f2d0912e8ec0d6710ab00f1432e",
+    "learning-paths.json": "ea2d2dfb7d8918a83c3f61edf55f0aa41c992cd19860f05a1884061f540c250b",
     "library-index.html": "5a1d15e06311a7a35c01ce9d507da82470963b10ce23338b0101b7c4d2854fec",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
@@ -47,20 +41,17 @@
     "packs/digital-plumbing.zip": "9c246646e5eebcb8ec4814658495122fc586505f6b9f78152b526b958261f590",
     "packs/dollar-a-day.zip": "f6ceed9bbf92128d1f36724bbee8d04bf1ac4b81e8bbe36aed02df9ebb8621f5",
     "packs/index.json": "032d0ac1195a2c4585cf10d8381aedd8e47eb90b8343ad5e94a50b9e2b77af16",
-    "packs/website-qa.zip": "6b4805b87d1c9b00a15cc3067611b6ad48d97691ad9f5d2dbc552d561a6b14a8",
+    "packs/website-qa.zip": "fb4e52fcddb501f8c616e4c83aede8fc41b603c5cbebd94917c1610281610d81",
     "packs/wichita-google-ads.zip": "4b033918f3d1420d2d8d3b0e101893afbcb9dd910d16eb94178f84396878b326",
     "training.css": "abe9c40b0e3a6f5124b1bf5eba93c476cc09cbd4450261cc77bf82edc88b1147",
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
-    "verification-queue.csv": "90e61681cdcd531e7456a0c2d59c9555f3ffcafe426b0715edc295cb2badc0cd",
-    "verification-queue.html": "bfe89fccc061e6a918fbf506a718adcea9383034148b5922b5b3768a6b334867",
-    "verification-queue.json": "33781f4029073b4559e718839d20acdfe9cbe7757d46bab5886aed25401550bb"
+    "verification-queue.csv": "b5fabaa822f86051ba851e262448540f05c3216b0635a0e27d78119659575d4e",
+    "verification-queue.html": "c14611778a57dea585ab2de7bf1fb88df6da6458b1b86e1bc23d395d7687f03b",
+    "verification-queue.json": "744e0e2fdb4fc7bd3611cb97f6b031d7a3b2579ea2ba0ddc7b2765f23888b124"
   },
   "reviewedRecipes": {
-    "gct-goals-content-targeting": "31bf09e9af108a1ae58426236afabb250f352d9795cb788cb00a608a837ca347",
-    "management-communicate-iterate-delegate": "5af287cdedbfbc374b139a9a31c303c678f89f03276c1f854bef141794302769",
-    "personal-efficiency-do-delegate-delete": "071ad0e3658a97caa54351de5a393a1ab77ce8a6442551a7bd36a29614f5e595",
-    "systematization-content-checklists-software": "ae48ecbbbe96a7596b134490a3274d44b0e599549d149b6778665a332a9b8fb6",
-    "three-pillars-marketing-operations-finance": "9f9dfbab5e094bb9f978a90c5beac51a295f838f4fc1ad403ad810f266b44e59"
+    "create-dollar-a-day-ad-creatives": "dcca56f03cfb8b95398256fc8dd8036b0e2c87582dd8efa909885bcc36a95634",
+    "verify-xml-sitemap-exists-and-in-robotstxt": "3c903fadb7571c2259c6dda3447b99de4baa45e521226a7cb58465a3981d37aa"
   }
 }

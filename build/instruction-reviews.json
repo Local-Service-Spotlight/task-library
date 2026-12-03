@@ -1021,15 +1021,39 @@
       }
     },
     "create-dollar-a-day-ad-creatives": {
-      "source_sha256": "4f3496a79465355b6e5cd4a26923f93d822ec81fbbd8e8b0194d9f1b6ba4a1ff",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "015deb3de7099c5ea7d3ffd76fd902ee3981ddbecfb14790166a3a1b2b992cdc",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "d1c6adc8645ea52994879ad35fa82810a588595d1a021a62d2c2aad97aaa682e",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening asks for a source post and its dated response before preparing an ad.",
+            "evidence": "I inspected the opening at 390 and 1280 pixels. Both layouts show the task, its first action and the Topic guide control."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The recipe keeps the claim, rights and placement requirements attached to the actual export.",
+            "evidence": "The checklist distinguishes measured organic response, a proposed variant and later test results."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and interview collection are labelled separately.",
+            "evidence": "Both preview traces identify the expected destinations and successful responses at each width."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The bike shop example marks all metrics as fictional.",
+            "evidence": "The example records an unlaunched test and the source still identifies the missing dedicated article."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The promotion owner receives named assets and a hypothesis within the existing campaign scope.",
+            "evidence": "The phone and desktop copies of the prompt matched byte for byte and included the updated source link. Both scripts-off archives passed integrity checks."
+          }
+        }
       }
     },
     "create-quote-cards-from-strongest-statements": {
@@ -1681,15 +1705,39 @@
       }
     },
     "verify-xml-sitemap-exists-and-in-robotstxt": {
-      "source_sha256": "091693c87228ac70ecf43157589b997c62355a25a8d59ed1a5e03e468cd99690",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "fe182d21ddd27a330977383b0287e2d91ed74e0ac4a994314302dd44b6faa598",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "d11b14431c027b88741a7a86e67980f87b0330e313ad21e69a3e745eb3bf2b2a",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening asks the reader to compare the sitemap with links visitors can follow.",
+            "evidence": "I inspected the opening at 390 and 1280 pixels. Both layouts show the task, its first action and the Topic guide control."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The operator checks listed destinations, then checks navigation for omitted priority pages and repeats both after a move.",
+            "evidence": "I compared the steps and completion criteria with the actual 53-address review."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The quality guide and both authors’ accounts are reachable.",
+            "evidence": "Both preview traces identify the expected destinations and successful responses at each width."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "Liana and Dennis each describe the webinar from their own perspective.",
+            "evidence": "I independently followed all three links on phone and desktop and saw both author accounts. The separate fictional example illustrates a custom map."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The site owner gets each exception, its evidence and the intended destination. Search Console processing remains separately observable.",
+            "evidence": "The phone and desktop copies of the prompt matched byte for byte and included the updated source link. Both scripts-off archives passed integrity checks."
+          }
+        }
       }
     },
     "audit-local-service-website": {

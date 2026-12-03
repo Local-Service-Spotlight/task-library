@@ -9,7 +9,7 @@ status: complete
 
 # Verify XML sitemap exists and in robots.txt
 
-Search tools need a clear list of the pages you want found. This guide helps you check that list and where it is shared. Start with the site’s real sitemap address, not a file name guessed from another site.
+A sitemap lists the pages you want search tools to find. People also need links they can follow to those pages. As part of the [website quality check](https://blitzmetrics.com/website-qa-audit/), compare the list with the paths people use.
 
 **The path:** Actual sitemap → Intended canonical URLs → Discovery records → Exact gaps.
 
@@ -23,27 +23,35 @@ Search tools need a clear list of the pages you want found. This guide helps you
 
 ## First-run prompt
 
-> Use the supplied site and intended canonical-page inventory. Find and parse the actual configured sitemap, compare its contents and robots reference, and inspect Search Console only with actual access. Make authorized supported-source fixes and return public versus account evidence separately without promising indexing.
+> Find and parse the configured sitemap. Compare its entries with the intended public pages, the paths visitors can follow and the sitemap address in robots.txt. For a move, test the same paths on the new site. Make authorized repairs at the source. Record public checks and any available Search Console evidence separately.
 
 ## Steps
 1. Read robots.txt and the site’s supported sitemap settings to find the actual address. It may be an index, a core WordPress sitemap, a custom path or a query URL. A 404 at /sitemap_index.xml does not fail a site with another valid configured sitemap.
 2. Read the real response and parse its contents as the intended sitemap format, not an HTML error behind a 200 status. For an index, follow and check its child sitemaps and count unique page URLs separately from index entries.
 3. Compare listed URLs with intended canonical public search pages, not every CMS row. Drafts, private pages, noindexed variants and intentionally excluded archives need not be added just to match a total. Investigate meaningful missing pages and stale/redirecting entries.
 4. Check representative or fully scoped listed URLs for actual status, canonical destination and visibility intent, recording coverage. A crawler cannot alone find every unlinked CMS page; use the known inventory too.
-5. Verify the robots Sitemap declaration points to the actual accessible map as required by the house checklist. Google also accepts other submission methods, so a missing robots line is a house discovery gap rather than proof the map can never be found.
-6. In the correct Search Console property, inspect the actual submission/processing status and last-read date when access exists. An authorized submission can be made under the existing job, but submitted, processed and indexed URLs are different states. Without access, finish public checks and leave this account result unknown.
-7. Repair the exact supported sitemap/robots source already in scope. Do not cycle an unrelated SEO plugin or replace a valid map path by habit. Preserve private exclusions and intentional verified cross-site configurations.
-8. Recheck the normal sitemap and robots responses after changes and record current Search Console evidence separately. A successful submission is a hint, not a guarantee Google downloads, indexes or ranks every listed page.
+5. Follow the main menu, blog and key service pages. Compare the public pages you reach on this site with the entries across all child maps. Then work back from each priority entry. Find a page that links to it in context and follow that link. For a move, test the old addresses and the same paths on the new site. Record the starting page, link, final address, status and intended destination. Give each missing page, stale entry or deliberate exclusion a reason and an owner.
+6. Verify the robots Sitemap declaration points to the actual accessible map as required by the house checklist. Google also accepts other submission methods, so a missing robots line is a house discovery gap rather than proof the map can never be found.
+7. In the correct Search Console property, inspect the actual submission/processing status and last-read date when access exists. An authorized submission can be made under the existing job, but submitted, processed and indexed URLs are different states. Without access, finish public checks and leave this account result unknown.
+8. Repair the exact supported sitemap/robots source already in scope. Do not cycle an unrelated SEO plugin or replace a valid map path by habit. Preserve private exclusions and intentional verified cross-site configurations.
+9. Recheck the normal sitemap and robots responses after changes and record current Search Console evidence separately. A successful submission is a hint, not a guarantee Google downloads, indexes or ranks every listed page.
 
 ## Definition of done (QA checklist)
 
 - [ ] The real configured sitemap and child maps parse and are accessible in the scoped checks.
 - [ ] Contents match intended canonical public pages, with exclusions and coverage explicit.
+- [ ] I compared visitor links with the map and followed a link to each priority entry. After a move, I checked that old addresses and new links still reach the intended pages. Each exception has an owner.
 - [ ] The house robots declaration uses the actual map, while alternative Google discovery methods remain recognized.
 - [ ] Search Console submission, processing and actual indexing remain separate evidence states.
 - [ ] Authorized source changes are publicly rechecked without inventing path or plugin requirements.
 
 ## Example(s)
+
+On December 2, 2026, we followed a link from [Liana Ling’s blog](https://lianaling.com/blog/) to [her account of hosting a live page review](https://lianaling.com/i-hosted-dennis-yu-to-grade-pages-in-public/). She links to [Dennis Yu’s account of the same session](https://dennisyu.com/liana-ling-hosted-the-lamont-brothers-webinar/). His article links back to hers.
+
+For a move, record both articles and test the links in both directions, even if your export lists only one. Each site owns its own article. Check the other site’s address as a link destination and keep its page in that site’s inventory.
+
+**Practice case**
 
 **Fictional teaching example — no sitemap was requested.** Maple Cycle’s robots file names `https://maplecycle.example/?sitemap=1`. That map contains the intended public pages. The familiar `/sitemap_index.xml` URL returns 404.
 
@@ -84,5 +92,5 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Review and evidence still needed
 
-The source contributor status is preserved. It is not certification of this draft or proof of account access, completed work or a live outcome. The worked example teaches the method and is explicitly fictional.
+The blog example records the links we followed. The practice case is fictional. Keep separate evidence for the sitemap, any move and the receiving owner’s review.
 - Actual sitemap provider, intended public inventory and Search Console readback require the site.
