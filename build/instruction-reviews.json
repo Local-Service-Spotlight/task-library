@@ -4604,37 +4604,37 @@
       }
     },
     "publish-seo-tree-site-directory": {
-      "source_sha256": "b9294a884d2541559da9df311a0ebd3fe9c26da52b4213677d2383e378bda6f0",
-      "reviewed_at": "2026-12-02",
-      "reviewer": "Home Codex, independent written-instruction and reader review",
-      "scope": "Exact directory guide, its cited destinations, first screens, new checklist item and saved downloads at two widths. Protected publication and field execution have separate records.",
+      "source_sha256": "a548c240a5aee45005fa99d50c6a1ce5447bd13d89a8848960e80f8ddf2f95b5",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact source, case evidence, phone and desktop previews, destination results and downloaded prompts.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "The opening says what the map lets a reader find and gives the worker a concrete starting point.",
-            "evidence": "The guide begins “Help readers see what your site covers and where to go next.” It then ties the map to the checked page list and the person’s or business’s home. I read the three sentences and viewed the four visible stages at 390 × 844 and 1280 × 800. A manual Flesch–Kincaid Grade Level check yielded about 2.9 (40 words, 45 syllables and three sentences)."
+            "reason": "The opening tells readers how to find their next page.",
+            "evidence": "The phone and desktop previews show the directory task and its four steps."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The worker can compare a repeated claim on a real service card, in the visible FAQ and in the structured answer with the same business’s maintained service or pricing page.",
-            "evidence": "I compared the full old and new guides. One acceptance checkbox was inserted. It distinguishes planning ranges, checks the actual destination for a link promising a quote, and calls for correcting an outdated provider ID or offer link on a copy. Existing prerequisites, private tracking, builder protection and the authorized publishing step remain visible."
+            "reason": "Readers pair every town name with a guide and check the path back.",
+            "evidence": "The steps distinguish the main list, menu and footer and ask readers to test excluded names."
           },
           "links": {
             "state": "pass",
-            "reason": "Each named prerequisite, primary reference and receiving task leads to the matching resource.",
-            "evidence": "I counted all 21 Markdown link occurrences, 19 distinct label-and-URL pairs and 17 distinct URLs. All 17 current destinations returned 200. I checked the recorded titles, including the hierarchy prerequisite, Asset Tracker, page-placement guide, Money Tree and Google’s structured-data reference. Article Guidelines appears three times with the same label."
+            "reason": "The guide links to the Asset Tracker, the method and the related tasks.",
+            "evidence": "The preview check recorded HTTP 200 for all 17 destinations."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The item uses observable facts from the business’s own pages and preserves the difference between an indicative range and an offer for a particular job.",
-            "evidence": "I compared the new item with the signed private source reviews for the actual service-name, identity and price discrepancies. The public item gives no client name, rate, private detail, financial outcome or ranking claim. The existing teaching example is identified as fictional. The checkbox and public-proof notes were legible at both checked widths and the modal fit the viewport."
+            "reason": "The anonymous case matches the checked public directory and identifies the swap as a local exercise.",
+            "evidence": "The public list reached 28 guides. Swapping two destinations in a complete preview left 50 correct pairs."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The directory and remaining discrepancies go to the existing publisher and page-placement tasks, and measured offer questions go to the Money Tree task.",
-            "evidence": "Both saved first-run prompts contain the exact generated guide and the new item once. The downloads are identical (15,278 bytes, SHA-256 ecae581f39d3d33fab3946b5465340dbfa7ff8f330d971c160eb78f0583405aa). Both scripts-off archives passed ZIP integrity and contained the same source guide with its generated library context. The contributor’s needs-work status and real-execution requirements are unchanged."
+            "reason": "Editors record each gap for the publisher and date the public recheck.",
+            "evidence": "The two downloaded prompts matched at 16,634 bytes and included the paired link exercise."
           }
         }
       }

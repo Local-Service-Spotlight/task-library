@@ -33,9 +33,13 @@ Help readers see what your site covers and where to go next. This guide builds a
 
 ### Check a service-area directory
 
-Start with the towns the business confirms it serves. Open each town link from the main list as a signed-out visitor. Record the town, the final URL and the canonical URL in the [Asset Tracker](https://blitzmetrics.com/the-asset-tracker/) or its linked worklist. Two cards can open the same guide, and a card can send a reader straight back to the directory. Count distinct town guides reached from the main list. Record any others found only in the menu or footer.
+Use one row per town in the [Asset Tracker](https://blitzmetrics.com/the-asset-tracker/) or its linked worklist. Ask the business which towns belong in the directory and which to leave out. Pair each approved town with its expected guide URL before you test.
 
-On each guide, follow the link back to the directory and check what its label promises. Compare any advertised total with the verified town list. A service area and a physical branch are different facts. If only the town name changes between guides, record the missing local evidence.
+1. Open the directory signed out on a phone and a desktop. Copy each visible town label and follow its link. Record the final URL and the page’s declared canonical URL. Check that the heading and local details describe the town the reader chose. Flag a wrong town, a duplicate destination or a link straight back to the directory.
+2. Count each approved town once when its name in the main list leads directly to the right guide. Report that count out of all approved towns. Mark guides reachable only from the menu or footer separately. Flag any excluded town still advertised, even if its card goes nowhere.
+3. On every guide, copy the exact return link wording and follow it. Check the destination and compare any promised count with both the approved list and the guides readers can reach there. Give the publisher the mismatched rows. Repeat the check on the public pages after a correction and date the results.
+
+A service area and a physical branch are different facts. If only the town name changes between guides, record the missing local evidence.
 
 ### Check job photos by town
 
@@ -55,13 +59,17 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 
 - [ ] The directory preserves its real source and route and represents the scoped published structure honestly.
 - [ ] Clickable visual, text outline and actual destinations match, with meaningful first-screen content.
-- [ ] For a service-area directory, each town in scope has a verified guide or a recorded reason it is missing. The main list, menu and footer counts identify where readers can reach each distinct guide. Return links, count labels and any local job claims have been checked.
+- [ ] Each approved town label opens its own guide from the main list, or the worklist names the gap. Record menu and footer placements separately. Check for excluded towns, follow every return link, compare its exact wording with the directory and verify local job claims.
 - [ ] On each town or service page, compare service names, prices and eligibility rules in cards, visible FAQs and structured answers with the business’s current service or pricing page. Label planning ranges as such. If a link promises a quote, check that it opens the business’s current quote request. On copies, correct outdated provider IDs and offer links using the business’s official pages.
 - [ ] Proof types and public/private boundaries remain truthful; normal public readback is recorded.
 - [ ] The exact output, source revision, reviewer evidence and remaining owner action are saved.
 - [ ] For any reader-facing output, the short grade-five opening states the reader’s useful outcome and supporting method or proof. The body delivers that promise; a useful authentic visual appears in the first screen. Retain exact text and quoted reviewer evidence.
 
 ## Example(s)
+
+**What we found in a service directory.** In December 2026 we checked 52 town guides. All 52 opened. The main list led to 28 of them. The other 24 appeared only in the footer. Two extra cards named towns the business had excluded and sent readers back to the directory. Every guide had a “See all 30 towns” link. That number matched the card count, yet only 28 cards took a reader to a town guide.
+
+**Try swapping two links in a local copy.** We started with a preview where all 52 names matched their guides. We deliberately exchanged two destinations and kept the labels in place. The list still had 52 different URLs, but only 50 names led to the right guide. Try this with two similar names in your own preview. Your check should flag both rows. Restore the links and test again.
 
 **Fictional teaching example. This is not a client result or proof of a completed run.**
 
