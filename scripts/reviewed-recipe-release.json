@@ -1,11 +1,11 @@
 {
   "editorialSources": {
-    "build/.cache/google-ads-analyzer.md": "f1bc8c3c57caeccf5abb4eba86378d289b542be4150994acd22f1c57f169967e",
-    "build/registry.json": "c48f3577ce3baccc5128af465f3c0b3aaf78235f252463419f207f0eda1fbc83"
+    "dashboard/index.html": "ccda2b5d106ce79ed15c1c87194b0fb36dd340581164726c58046ba9d3bb4cbf"
   },
-  "firstPublicationFrom": "245c999aa89a8ce5da62d465a4cf1d69a9f31d9c",
+  "firstPublicationFrom": "a6697c31a1d39bcee04bd352be85292665476c04",
   "previousRecipes": {
-    "google-ads-analyzer": "6f78bc3ec59c825b10212bbfd4db763cfe9471789e7db0c33fa3ba66f70c2d31"
+    "google-ads-analyzer": "57517c3410e12f99a8f5fa28edd5e5f2f187abca2cd84b6daffcb494dbda3547",
+    "link-all-content-back-to-personal-brand-site": "fca5797a1223c4d3267b7196df92628d2e3b84e4851a3658e719e30e85bdf444"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -20,7 +20,7 @@
     "app.js": "43004a3222f9e55302f51fc5d965aa6bf72b17d7c18467c5bf8b6e4996eec46d",
     "data.json": "131c7b6e99bac57dc6eae3648cb53d6e0fc5a839d4bd3a00ac90d10bb3ef5ea2",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
-    "index.html": "d84f5e063679557c59fc8d0dda980855c1e1ff582b72c9d186af824145158cb1",
+    "index.html": "ccda2b5d106ce79ed15c1c87194b0fb36dd340581164726c58046ba9d3bb4cbf",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
     "learning-paths.json": "24afac036bee169340a0ae6572d27f34272e84577bc132219dbc2bfa785c012c",
@@ -50,6 +50,7 @@
     "verification-queue.json": "3856201838a3de625f9b108339b93a8b0d59a136447284c6148473f8450b30d0"
   },
   "reviewedRecipes": {
-    "google-ads-analyzer": "57517c3410e12f99a8f5fa28edd5e5f2f187abca2cd84b6daffcb494dbda3547"
+    "google-ads-analyzer": "57517c3410e12f99a8f5fa28edd5e5f2f187abca2cd84b6daffcb494dbda3547",
+    "link-all-content-back-to-personal-brand-site": "fca5797a1223c4d3267b7196df92628d2e3b84e4851a3658e719e30e85bdf444"
   }
 }
