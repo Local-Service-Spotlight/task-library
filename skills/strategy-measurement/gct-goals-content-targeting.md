@@ -3,13 +3,13 @@ name: gct-goals-content-targeting
 description: "Make sure your team knows what its work should achieve and who it should help."
 category: Strategy & Measurement
 stage: —
-definitive_article: /9-triangles-framework-scalable-home-service-businesses/
+definitive_article: https://theninetriangles.com/gct/
 status: complete
 ---
 
 # GCT (Goals, Content, Targeting)
 
-Make sure your team knows what its work should achieve and who it should help. This guide puts the goal, proof and people on one page. Start with one clear result you want, then choose the content and its audience.
+Use the [Goals, Content, Targeting triangle](https://theninetriangles.com/gct/) to plan a campaign before you spend money. Write the result you want, the proof you have and who needs to see it.
 
 **The path:** Goal → Content that supports it → People to reach → Checked brief
 
@@ -38,10 +38,13 @@ Quality assurance (QA) means checking the result against its agreed requirements
 - [ ] Goal, Content and Targeting are specific, supported and in that order.
 - [ ] The result has a measurable or observable pass rule appropriate to the work.
 - [ ] The brief and grade-five context are saved with the actual next task and owner.
+- [ ] For a campaign, the brief names a number, a time frame and the source that will show whether the team hit the goal.
 
 ## Example(s)
 
-**Fictional teaching example. This is not a client result or proof of a completed run.**
+The chapter uses Donnivin Brown’s Houston air conditioning work. A photo from one job can show the work to local homeowners. To use it in a campaign, check the source and permission, then ask the owner for a target number of inquiries and a time frame. A photo alone cannot tell you how many inquiries came in.
+
+**Practice case**
 
 A fictional repair shop wants readers to know when to stop using a leaking heater and call for help. Its content uses the technician’s checked steps and real photos. The audience is local homeowners with that problem. The guide passes when a reviewer can follow the safety and booking steps; no sales figure is invented.
 
@@ -65,7 +68,7 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Maintained source guide](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [How the Nine Triangles apply to a home-service business](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=gct-goals-content-targeting#task-gct-goals-content-targeting)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
@@ -73,6 +76,4 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Review and evidence still needed
 
-The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
-
-A relevant real execution, source evidence, independent reviewer and accepted handoff remain to be recorded. The fictional example teaches the method and does not fill a real-run evidence gap. The opening and full method need a named semantic reviewer; the task-specific path is source guidance, with visible desktop/mobile presentation still to check.
+The original contributor marked this guide `complete`. The home-service essay has a separate review open. When you use these steps on a real job, save the inputs, result, independent review and handoff in that run. The practice case is fictional.

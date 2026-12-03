@@ -3,13 +3,13 @@ name: management-communicate-iterate-delegate
 description: "Help your team finish the right work without late surprises."
 category: Strategy & Measurement
 stage: —
-definitive_article: /9-triangles-framework-scalable-home-service-businesses/
+definitive_article: https://theninetriangles.com/cid/
 status: complete
 ---
 
 # Management (Communicate, Iterate, Delegate)
 
-Help your team finish the right work without late surprises. This guide sets clear owners, early checks and useful next steps. Start with one assigned task and what a good result looks like.
+Use the [Communicate, Iterate, Delegate triangle](https://theninetriangles.com/cid/) to catch a mistake before your team repeats it. Ask to see the first small piece of work while there is still time to change course.
 
 **The path:** Clear assignment → Early check → Small correction → Verified handoff
 
@@ -38,10 +38,13 @@ Quality assurance (QA) means checking the result against its agreed requirements
 - [ ] The assignment has an accepted owner, scope, deadline and pass criteria.
 - [ ] Early review and corrections have actual saved evidence.
 - [ ] Handoff and any responsibility change are confirmed; unresolved work stays visible.
+- [ ] The receiving owner can repeat the check that caught the problem and see whether the correction worked.
 
 ## Example(s)
 
-**Fictional teaching example. This is not a client result or proof of a completed run.**
+In the [review of three Task Library guides](https://github.com/Local-Service-Spotlight/task-library/pull/129#issuecomment-7362924119), we checked two ways to reach each chapter. An opening link could work while the main button still sent readers elsewhere. The reviewer opened both on a phone layout and a desktop layout. All twelve actions reached the intended chapter. Give the next editor that same two-link check.
+
+**Practice case**
 
 A fictional manager assigns a service-page draft with a real source and a Friday due date. The early outline targets the wrong town, so the manager corrects it before writing. The revised draft passes its content check but still awaits publishing access. The tracker shows a checked draft, not a live page.
 
@@ -65,7 +68,8 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Maintained source guide](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [The leadership guide](https://blitzmetrics.com/cid-leadership/)
+- [How the Nine Triangles apply to a home-service business](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=management-communicate-iterate-delegate#task-management-communicate-iterate-delegate)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
@@ -73,6 +77,4 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Review and evidence still needed
 
-The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
-
-A relevant real execution, source evidence, independent reviewer and accepted handoff remain to be recorded. The fictional example teaches the method and does not fill a real-run evidence gap. The opening and full method need a named semantic reviewer; the task-specific path is source guidance, with visible desktop/mobile presentation still to check.
+The original contributor marked this guide `complete`. The home-service essay has a separate review open. When you use these steps on a real job, save the inputs, result, independent review and handoff in that run. The practice case is fictional.

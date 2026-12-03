@@ -2041,15 +2041,39 @@
       }
     },
     "gct-goals-content-targeting": {
-      "source_sha256": "f7f8bf780069e10fa60045e800b116400d2b6510795725add3c9aa1350bb7ee0",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "c160bf0861d2408d6cf9a64cd1f6777cd6129578551d96c3adec734418c3c5cd",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "4b6cc03db674a3124b558c2e88827147edaafe5bff347585bfcfa448ce7fe3ed",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The brief starts with the result, proof and intended reader.",
+            "evidence": "I inspected the opening at 390 and 1280 pixels. Both layouts show the task, its first action and the Topic guide control."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The sequence and completion checks preserve the goal against which the campaign will be measured.",
+            "evidence": "The recipe asks for a target, period and measurement source for ads and an observable result for a guide."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The main control and opening link reach Goals, Content, Targeting triangle.",
+            "evidence": "I checked both preview traces for successful navigation to https://theninetriangles.com/gct/ and the separate links to the method and the home-service example."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "Donnivin Brown’s Houston example illustrates how to choose specific material.",
+            "evidence": "I checked his appearance in the GCT chapter. The guide asks the owner for a target and marks the practice exercise as fictional."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The saved brief goes to production and then weekly measurement.",
+            "evidence": "The phone and desktop copies of the prompt matched byte for byte and included the chapter. Both scripts-off archives passed integrity checks."
+          }
+        }
       }
     },
     "kill-underperformers-scale-winners": {
@@ -2137,15 +2161,39 @@
       }
     },
     "management-communicate-iterate-delegate": {
-      "source_sha256": "959962728fdf4268c18576c7ce1b95cb48c7f151f5b3dc91409eeb78e277f0a3",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "f3909f556cf63ebfad4b47f4a34d95bbb89938f42397416efccaac78b396eea8",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "88f6129d900772d97eaa9a623f5864e2a3a87b9d28d63a8b6183ff6802db288d",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The first small submission gives the reviewer something concrete to correct.",
+            "evidence": "I inspected the opening at 390 and 1280 pixels. Both layouts show the task, its first action and the Topic guide control."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The owner confirms the assignment, tests a correction and hands over a repeatable check.",
+            "evidence": "I matched the early review step to the chapter’s ten percent example."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The main control and opening link reach Communicate, Iterate, Delegate triangle.",
+            "evidence": "I checked both preview traces for successful navigation to https://theninetriangles.com/cid/ and the separate links to the method and the home-service example."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example identifies the two different controls a reviewer must exercise.",
+            "evidence": "I opened the cited release record for the three guides and verified its twelve reported actions."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Training and repeatable process problems go to their respective guides.",
+            "evidence": "The phone and desktop copies of the prompt matched byte for byte and included the chapter. Both scripts-off archives passed integrity checks."
+          }
+        }
       }
     },
     "map-how-ring-methods": {
@@ -2209,15 +2257,39 @@
       }
     },
     "personal-efficiency-do-delegate-delete": {
-      "source_sha256": "ef0f902a3eff9958b1ea7c46ec2aa29fc9ad1a715720d89330cb49e88f459a88",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "8f995db2559ccce12465f82e3e7b127d65567b12965405c145a060e14c06cfcd",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "67a73f9fd08f7d9a92e37d44ecc7f320e1469de71f56848265a34c6458da9e06",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening gives an inbox owner three actions and keeps the next check with a delegated task.",
+            "evidence": "I inspected the opening at 390 and 1280 pixels. Both layouts show the task, its first action and the Topic guide control."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The instructions account for previous work, ownership, retention and pending actions.",
+            "evidence": "I read the triage steps and checked the example against the open-item completion rule."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The main control and opening link reach Do, Delegate, Delete triangle.",
+            "evidence": "I checked both preview traces for successful navigation to https://theninetriangles.com/ddd/ and the separate links to the method and the home-service example."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The delegation example draws on Dennis’s account of routing questions.",
+            "evidence": "I checked the decision questions in Agents Own It. The vendor exercise is explicitly fictional."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The management guide receives open dependencies and accepted assignments.",
+            "evidence": "The phone and desktop copies of the prompt matched byte for byte and included the chapter. Both scripts-off archives passed integrity checks."
+          }
+        }
       }
     },
     "run-content-factory-on-any-engine": {
@@ -2359,27 +2431,75 @@
       }
     },
     "systematization-content-checklists-software": {
-      "source_sha256": "c220784a16445be8597385584af173b29f16c05f458c2ce7a3a8824a322de4a2",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "9d0ad9f1151ee6c54b7cd7897d7f58fc29de68b85f4902b549eff85ffecd3338",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "f67db1bb4b45d614d4811300803ec0c70398ca31f5a6841c8f3ea1ea75234f50",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The reader starts with real work, watches another operator follow the steps and selects a repeatable check.",
+            "evidence": "I inspected the opening at 390 and 1280 pixels. Both layouts show the task, its first action and the Topic guide control."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The recipe asks operators to distinguish a judgment call from a test they can automate.",
+            "evidence": "The chapter and completion checks require a documented method, observed tests and defined exceptions."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The main control and opening link reach Content, Checklists, Software triangle.",
+            "evidence": "I checked both preview traces for successful navigation to https://theninetriangles.com/ccs/ and the separate links to the method and the home-service example."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The guide uses the actual review of twenty teaching guides.",
+            "evidence": "I checked the linked release record. It reports eighty actions across two destinations and two widths. The invoice exercise is labelled as practice."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Operators keep unresolved decisions visible when passing repeatable work to a tool.",
+            "evidence": "The phone and desktop copies of the prompt matched byte for byte and included the chapter. Both scripts-off archives passed integrity checks."
+          }
+        }
       }
     },
     "three-pillars-marketing-operations-finance": {
-      "source_sha256": "c881c989d49eb4a660d25946f5dc544bb53b625b220c0ac29df626e305c7ce2c",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "5a736657bf34e027527bba29b9a57b9ce7323f67097a16a29b7246e1745bea43",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "07debc531618f914a8e5deeb4e14694cf0be581dec25387d203d0590c0f0daa4",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "Tracing one sale connects demand, delivery and the cost of the work.",
+            "evidence": "I inspected the opening at 390 and 1280 pixels. Both layouts show the task, its first action and the Topic guide control."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The reader must compare the same work across functions and identify missing data.",
+            "evidence": "I checked the three definitions against the chapter and the completed example against the stated measurement rule."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The main control and opening link reach Marketing, Operations, Finance triangle.",
+            "evidence": "I checked both preview traces for successful navigation to https://theninetriangles.com/mof/ and the separate links to the method and the home-service example."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "Dennis identifies Albert Casey as his mentor and describes the organizations he led.",
+            "evidence": "I read the cited account and the chapter. The service-job application and fictional shop exercise make the limits of missing finance records explicit."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The assigned manager gets the proposed action and the reporting owner gets the underlying observations.",
+            "evidence": "The phone and desktop copies of the prompt matched byte for byte and included the chapter. Both scripts-off archives passed integrity checks."
+          }
+        }
       }
     },
     "update-client-success-tracker": {

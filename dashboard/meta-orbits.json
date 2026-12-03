@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T00:07:23+00:00",
+ "generatedAt": "2026-12-03T05:10:06+00:00",
  "countDefinition": "Verified meta-article sources explicitly classified by the recorded evidence method and linked to the normalized canonical hub. Unknown is never coerced to zero.",
  "strengthBands": [
   {
@@ -35,11 +35,11 @@
   }
  ],
  "stats": {
-  "articleHubs": 56,
-  "definitiveArticles": 19,
+  "articleHubs": 61,
+  "definitiveArticles": 24,
   "verifiedMetaArticles": 90,
   "metaOrbitHubsWithEvidence": 15,
-  "metaOrbitHubsUnknown": 41
+  "metaOrbitHubsUnknown": 46
  },
  "hubs": [
   {
@@ -47,18 +47,13 @@
    "url": "https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/",
    "state": "wip",
    "articleKind": "topic-hub",
-   "taskCount": 7,
-   "completeTaskCount": 7,
+   "taskCount": 2,
+   "completeTaskCount": 2,
    "importance": 3,
-   "importanceTotal": 21,
+   "importanceTotal": 6,
    "taskSlugs": [
     "content-strategy-90-greatest-hits-10-new",
-    "gct-goals-content-targeting",
-    "kill-underperformers-scale-winners",
-    "management-communicate-iterate-delegate",
-    "personal-efficiency-do-delegate-delete",
-    "systematization-content-checklists-software",
-    "three-pillars-marketing-operations-finance"
+    "kill-underperformers-scale-winners"
    ],
    "metaArticleCount": null,
    "metaCountStatus": "unknown",
@@ -356,49 +351,6 @@
    ]
   },
   {
-   "key": "blitzmetrics.com/dad",
-   "url": "https://blitzmetrics.com/dad",
-   "state": "wip",
-   "articleKind": "unknown",
-   "taskCount": 20,
-   "completeTaskCount": 10,
-   "importance": 5,
-   "importanceTotal": 98,
-   "taskSlugs": [
-    "analyze-cost-per-result-and-engagement",
-    "boost-one-minute-videos-for-personal-branding",
-    "build-audience-layers",
-    "create-facebook-instagram-campaigns-with-location-targeting",
-    "create-youtube-campaigns-using-aducate-model",
-    "execute-switch-boost-to-target-new-audiences",
-    "execute-switch-boosts-to-new-audiences",
-    "identify-signals-worth-amplifying",
-    "kill-underperforming-ads",
-    "run-dollar-a-day-campaign-on-winning-content",
-    "run-multiple-simultaneous-tests",
-    "scale-winners-by-increasing-budget-gradually",
-    "sequence-content-cold-warm-conversion",
-    "sequence-content-from-awareness-to-conversion",
-    "set-1-day-budget-per-ad-set",
-    "set-up-digital-plumbing-pixels-tracking",
-    "set-up-meta-business-manager-and-public-figure-pages",
-    "set-up-tiktok-campaigns",
-    "use-dollar-a-day-to-influence-media-coverage",
-    "verify-prerequisites-product-customers-content"
-   ],
-   "metaArticleCount": null,
-   "metaCountStatus": "unknown",
-   "metaOrbitStrength": null,
-   "metaOrbitTier": "Unknown",
-   "metaArticles": [],
-   "taskMetaCounts": null,
-   "tasksWithMeta": null,
-   "taskCoverage": null,
-   "priorityCoverage": null,
-   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Fblitzmetrics.com%2Fdad",
-   "records": []
-  },
-  {
    "key": "blitzmetrics.com/definitive-article-guide",
    "url": "https://blitzmetrics.com/definitive-article-guide/",
    "state": "wip",
@@ -461,6 +413,49 @@
    "taskCoverage": null,
    "priorityCoverage": null,
    "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Fblitzmetrics.com%2Fdigital-plumbing",
+   "records": []
+  },
+  {
+   "key": "blitzmetrics.com/dollar-a-day",
+   "url": "https://blitzmetrics.com/dollar-a-day/",
+   "state": "wip",
+   "articleKind": "topic-hub",
+   "taskCount": 20,
+   "completeTaskCount": 10,
+   "importance": 5,
+   "importanceTotal": 98,
+   "taskSlugs": [
+    "analyze-cost-per-result-and-engagement",
+    "boost-one-minute-videos-for-personal-branding",
+    "build-audience-layers",
+    "create-facebook-instagram-campaigns-with-location-targeting",
+    "create-youtube-campaigns-using-aducate-model",
+    "execute-switch-boost-to-target-new-audiences",
+    "execute-switch-boosts-to-new-audiences",
+    "identify-signals-worth-amplifying",
+    "kill-underperforming-ads",
+    "run-dollar-a-day-campaign-on-winning-content",
+    "run-multiple-simultaneous-tests",
+    "scale-winners-by-increasing-budget-gradually",
+    "sequence-content-cold-warm-conversion",
+    "sequence-content-from-awareness-to-conversion",
+    "set-1-day-budget-per-ad-set",
+    "set-up-digital-plumbing-pixels-tracking",
+    "set-up-meta-business-manager-and-public-figure-pages",
+    "set-up-tiktok-campaigns",
+    "use-dollar-a-day-to-influence-media-coverage",
+    "verify-prerequisites-product-customers-content"
+   ],
+   "metaArticleCount": null,
+   "metaCountStatus": "unknown",
+   "metaOrbitStrength": null,
+   "metaOrbitTier": "Unknown",
+   "metaArticles": [],
+   "taskMetaCounts": null,
+   "tasksWithMeta": null,
+   "taskCoverage": null,
+   "priorityCoverage": null,
+   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Fblitzmetrics.com%2Fdollar-a-day%2F",
    "records": []
   },
   {
@@ -2975,6 +2970,102 @@
    "records": []
   },
   {
+   "key": "theninetriangles.com/ccs",
+   "url": "https://theninetriangles.com/ccs/",
+   "state": "ready",
+   "articleKind": "topic-hub",
+   "taskCount": 1,
+   "completeTaskCount": 1,
+   "importance": 3,
+   "importanceTotal": 3,
+   "taskSlugs": [
+    "systematization-content-checklists-software"
+   ],
+   "metaArticleCount": null,
+   "metaCountStatus": "unknown",
+   "metaOrbitStrength": null,
+   "metaOrbitTier": "Unknown",
+   "metaArticles": [],
+   "taskMetaCounts": null,
+   "tasksWithMeta": null,
+   "taskCoverage": null,
+   "priorityCoverage": null,
+   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Ftheninetriangles.com%2Fccs%2F",
+   "records": []
+  },
+  {
+   "key": "theninetriangles.com/cid",
+   "url": "https://theninetriangles.com/cid/",
+   "state": "ready",
+   "articleKind": "topic-hub",
+   "taskCount": 1,
+   "completeTaskCount": 1,
+   "importance": 3,
+   "importanceTotal": 3,
+   "taskSlugs": [
+    "management-communicate-iterate-delegate"
+   ],
+   "metaArticleCount": null,
+   "metaCountStatus": "unknown",
+   "metaOrbitStrength": null,
+   "metaOrbitTier": "Unknown",
+   "metaArticles": [],
+   "taskMetaCounts": null,
+   "tasksWithMeta": null,
+   "taskCoverage": null,
+   "priorityCoverage": null,
+   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Ftheninetriangles.com%2Fcid%2F",
+   "records": []
+  },
+  {
+   "key": "theninetriangles.com/ddd",
+   "url": "https://theninetriangles.com/ddd/",
+   "state": "ready",
+   "articleKind": "topic-hub",
+   "taskCount": 1,
+   "completeTaskCount": 1,
+   "importance": 3,
+   "importanceTotal": 3,
+   "taskSlugs": [
+    "personal-efficiency-do-delegate-delete"
+   ],
+   "metaArticleCount": null,
+   "metaCountStatus": "unknown",
+   "metaOrbitStrength": null,
+   "metaOrbitTier": "Unknown",
+   "metaArticles": [],
+   "taskMetaCounts": null,
+   "tasksWithMeta": null,
+   "taskCoverage": null,
+   "priorityCoverage": null,
+   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Ftheninetriangles.com%2Fddd%2F",
+   "records": []
+  },
+  {
+   "key": "theninetriangles.com/gct",
+   "url": "https://theninetriangles.com/gct/",
+   "state": "ready",
+   "articleKind": "topic-hub",
+   "taskCount": 1,
+   "completeTaskCount": 1,
+   "importance": 3,
+   "importanceTotal": 3,
+   "taskSlugs": [
+    "gct-goals-content-targeting"
+   ],
+   "metaArticleCount": null,
+   "metaCountStatus": "unknown",
+   "metaOrbitStrength": null,
+   "metaOrbitTier": "Unknown",
+   "metaArticles": [],
+   "taskMetaCounts": null,
+   "tasksWithMeta": null,
+   "taskCoverage": null,
+   "priorityCoverage": null,
+   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Ftheninetriangles.com%2Fgct%2F",
+   "records": []
+  },
+  {
    "key": "theninetriangles.com/ldt",
    "url": "https://theninetriangles.com/ldt/",
    "state": "ready",
@@ -3020,6 +3111,30 @@
    "taskCoverage": null,
    "priorityCoverage": null,
    "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Ftheninetriangles.com%2Fmaa%2F",
+   "records": []
+  },
+  {
+   "key": "theninetriangles.com/mof",
+   "url": "https://theninetriangles.com/mof/",
+   "state": "ready",
+   "articleKind": "topic-hub",
+   "taskCount": 1,
+   "completeTaskCount": 1,
+   "importance": 3,
+   "importanceTotal": 3,
+   "taskSlugs": [
+    "three-pillars-marketing-operations-finance"
+   ],
+   "metaArticleCount": null,
+   "metaCountStatus": "unknown",
+   "metaOrbitStrength": null,
+   "metaOrbitTier": "Unknown",
+   "metaArticles": [],
+   "taskMetaCounts": null,
+   "tasksWithMeta": null,
+   "taskCoverage": null,
+   "priorityCoverage": null,
+   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Ftheninetriangles.com%2Fmof%2F",
    "records": []
   }
  ]

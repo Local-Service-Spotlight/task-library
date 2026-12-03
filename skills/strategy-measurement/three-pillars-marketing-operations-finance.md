@@ -3,13 +3,13 @@ name: three-pillars-marketing-operations-finance
 description: "See which part of the business needs help first."
 category: Strategy & Measurement
 stage: —
-definitive_article: /9-triangles-framework-scalable-home-service-businesses/
+definitive_article: https://theninetriangles.com/mof/
 status: complete
 ---
 
 # Three Pillars (Marketing, Operations, Finance)
 
-See which part of the business needs help first. This guide looks at sales, the work you deliver and the money you keep. Start with the owner’s goal and one useful number for each part.
+Use the [Marketing, Operations, Finance triangle](https://theninetriangles.com/mof/) to find out where your business needs help first. Trace one sale from the first call to the work you deliver and the money you keep.
 
 **The path:** Business goal → Three functions → Supported constraint → Review plan
 
@@ -23,7 +23,7 @@ See which part of the business needs help first. This guide looks at sales, the 
 
 ## Steps
 
-1. Define the three functions from the source: Marketing/Sales creates demand and sales; Operations delivers the promised work; Finance plans and tracks money and resources. These are functional lenses, not a newly certified reconstruction of the nine-part diagram.
+1. Define the three functions from the source: Marketing/Sales creates demand and sales; Operations delivers the promised work; Finance plans and tracks money and resources.
 2. Map in-scope work and roles to their primary function, retaining real cross-functional dependencies. A task that spans functions is not automatically irrelevant or a delete candidate.
 3. Choose a useful measure and target for each function. Examples are qualified pipeline, on-time delivery with quality, and margin or available cash. The responsible owner must define the metric and source rather than accepting a generic dashboard label.
 4. Compare the values with the goals and operating limits. Distinguish a missing measure from a weak measured result. Check whether the proposed constraint actually limits the business, using supporting records.
@@ -37,10 +37,13 @@ Quality assurance (QA) means checking the result against its agreed requirements
 - [ ] Functions and shared dependencies are mapped truthfully.
 - [ ] Each key metric has a definition, source, period and target or an explicit gap.
 - [ ] The proposed constraint and bounded response have evidence and a responsible owner.
+- [ ] The review connects demand, delivery and cost for the same work or explains where the records cannot be matched.
 
 ## Example(s)
 
-**Fictional teaching example. This is not a client result or proof of a completed run.**
+In [Dennis Yu’s account of what Al Casey taught him](https://blitzmetrics.com/the-framework-the-ceo-of-american-airlines-taught-me/), Dennis asks how the same person could lead such different organizations. Casey’s three questions travel well. For a service job, check what brought the customer in, whether the crew delivered what was promised and what the job cost. If the cost is missing, name the person who can supply it before drawing a conclusion about margin.
+
+**Practice case**
 
 A fictional shop has enough booked work but misses three of ten promised dates. Its cash figure has not been supplied. The review investigates delivery capacity first while keeping finance unknown. It does not declare finance healthy or hire another person just because the operations metric is weak.
 
@@ -64,7 +67,8 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Maintained source guide](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [The business functions guide](https://blitzmetrics.com/mof-business-functions/)
+- [How the Nine Triangles apply to a home-service business](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=three-pillars-marketing-operations-finance#task-three-pillars-marketing-operations-finance)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
@@ -72,6 +76,4 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Review and evidence still needed
 
-The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
-
-A relevant real execution, source evidence, independent reviewer and accepted handoff remain to be recorded. The fictional example teaches the method and does not fill a real-run evidence gap. The opening and full method need a named semantic reviewer; the task-specific path is source guidance, with visible desktop/mobile presentation still to check.
+The original contributor marked this guide `complete`. The home-service essay has a separate review open. When you use these steps on a real job, save the inputs, result, independent review and handoff in that run. The practice case is fictional.
