@@ -2809,15 +2809,39 @@
       }
     },
     "verify-prerequisites-product-customers-content": {
-      "source_sha256": "e732c1bbc8219318b6e849b6bc1a1e3ccf96a75cfec4fd8c6aa740e3b57c57ed",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "f8a95e824c5580dec5e756ebe5e490566c5a25e14679afbe3b25046fd497a116",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "8cbf519d833c5d9c971252e3a618c6480d61be5877632bb90fa32d75bd9b76fe",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent source and visitor reviewer",
+      "scope": "Final pre-ad checklist, public product links, shopper evidence, local previews and downloads",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening defines the decision an editor needs to make.",
+            "evidence": "The opening and first-screen four-step diagram connect the offer to customer proof, usable content and the decision."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The new acceptance check exercises the offer as a shopper would.",
+            "evidence": "The worked example says which finish a new browser window should select and gives a concrete failure and correction."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "Both exact offer URLs and the product page return the page described.",
+            "evidence": "The independently checked Stainless and Mirror options select IDs 67923818348743 and 67923818381511. Both declare the product page canonical."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example uses public storefront facts without claiming private orders, margins or ad performance.",
+            "evidence": "I inspected the actual guide words and the phone example, and compared the stated finishes with the selected JSON and the purchase form."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Editors record the product once and preserve the appropriate offer selection for the person responsible for the ad.",
+            "evidence": "I verified both 12,852-byte prompt downloads, both ZIP CRCs and the generated guide in both prompts. The owner retains the readiness decision."
+          }
+        }
       }
     },
     "add-consistent-headshots-and-bios-across-profiles": {
