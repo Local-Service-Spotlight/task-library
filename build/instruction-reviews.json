@@ -3880,15 +3880,39 @@
       }
     },
     "link-all-content-back-to-personal-brand-site": {
-      "source_sha256": "31e48f2be1109b730e81cb65c5ba8c14328a93b00c43ff6ca9535df71b4baf75",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "d7d0952a7662a5c15fb7f2122231847100e9ed5ded56573691667be392f94e41",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "506b0b9c68b41bbacf14b7f2c77af66ade90e088e0b9e467a25db572cfa2b1b2",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide, both source articles, preview evidence, private boundaries, prompt and handoff.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The reader can test a single story and its return without first assembling a complete catalog.",
+            "evidence": "The opening names the work list and gives a direct question. Both first screens show the four steps."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "One row per pair preserves multiple stories while the group measure counts a person once.",
+            "evidence": "Step 3 separates exact, other, absent and unchecked returns. Menu and profile placements are recorded separately."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "All 18 recorded destinations returned 200. I independently reopened both public webinar accounts.",
+            "evidence": "The host links to the Lamont Brothers article. That article has distinct links to the original account and the personal home."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The two public texts support the example and the separate coach exercise is explicitly fictional.",
+            "evidence": "The host article link returned to the exact starting URL. The personal site link lands at the root. Neither proves a ranking change."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The editor gets both URLs, precise wording, a useful reason and discretion over placement.",
+            "evidence": "Both saved prompts match and name the private tracker. The handoff separates outstanding repairs from verified references."
+          }
+        }
       }
     },
     "manage-group-member-website-request": {

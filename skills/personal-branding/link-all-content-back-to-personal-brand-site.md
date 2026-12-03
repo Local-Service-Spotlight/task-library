@@ -9,7 +9,7 @@ status: needs-work
 
 # Link all content back to personal brand site
 
-Help readers reach the right next page from your work. This guide checks links in posts, profiles and guest features. Start with your live content list and the site that should be your public home.
+Help readers see what you did and how someone else saw it. Pick one story from your [list of published work](https://blitzmetrics.com/the-asset-tracker/). Can you follow a link to the other person's story and get back to yours?
 
 **The path:** Asset list → Right destination → Owned edits or host request → Checked path
 
@@ -28,8 +28,16 @@ Help readers reach the right next page from your work. This guide checks links i
 3. Use meaningful anchor text that identifies the person or destination naturally. The house three-to-six-word preference is a guide, not permission to pad a two-word person’s name or change the sentence’s meaning. Do not repeatedly link the same entity in one piece.
 4. On the owned site, check a real path from each supporting page to its topic and relevant offer under the SEO Tree. Add a useful parent link and related proof where appropriate. Avoid forcing every article directly to the homepage when a more specific branch serves the reader.
 5. On social pages, use the supported website field or relevant post link. If a channel makes links non-clickable, record the actual profile or other supported path and test it. Do not claim every post contains a clickable link when the platform does not provide one.
-6. For a third-party feature, prepare a specific factual credit/link request to its actual editor under send authority. Keep pending, declined and accepted outcomes separate. The host controls its editorial links; a refused link does not erase a real mention.
-7. After authorized changes, follow each repaired path from the normal public asset to the intended page. Save exact URLs, source revision, results and remaining owner actions. Review newly released or changed content through this same bounded method; recurring timing needs an actual owner.
+6. When two people describe the same work, try the trip below. Add a link where the other account helps the reader check a fact or learn what happened. Keep each person's own home link. A useful story can stand on its own.
+7. If another editor owns a page, give them the two URLs, the sentence where a source would help and the reason. Send only within your authority. Let each editor decide on the merits. Never make a link a condition for giving credit. Record pending, declined and accepted requests separately.
+8. After authorized changes, repeat the public checks. Save the revision, results and remaining owner actions. Review newly released or changed content through this same method. Recurring timing needs an actual owner.
+
+### Can the reader get back to the exact story?
+
+1. Open the person's own account of the work while signed out. Follow the link in the story. Confirm the page describes the same people and event. If you cannot find an account or a working link, record where you looked and who can help.
+2. On the page you reached, look for a link in the text to the first account. Click it. Compare the final page after any redirects with the exact story you started on. Check the heading and the site's preferred URL. Keep links in menus, footers and profile cards in their own notes.
+3. Use one row per pair in the private Asset Tracker or its linked list. Save the starting URL, the words you clicked, their placement and the final URL in each direction. Record the date, editor and result. Distinguish an exact return, another page on the person's site, no return found in the text and unknown when you could not check. Keep any reason a return would be unhelpful.
+4. For a group, count each person once. Report how many people had a checked path to the work out of everyone in scope. Of those people, how many had at least one verified return to the exact starting story? Keep all the rows so a second story still gets its own check.
 
 ## Definition of done (QA checklist)
 
@@ -38,10 +46,15 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 - [ ] Each in-scope asset has a checked useful path or a specific supported limitation and next owner.
 - [ ] Identity links, topic hierarchy and primary citations retain their correct purposes.
 - [ ] Repaired links are publicly read back; outside requests are not counted as accepted edits.
+- [ ] Each claimed return took a signed-out reader back to the starting story from a link in the other account. The tracker shows both clicks and names the owner of any gap.
 - [ ] The exact output, source revision, reviewer evidence and remaining owner action are saved.
 - [ ] For any reader-facing output, the short grade-five opening states the reader’s useful outcome and supporting method or proof. The body delivers that promise; a useful authentic visual appears in the first screen. Retain exact text and quoted reviewer evidence.
 
 ## Example(s)
+
+**Walk through one webinar.** On December 3, 2026, we opened [Liana Ling's account as host](https://lianaling.com/i-hosted-dennis-yu-to-grade-pages-in-public/). We followed “his Lamont Brothers webinar article” to [Dennis Yu's account of grading the pages](https://dennisyu.com/liana-ling-hosted-the-lamont-brothers-webinar/). His link “her webinar host article” took us back to Liana's starting post.
+
+Try “Liana Ling’s personal site” in that same passage. It opens her home page. Record that as a link to her site. Of the two links you tested, only the first takes a reader back to her account of hosting the webinar.
 
 **Fictional teaching example. This is not a client result or proof of a completed run.**
 
