@@ -1297,15 +1297,39 @@
       }
     },
     "check-all-cta-buttons-lead-to-correct-destinations": {
-      "source_sha256": "3285b9b116ce749a7cf9d796171890edf2414803bbb9b87c319394a64193496f",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "2bf606d6155ebd1b9ba997622033f719f900632a5eeb34fc7bd6c7cfb93d7bf2",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "c90808d3cca30856e9519edd3c76788410262ed62be08c4bfbc7858e2b08e0e1",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact source, both preview layouts, case, links, downloaded prompts and archive integrity.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening gives the reader a concrete button test.",
+            "evidence": "Both widths show the four actions in order."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The instructions distinguish a table, a calculation, a requested visit and confirmed receipt.",
+            "evidence": "The steps cover both menu and persistent controls and compare the visible offer with shared descriptions."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The reader can reach the method, tracking and follow-up resources.",
+            "evidence": "Each preview logged five successful HTTP 200 destinations."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The anonymous example matches the observed menu obstruction and the separate preview repair.",
+            "evidence": "I reviewed the corrected phone-layout wording at both widths. The case records the untested submission and pending release."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The editor, publisher and receiving team have distinct checks against the existing Asset Tracker entry.",
+            "evidence": "Both 13,224-byte prompts matched. Both scripts-off downloads passed archive integrity checks."
+          }
+        }
       }
     },
     "check-each-homepage-section-includes-relevant-image": {

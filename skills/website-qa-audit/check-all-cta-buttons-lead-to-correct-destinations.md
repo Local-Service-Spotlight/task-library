@@ -9,11 +9,11 @@ status: needs-work
 
 # Check all CTA buttons lead to correct destinations
 
-A wrong button can stop a customer from taking the next step. This guide helps you check each button on a phone and a large screen. Start by writing down what the button should do.
+Read the button out loud. If it says “See prices,” can you see a price after you tap it? In a [website check](https://blitzmetrics.com/website-qa-audit/), follow the visitor all the way to the promised result.
 
-**The path:** Button promise → Expected action → Safe check → Fixed or pending result.
+**The path:** Read the promise → Try the button → Check the result → Verify any delivery
 
-**Use this when:** A site, landing page or changed form needs its call-to-action buttons checked. A call to action is the next step you ask a visitor to take.
+**Use this when** you launch a page or change a link, form or menu. A call to action (CTA) asks someone to take a next step.
 
 ## Inputs
 - The exact pages and button inventory, including menus, sticky bars, forms and mobile-only versions.
@@ -23,37 +23,47 @@ A wrong button can stop a customer from taking the next step. This guide helps y
 
 ## First-run prompt
 
-> Use the provided pages and expected button actions. Check targets and desktop/phone behavior, perform only the real submissions already in scope, and verify their receipts. Fix authorized issues and return a button-by-button result that separates navigation from actual delivery or transactions.
+> Start from the supplied pages. Write down what each button promises. Test each path on phone and desktop, including the menu and sticky bar. Compare what you can use with the visible copy, structured data and sharing text. Keep any submission within the agreed test scope. Report navigation, submission and receipt separately. Save the evidence and next owner against the existing page record.
 
 ## Steps
-1. List every button in scope with its page, visible words, location and expected result. Distinguish links, local section jumps, script-driven dialogs and actual submitted actions.
-2. Inspect each link target before interacting. Check final URLs and named anchors. A “Home” button can correctly lead home; a # link can correctly open a real dialog or jump to an existing section. Decide by the stated purpose, not by a blanket URL rule.
-3. Open ordinary page links and harmless dialogs, then verify the visible destination and close behavior. Check redirects, accidental draft URLs, overlays and buttons that appear active but do nothing.
-4. For phone and email buttons, inspect the tel: or mailto: value and confirm the intended receiver. A correctly formatted link or opened handler does not prove a completed call or delivered email. Do not place a call or send a message merely to check the link.
-5. For forms, checkout, booking, downloads behind an opt-in and other state-changing actions, use the real authorized test scope. If submission is not included, finish link/layout checks and mark delivery or transaction behavior untested. If included, use the designated receiver and verify the resulting record and receipt without inventing a customer action.
-6. Repeat the relevant check at 1440×860 and 390×844. Confirm the visible button is usable, is not hidden by a banner and has a meaningful accessible name. Record mobile-specific targets separately when they differ.
-7. Repair exact wrong targets or broken behavior already in scope through the supported source. Preserve existing working targets and recheck changed buttons on the normal canonical page.
-8. Log a row per button: expected action, inspected target, interaction performed, observed outcome, result and next owner. Separate link pass, submission pass and receiver confirmation.
+
+1. List each button by page, location and visible wording. Write the result a visitor should get before you click. For example, these four claims need different checks.
+   - **See prices.** Can you read the published ranges and tell which work they cover? Record the relevant row.
+   - **Calculate my price.** Where the tool permits a harmless preview, try two inputs with different known answers. Compare each result with the stated pricing rule. A fixed table alone fails this promise.
+   - **Request a visit.** Can you reach and use the request form or booking control? Record whether it asks for a preferred time or actually confirms an appointment.
+   - **Request received.** For an authorized test, match a private test reference and time to the record the intended team received. A thank-you screen alone leaves receipt unverified.
+2. Inspect the target. Follow links through redirects to their final address. For a jump on the same page, check the named section. A button can also open a dialog or run a calculation without changing the address.
+3. Start from the actual menu, page body and sticky bar in turn. Open each safe path and check what you can see and reach. Can you close the menu or dialog, read the heading and focus the first field? Watch for a fixed header covering the target or a reload that could clear a partly filled form.
+4. Read the nearby copy and visible questions and answers. Compare them with any FAQ schema (the answers a machine can read), page description, share title and share description. Flag old promises wherever they survive. If a sharing service still shows an older preview, record that separately from what the page publishes.
+5. Check phone and email destinations against the intended receiver. Inspect the phone number or email address without placing a call or sending a message just to test the link.
+6. For a form, booking, gated download, checkout or other action that changes a record, follow the agreed test scope. Stop before any action outside it. If a test is authorized, use the designated test details and verify the result with the receiver. Keep personal data out of shared screenshots.
+7. Repeat on desktop (1440×860) and phone (390×844). Use the controls a visitor sees at each size. Check the accessible name, keyboard focus and touch target. Test each distinct mobile route, even when it points to the same address.
+8. Fix authorized issues in the maintained source. Preserve the previous version and working paths. After release, repeat the failed journey and its working alternatives on the ordinary signed-out page. Save preview and live results separately.
+9. Log the label, starting page, device, expected result, final destination, observed result and dated evidence for each path. Mark navigation, submission and receipt separately as passed, failed, untested or inapplicable. Give each unresolved item to a named owner.
 
 ## Definition of done (QA checklist)
 
-- [ ] Every in-scope visible button has an expected action and an observed result on the intended viewports.
-- [ ] Targets, anchors and dialogs match the button promise; legitimate local actions are not falsely failed.
-- [ ] No call, send, booking, subscription or payment is inferred from a link check.
-- [ ] Authorized repairs are rechecked; delivery and transaction tests outside scope remain explicitly untested.
-- [ ] Failures and unknown results name the exact button and next owner.
+- [ ] Each button delivered its stated next step on both screens, or the record identifies the exact failure and owner.
+- [ ] Menus, banners and sticky controls left the destination readable and usable. Each calculation we marked as working matched the expected results.
+- [ ] The visible offer, FAQ, structured answers and sharing text agree, or the conflicting source is recorded.
+- [ ] Each claimed call, delivery, appointment or transaction has its own evidence. Tests outside scope remain untested.
+- [ ] Every repair marked live passed a signed-out repeat check. The page owner has the evidence and any remaining work.
 
 ## Example(s)
 
-**Fictional teaching example — no button was clicked or request sent.** Maple Cycle has “Get a repair quote,” “Call the shop,” and “See our work.”
+**What we found on December 2, 2026.** On a contractor’s site we could read four price ranges and request a visit. The FAQ and sharing text still suggested an instant estimate. We found no way to enter project details and get a calculated price.
 
-The sample quote button opens the correct form. Its layout passes, but delivery remains untested without a submitted test and receiver receipt. The call button contains the wrong phone number, so it fails the target check without placing a call. “See our work” points to `#work`, and that section exists; the local jump is valid.
+In our first private preview, the phone menu sent us to the right part of the page. The menu stayed open over the form. The browser showed that a tap at the top of the form would still hit the menu.
 
-The report separates these outcomes instead of calling all three buttons “working” because they look blue.
+We kept the menu’s full-page link so the menu closed. The separate button at the bottom of the phone screen jumped straight to the form. We checked both routes again in the phone layout and tested the revised wording and links in the desktop layout. The preview passed. The publisher still had to release the repair and repeat the checks. We sent no request, so delivery stayed untested.
+
+**Practice with a fictional bike shop.** “Get a repair quote” opens the form. “Call the shop” has the wrong number. “See our work” jumps to a visible gallery. Record two working paths, one wrong target and an untested delivery. No customer action is needed for this exercise.
 
 ## Handoff and Content Factory context
 
-The page owner receives exact target fixes. [Verify the opt-in form](https://local-service-spotlight.github.io/task-library/?task=verify-email-opt-in-form-exists-and-works#task-verify-email-opt-in-form-exists-and-works) owns a required form test, while the designated business receiver confirms delivery when that test is in scope.
+Use the [SEO Tree](https://blitzmetrics.com/seo-tree/) to trace the path from the guide a visitor reads to the service or offer they choose. On the existing [Asset Tracker](https://blitzmetrics.com/the-asset-tracker/) entry, link the starting page, the intended destination and the private test record. Keep the same record through the repair and live recheck.
+
+Give the page editor the exact wording or control to fix and the publisher the paths to repeat. For an email signup, continue with [Verify the opt-in form](https://local-service-spotlight.github.io/task-library/?task=verify-email-opt-in-form-exists-and-works#task-verify-email-opt-in-form-exists-and-works). The receiving team confirms any authorized test delivery.
 
 This is a supporting quality check for the [Content Factory](https://localservicespotlight.com/content-factory/). Produce gathers real source material; Process makes useful assets; Post places and checks them; Promote distributes suitable work within its own scope. This check does not automatically execute all four stages. Use the actual next step above; catalog neighbors are not prerequisites.
 
@@ -84,5 +94,5 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Review and evidence still needed
 
-The source contributor status is preserved. It is not certification of this draft or proof of account access, completed work or a live outcome. The worked example teaches the method and is explicitly fictional.
+The guide keeps its contributor status. The contractor example records a page check and a private preview. The bike shop exercise is fictional. Neither establishes delivery on another job.
 - The intended action map, actual receiver and authorized submission scope must come from the site’s project.
