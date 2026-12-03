@@ -9,7 +9,7 @@ status: complete
 
 # Step 8: Add photos and featured image
 
-A good picture can make a hard point easy to grasp. This guide helps you choose real proof or a clear diagram for your page. Start with the point you want the reader to see.
+Start with the point you want the reader to see. Choose a real photo that shows it or draw a clear diagram. Before you name anyone in a caption, [check who the person is](https://local-service-spotlight.github.io/task-library/?task=establish-entity-identity#task-establish-entity-identity) and confirm they appear in that exact frame.
 
 **The path:** Point to show → Real source or honest diagram → Clear placement → Phone and desktop check.
 
@@ -23,26 +23,34 @@ A good picture can make a hard point easy to grasp. This guide helps you choose 
 
 ## First-run prompt
 
-> Choose and place meaningful source-based visuals for this article. Keep real proof distinct from conceptual diagrams, preserve privacy and image proportions, and write useful alt text. Check the lead at desktop and phone sizes, or record that check as pending. Do not invent photos, results or a guaranteed load time.
+> Choose and place visuals that help explain this article. Match each person to the exact frame and record why we may use it here. Trace reused images to their captions, links and previews. Preserve privacy and proportions, label diagrams and write useful alt text. Check phone and desktop views. Record the evidence and anything still pending. Never invent photos, results or a guaranteed load time.
 
 ## Steps
 1. List the points that need a visual explanation or real proof. Prioritize one meaningful asset in the first desktop and phone screen. Add supporting visuals where they improve understanding rather than decorating every heading.
 2. Choose a relevant real photo, permitted source-video frame, actual screenshot or evidence-backed diagram. Do not present stock or generated people as the subject or as proof of work. Clearly identify a conceptual diagram as such.
-3. Verify who/what is shown and the right to use it. Remove exposed private data from the published copy while keeping the original protected. Do not alter a screenshot to imply a result that was not observed.
+3. Open the original frame and its own caption. Confirm each name with the source or a participant who can identify that frame. A filename, a resemblance or attendance at the event cannot establish who appears. Check permission for this site and any removal requests. If either identity or use is uncertain, leave that image out and choose another verified visual. Protect the original, remove private details from the public copy and preserve the meaning of screenshots.
 4. Select an article-specific featured image. Check existing usage and relevance; retain a suitable canonical image unless the task calls for a replacement. If a new choice is needed, avoid a generic duplicate hero that makes different articles indistinguishable.
 5. Crop without cutting off the key person, text or evidence. Resize to the actual display needs and compress while checking legibility. File size alone cannot guarantee a three-second page load; measure the rendered page under stated conditions later.
 6. Use a descriptive filename. Give informative images alt text that conveys their purpose. Decorative elements can have empty alt text; do not add keyword-stuffed descriptions or repeat a long caption word for word.
 7. Place each asset beside its explanation. Caption real proof with known identity and context, and link the actual source where useful. Keep diagram labels short and readable; preserve image proportions on phone and desktop.
-8. Save the draft and inspect the actual layout at 1440×860 and 390×844 when available. Confirm the lead’s meaningful content is visible, not merely its border, and nothing overflows. Record any pending rendered check and give the next editor the asset/source map.
+8. Find every placement of the file and its crops. Check the nearby name, caption and alt text. Follow each profile link. Compare the featured image, social preview image and description, and any image or person fields in the structured data. Correct each affected placement in scope. Flag other pages for their owners.
+9. Check the first screen before scrolling at 1280×800 and 390×844. Also inspect the wider 1440×860 layout when available. Confirm the key detail is visible and nothing overflows. After an authorized release, repeat the checks signed out. Follow the [Asset Tracker method](https://blitzmetrics.com/the-asset-tracker/). Privately record the original frame, caption, identity source, permission basis for this site, each placement and the dated result. Give the next editor any checks still pending.
 
 ## Definition of done (QA checklist)
 
 - [ ] The lead visual explains the topic and has a real source or honest conceptual label.
 - [ ] Rights, identity and private-data handling are checked.
+- [ ] Each placement identifies the people in that frame. Profile links open the intended pages. Sharing and structured data agree wherever present.
 - [ ] Images remain legible, proportionate and accessible in their actual placement.
 - [ ] Featured-image choice and desktop/mobile evidence are recorded without a load-speed guarantee.
 
 ## Example(s)
+
+**Who is in the Manchester photo?** Open [Paul Ryazanov’s account of the day](https://paulryazanov.com/manchester-july-2026-dennis-yu/). Compare the first and third captioned photos in his gallery. Igor Ivitskiy and Dennis Yu appear together in the first. The third shows all three and names Paul first.
+
+Now read [Dennis’s correction on Honor Pages](https://dennisyu.com/honor-pages/). The same two-person file had appeared at the top and beside Paul’s name. Its filename still says Paul. The corrected opening names Igor. Follow the two profile links lower down. Igor’s entry uses the opening photo and Paul’s uses the group shot. Fixing just the opening caption would have left readers with the wrong pairing below.
+
+Record the opening and each entry as separate placements. The captions help establish identity. Check reuse permission separately before copying either photo.
 
 **Fictional teaching example — no real photos or results.** The sample quote guide uses a conceptual diagram: “Whole bike photo → Close-up of issue → Note on when it happens.” Its caption explains that these inputs help a shop prepare; it does not claim they prove a diagnosis.
 
@@ -81,5 +89,5 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Review and evidence still needed
 
-The source contributor status is preserved. It is not certification of this draft or proof of account access, completed work or a live outcome. The worked example teaches the method and is explicitly fictional.
-- Actual images, rights and rendered layout must be checked; this teaching example supplies no real media.
+The contributor status stays as reported. The Manchester correction is a published example. The bike exercise is fictional. Neither proves account access, certification or completion of your assignment.
+- Verify the actual images, rights and rendered layout for your page.
