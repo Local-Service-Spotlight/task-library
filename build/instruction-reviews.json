@@ -529,15 +529,39 @@
       }
     },
     "step-8-add-photos-and-featured-image": {
-      "source_sha256": "e52f7e01bbafb0d93bd51896cd906108fc6ff159d1e76d25b50e27aec592bd82",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "4644714b8ad9a9cf7a45a88cb0f5c4da471e8dbcbf0b8b238bd1ac9ef72935e1",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "577f13339ce0c413cc916a9b2757c37607c51535f8e7f940c64da054ead8a3d6",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact source, live correction, original frames and captions, destination evidence, preview layouts and matching saved prompts.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The reader starts with the point to illustrate and a check on the individual frame.",
+            "evidence": "The opening links to the identity guide and the phone view exposes the first action."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The steps cover permission, attribution, placement and the live return visit.",
+            "evidence": "They trace both the visible link and the social and structured descriptions."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The reader can follow the original account, correction and tracker method.",
+            "evidence": "The recorded destination visits returned 200."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example agrees with the original captions and the earlier and corrected Honor Pages placements.",
+            "evidence": "The first image shows Igor and Dennis according to the sources. The third includes Paul. The separate bike exercise retains its fictional label."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The next editor receives the placement map and outstanding checks.",
+            "evidence": "The saved phone and desktop prompts match and include the Manchester example and evidence requirements."
+          }
+        }
       }
     },
     "step-9-add-internal-links-with-proper-anchor-text": {

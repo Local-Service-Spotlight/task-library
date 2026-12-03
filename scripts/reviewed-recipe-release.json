@@ -1,10 +1,10 @@
 {
   "editorialSources": {
-    "skills/dollar-a-day-campaigns/set-up-digital-plumbing-pixels-tracking.md": "816219ea5fd82051ccc28fd49df3d0659940cf24bb1e6a08087f0f9edb14e799"
+    "skills/content-factory-process/step-8-add-photos-and-featured-image.md": "577f13339ce0c413cc916a9b2757c37607c51535f8e7f940c64da054ead8a3d6"
   },
-  "firstPublicationFrom": "cf57f74deb48e5cac977438faea1b02d0b7e241f",
+  "firstPublicationFrom": "1e96313c68155be117d971d58c433f34792a583f",
   "previousRecipes": {
-    "set-up-digital-plumbing-pixels-tracking": "329420bc6f9f2c11059bdff963b61527dceb80da6b155695bb6752f9629efa2d"
+    "step-8-add-photos-and-featured-image": "ce572fede75c541a3165da929e0908134bd555855499cbb69e8b019dc5f235bf"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -14,15 +14,15 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "2926b3d65b862162d620ae5be42eaf0cf6df3640f835ba696c86ed0a6a826864",
-    "TaskLibrary-Skills-ready.zip": "50e8593b9585b2662b127ce960130809df426dbed629ca17f497a06cea1157cb",
+    "TaskLibrary-Skills-all.zip": "8e4062c5ce7596051e233028d381e701f711db8dfb2d635663631c2346203056",
+    "TaskLibrary-Skills-ready.zip": "10ab05f663f5edadcb785de1f13025b5ce43289c0df8c009e59840484446ea79",
     "app.js": "dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073",
-    "data.json": "275731a97df5d4c7d86abe070a5598e33fbb08eee5f57ce8a6ea21800258cfff",
+    "data.json": "513cb971f82ba0b7724383da4592be332958485ed58493ef7e3775953492bdbb",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "cb53aa005964530a9cd667c665e44f20ed59494b1b4c73ceefb58c7a9ceffa92",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "2edf3f6ad22faa49b516ffcdc89d2d7cd386efd7278e0c4fdb60ab427811cd25",
+    "learning-paths.json": "4b67aa8a099848b2cf897461d9e0b57056e368fffdbd67479527d44acd3121ef",
     "library-index.html": "a221079904c2dbb8f8d4729a9aba8ffd7c82fdd4da2b961fe2ecd3db6ef44b1d",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
@@ -44,11 +44,11 @@
     "training.css": "abe9c40b0e3a6f5124b1bf5eba93c476cc09cbd4450261cc77bf82edc88b1147",
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
-    "verification-queue.csv": "ba964a052d20ac494eeef0ed9d3625b90a7c7355b308616c269d9dde8c306c6a",
-    "verification-queue.html": "c59da1038b62dfc2e375d131f5bdd62f1d74caf54b8fbf621693845e5582a7d9",
-    "verification-queue.json": "a78844acdf2d0e025b348be59bef870eec3aa23127475e5a8edfd6e435f80363"
+    "verification-queue.csv": "f776f60840d9c97f53db92b6aab41a050c9b39fbcf3c835f66db5871606c1c0b",
+    "verification-queue.html": "f78784eb5ca10f09ae905d13c4bb2f24821b7c8be7ad13b4e03247ce8d25ac71",
+    "verification-queue.json": "c955761d58c34111a3f5c54bec1f1ee535d3fbfe423165a53efc29a3bb8b3daf"
   },
   "reviewedRecipes": {
-    "set-up-digital-plumbing-pixels-tracking": "c141b6d1dd3283cf5b28b7c77f3699c89a84a39f79eee9db1dd6578beb15fc2f"
+    "step-8-add-photos-and-featured-image": "b6afcd83b3ead2d1a7a685e7c52e3c29d0ffefa38f8eaed5a99d2b397db1cab1"
   }
 }
