@@ -3,7 +3,7 @@ name: execute-switch-boost-to-target-new-audiences
 description: "Try a strong post with a new group. Keep the old proof and the new test easy to track."
 category: Content Factory — Promote
 stage: Promote
-definitive_article: /dad
+definitive_article: https://blitzmetrics.com/dollar-a-day/
 status: needs-work
 ---
 
@@ -72,11 +72,10 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Definitive article & links
 
-- Maintained method: https://blitzmetrics.com/dollar-a-day/
-- Source mapping needs reconciliation: the preserved `definitive_article: /dad` points to the coaching program. The method page above is `/dollar-a-day/`; this record does not certify the coaching page as a task recipe.
+- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
+- [Practitioner interviews and examples](https://blitzmetrics.com/dad/)
 - Exact task: [Execute switch boost to target new audiences](https://local-service-spotlight.github.io/task-library/?task=execute-switch-boost-to-target-new-audiences#task-execute-switch-boost-to-target-new-audiences)
 - Writing standard: [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
-- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
 - [Social Amplification Engine](https://blitzmetrics.com/social-amplification/)
 - [Meta Advantage+ audience help](https://www.facebook.com/business/ads/meta-advantage-plus/audience)
 - [Meta budget help](https://www.facebook.com/business/help/190490051321426)

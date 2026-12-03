@@ -2605,111 +2605,390 @@
       }
     },
     "analyze-cost-per-result-and-engagement": {
-      "source_sha256": "c169e69cc1ae47e662e4dcf9de6f97961a5c576a6652682c14a307aeefeeb4db",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "c11ce4731e5da13edb175fa420032c2704066607bbb4134e953e17cae22bfe1a",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "1363e5cd759e1f1ade8df403b16a3757f3015d9b8f029969ed810b5e7706c8a1",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "c169e69cc1ae47e662e4dcf9de6f97961a5c576a6652682c14a307aeefeeb4db",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The guide asks which ads justify their cost.",
+            "evidence": "You need to know which ads earn their keep. This guide helps you read the cost and the result of each test."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The review binds costs to actual IDs, dates and defined results.",
+            "evidence": "Use the exact account and date range from the test log. Export each full planned window."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example correctly calculates $1.40 and $3.50 per useful visit and keeps lead counts separate.",
+            "evidence": "Fictional teaching example: A shop tests two clips for seven days. Each spends $7."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The next operator receives the evidence for stopping or scaling a tested ad.",
+            "evidence": "Send stopped candidates to kill underperforming ads and qualified winners to scale winners by increasing budget gradually. The campaign owner receives the report; missing tracking goes to set up digital plumbing pixels tracking."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I100."
+          }
+        }
       }
     },
     "boost-one-minute-videos-for-personal-branding": {
-      "source_sha256": "35aa9b6be18c5288637248b9f952b1bbc7da5a73637869d0ec44fd0148f3343b",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "f1066d696794405401115bb45c5166314b83e751fdbd709e97547214bf9f0e15",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "05954116ddabf6fa65cd5eddbadeecdf3c3d97fed1698b8a77e9d06cbbd23d6f",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "35aa9b6be18c5288637248b9f952b1bbc7da5a73637869d0ec44fd0148f3343b",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "Readers start with a clip that already helped viewers.",
+            "evidence": "You have a short clip that people found useful. This guide helps you test it with more people who may need your help."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "Selection uses the person’s own baseline, media rights and the intended result.",
+            "evidence": "Rank the person’s recent clips against their own baseline. Select up to three to five that answer a buyer’s real question, show useful work or contain a verified proof moment."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The fictional shop compares twelve useful responses with the usual three and checks the captioned post.",
+            "evidence": "Fictional teaching example: A bike shop owner posts a 55-second tip on fixing a loose seat. It gets 12 useful questions and shares, while similar recent clips usually get three."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The campaign owner receives the test log before deciding which clips merit a broader audience.",
+            "evidence": "Give the campaign owner the test log for analyze cost per result and engagement. Send eligible proven clips to execute switch boosts to new audiences only when the next audience test is in scope."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I101."
+          }
+        }
       }
     },
     "build-audience-layers": {
-      "source_sha256": "d72c4ff564613cdd08852d425409e4de838ebff630169ee5f576abf5246bb739",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "2a4a9edf33082cde3b2eb8d8f06bdef39aa467f5aeb4f751f6067088cca48636",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "26107dd30354c33e3a966d2d2a73223b1cc885f364edb786802f1fbba1ad435f",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "d72c4ff564613cdd08852d425409e4de838ebff630169ee5f576abf5246bb739",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The reader chooses groups based on people the business can serve.",
+            "evidence": "Your ad needs to reach people who may need your help. This guide helps you choose a few clear groups to test."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "Each proposed group has an offer, location and reason. Estimates carry dates.",
+            "evidence": "Write the audience in plain terms: who has this need, where the business can serve them, and why this post helps. Begin with actual customer evidence, not a guessed age band such as all homeowners aged 30–65."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The repair shop compares the same post in one town with and without a cycling-interest suggestion.",
+            "evidence": "Fictional teaching example: A repair shop serves one town. Its seat-fix video has earned organic shares."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The reviewed table goes to budget planning and the campaign owner resolves coverage gaps.",
+            "evidence": "Send the reviewed table to set 1 day budget per ad set. The campaign owner resolves audience-source or service-area gaps before the relevant test is funded."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I102."
+          }
+        }
       }
     },
     "create-facebook-instagram-campaigns-with-location-targeting": {
-      "source_sha256": "0282619bb5d9946ae431ddd3b9c1f4cfeaf6c609795bcb46d004358ac7a3babc",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "9aabe5993416c4482396bd683873abeeaa1eb9d9ac06d12408806dd865e76275",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "78d4fbe2aa36eca66860c49faadad4406984ecbbfe2025322081785aabc72667",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "0282619bb5d9946ae431ddd3b9c1f4cfeaf6c609795bcb46d004358ac7a3babc",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening connects local reach to an actual service area.",
+            "evidence": "You want more people in the area you serve to see a useful post. This guide helps you set up a small local ad test."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The operator checks the planned offer, placement, local delivery and spend.",
+            "evidence": "Read the agreed Goals, Content, and Targeting and prerequisite record. Confirm the offer is real, customer proof is usable and the post already earned relevant signal."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The fictional Cedar Town test uses the shop’s boundary and checks captions on both placements.",
+            "evidence": "Fictional teaching example: A shop serves Cedar Town and wants local people to watch a repair tip. Its real service boundary is recorded before settings are chosen."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The campaign owner receives settings and review dates. Tracking problems have their own next step.",
+            "evidence": "Give the campaign owner the saved settings and due dates for analyze cost per result and engagement. Route a tracking defect to set up digital plumbing pixels tracking; a content defect returns to the content owner before a new test."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I103."
+          }
+        }
       }
     },
     "create-youtube-campaigns-using-aducate-model": {
-      "source_sha256": "e49270bb2aac2afd57c23c0fd476b0d7a9e8264c86de8da3e02aa02780be7e34",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "e25a29ea9f01894ad34ec4225ba559b165ff2d507b829e7529acec5d9266a117",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "f01d0a832d1525a80c8ba801f254c89f2912a0d751559bb8e422940c54344ce1",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "e49270bb2aac2afd57c23c0fd476b0d7a9e8264c86de8da3e02aa02780be7e34",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "Readers start with a video that teaches one useful thing.",
+            "evidence": "You have a video that teaches one useful thing. This guide helps you test it as a YouTube ad."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The guide connects organic evidence to a bounded YouTube test with format-specific measures.",
+            "evidence": "Start with the owned Dollar-a-Day method: useful content with organic proof, then a small test. Write the viewer’s question, the lesson, its evidence and one fitting next step."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example labels a $14 seven-day test at its actual authorized total.",
+            "evidence": "Fictional teaching example: A repair video opens with a loose seat and shows the fix. The planner chooses a supported skippable format and a new campaign with a $14 total budget over seven days, because that amount is the approved test."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The campaign owner gets the relevant video IDs and matching measures.",
+            "evidence": "Give the campaign owner the campaign/video IDs and matching metrics for analyze cost per result and engagement. Missing media goes to upload processed video to youtube; a true conversion-path gap goes to set up digital plumbing pixels tracking."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I104."
+          }
+        }
       }
     },
     "execute-switch-boosts-to-new-audiences": {
-      "source_sha256": "c805e5c5ca843a814ca95926156cf5d2961dc0a33792904527cba7ced24d6647",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "40a83b65b5bbd819a2f4d4fd66ebd8d16cfd4d9a5c2b0469568abf90156e2d68",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "e047fdc08da919c25b0c986a4f73b27515843391ce3920c06aff7b65d8d7dd89",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "c805e5c5ca843a814ca95926156cf5d2961dc0a33792904527cba7ced24d6647",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The guide frames audience expansion as a test of one proven post.",
+            "evidence": "A post worked with one group of people. You want to see if it helps another group too."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The operator verifies the goal and compares complete windows using the same metric.",
+            "evidence": "Recheck that the original qualifies against the written goal, with enough evidence for the proposed next test. A high reaction count alone does not make it a conversion winner."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The shop accounts for the unfinished Cedar Town test when planning the Maple Town test.",
+            "evidence": "Fictional teaching example: A repair tip beat its view-cost target in Cedar Town. The shop also serves Maple Town, so the next test uses the same eligible post there."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Results feed the cost review and qualifying posts can enter a sequence.",
+            "evidence": "Send the results to analyze cost per result and engagement. Proven stage-specific posts can feed sequence content from awareness to conversion when eligible audience sources and that next scope exist."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I105."
+          }
+        }
       }
     },
     "identify-signals-worth-amplifying": {
-      "source_sha256": "01684149c410337cf4066e053ba4852166a0922eeb7bda4f62a958b595d49632",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "912c523d7481acd5496fafa07eb14e9b180d169453c7d4578fb2ebc342736798",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "529420be0e32dfafea22649939b31582322d7d7b0ad790d3a57b5fe63a21f745",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "01684149c410337cf4066e053ba4852166a0922eeb7bda4f62a958b595d49632",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "Readers start with posts people already found useful.",
+            "evidence": "You do not need to guess which post to boost. Look for posts that people already found useful."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The operator compares organic results over a recorded period before choosing candidates.",
+            "evidence": "Collect the available recent organic history. Record the actual date range and any missing posts or metrics."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example calculates 30 interactions from 500 people reached as 6% and checks real questions against the median.",
+            "evidence": "Fictional teaching example: A shop’s ten recent repair clips have a median interaction rate of 2%. The seat-fix clip has 20 reactions, six comments and four shares on 500 people reached: 30 ÷ 500 × 100 = 6%."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The campaign owner gets the shortlist and the basis for choosing it.",
+            "evidence": "Give the campaign owner the evidence-backed shortlist for build audience layers. If useful source content is missing, return to record one minute videos with the actual questions found in the comments."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I106."
+          }
+        }
       }
     },
     "kill-underperforming-ads": {
-      "source_sha256": "bbea442ab2fd611cfe1d8727912601f2d296c294dfc27d809904af35326448d6",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "b4e94f8760df63e50daf5a7345776d0faae4779ad705f60d3c9d873f4d9a2775",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "2eda749a52eee802a21bd5010b1270aecef267436eab38a36126d89cebdb48d6",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "bbea442ab2fd611cfe1d8727912601f2d296c294dfc27d809904af35326448d6",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening ties each test to its intended result.",
+            "evidence": "An ad can spend money without doing the job you gave it. This guide helps you stop weak tests and keep a clear record."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The guide requires the exact ad, approved rule and a readback of changes.",
+            "evidence": "Match each due row to the exact account and object ID. Check whether another worker already paused it or a current plan replaced the old instruction."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example keeps a tracking failure distinct from a measured cost above target.",
+            "evidence": "Fictional teaching example: Three tests finish their week. A costs $1.40 per useful visit against a $2 target."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Eligible winners go to budget review. Unmeasurable tests go to tracking repair.",
+            "evidence": "Send an eligible winner to scale winners by increasing budget gradually. Send measurement gaps to set up digital plumbing pixels tracking and the campaign owner."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I107."
+          }
+        }
       }
     },
     "run-multiple-simultaneous-tests": {
-      "source_sha256": "59d247ee852116fe3ae86314a0c5373bbf7293d36a85b571604bfafb1c893eda",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "0d578ee3cf045380f4f5e8e4c210e5b733805950aa5e28fb3e1b161c10e73577",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "bb9f96601106bda39f0abf9ff3faf13b57eedf4e5ee87cc2c20090af52177b97",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "59d247ee852116fe3ae86314a0c5373bbf7293d36a85b571604bfafb1c893eda",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The reader starts with a specific comparison of posts or audiences.",
+            "evidence": "You want to learn which post or group is a better fit. This guide helps you plan a few small tests at once."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The matrix identifies the question and respects the full window for each row.",
+            "evidence": "Choose the question first: two eligible posts with the same audience, or the same post with two audience settings. Do not change the goal, creative, audience and landing page together and call the result an explanation of one factor."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The three-test example labels the changed audience exploratory and accounts for all $21.",
+            "evidence": "Fictional teaching example: A shop has $21 for three seven-day tests in a setup that supports the plan. The matrix records three $7 nominal commitments and the actual spend controls."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Each due row goes to cost analysis and the owner retains budget decisions.",
+            "evidence": "Send each due row to analyze cost per result and engagement. The campaign owner controls the remaining commitments and any new test plan; stopped rows go to kill underperforming ads."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I108."
+          }
+        }
       }
     },
     "run-twitter-x-promotion-for-thought-leader-threads": {
@@ -2725,121 +3004,345 @@
       }
     },
     "scale-winners-by-increasing-budget-gradually": {
-      "source_sha256": "4394f3a85f7710af0fdd4d72f77cd0a78b4644e6f1198afc5e2f46f8f3e5fba2",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "89353034e481ad371e1c46220fbc3d49f6132aba3bd287df08ceb62d4e528b12",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
-      }
-    },
-    "sequence-content-from-awareness-to-conversion": {
-      "source_sha256": "3e8c58f2dfdb7580f46f3bcc350785e27152972b1c7924854966885b2ee39ad6",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "68a352861eaa6f8d9d03d8213e5d7207398cc2f5cb6a3123155a140091a442fc",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
-      }
-    },
-    "set-1-day-budget-per-ad-set": {
-      "source_sha256": "5ecc5dc3330fdd6bfb150ccc335cbcc519d5e2cc9533e1fc1d2f61fd69b9ca7a",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "e85f652030b4239ca25dc3bb929791e267f9262f8a710abc27311f024e69d4c9",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
-      }
-    },
-    "set-up-digital-plumbing-pixels-tracking": {
-      "source_sha256": "460b5521f011a85d5fddd32f88ba536df76971d516411f13b60e967673dd0a43",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "92458b09e2acc4a83c49635c87b7adab09f95827254545bcdd6660a6413f4f04",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
-      }
-    },
-    "set-up-meta-business-manager-and-public-figure-pages": {
-      "source_sha256": "d5a4fb5b597038ed830ca00096318adb85ea1260a2083348122fdc626e13bf67",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "743cdd6b5409330d12e89af7363670bd768f55bff229342414df0c00479100d2",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
-      }
-    },
-    "set-up-tiktok-campaigns": {
-      "source_sha256": "d76b4d772d42888645b762048865e6b896da99c41fcc5d9093e53980352ed1c4",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "0e50d60e4fdd3b59371a5a7d7b9524f8bb511985e0d1720647305111fa4f25df",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
-      }
-    },
-    "use-dollar-a-day-to-influence-media-coverage": {
-      "source_sha256": "84b5fb70031ac7b83783412ca710a11b44163a0252ddce183be952eaec0e07c6",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "08156259d5843dda97d865725c62a2be319d41d352e4ea4b8e3f08c03fff0438",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
-      }
-    },
-    "verify-prerequisites-product-customers-content": {
-      "source_sha256": "8cbf519d833c5d9c971252e3a618c6480d61be5877632bb90fa32d75bd9b76fe",
+      "source_sha256": "2b120ae0794bb00c7a714dfb07636be9d9f40efdedaa3f7254e1d14e59a138dd",
       "reviewed_at": "2026-12-02",
-      "reviewer": "Home Codex independent source and visitor reviewer",
-      "scope": "Final pre-ad checklist, public product links, shopper evidence, local previews and downloads",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
+      "incrementalReview": {
+        "beforeSourceSha256": "4394f3a85f7710af0fdd4d72f77cd0a78b4644e6f1198afc5e2f46f8f3e5fba2",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "The opening defines the decision an editor needs to make.",
-            "evidence": "The opening and first-screen four-step diagram connect the offer to customer proof, usable content and the decision."
+            "reason": "The reader considers broader reach while keeping cost under review.",
+            "evidence": "A small ad test has done well. You want to reach more people without losing control of the cost."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The new acceptance check exercises the offer as a shopper would.",
-            "evidence": "The worked example says which finish a new browser window should select and gives a concrete failure and correction."
-          },
-          "links": {
-            "state": "pass",
-            "reason": "Both exact offer URLs and the product page return the page described.",
-            "evidence": "The independently checked Stainless and Mirror options select IDs 67923818348743 and 67923818381511. Both declare the product page canonical."
+            "reason": "A full window, result quality and an authorized next amount anchor the decision.",
+            "evidence": "Requalify the winner using the full test window, matched goal and result quality. A single cheap day or a low-count result does not establish performance at a larger budget."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The example uses public storefront facts without claiming private orders, margins or ad performance.",
-            "evidence": "I inspected the actual guide words and the phone example, and compared the stated finishes with the selected JSON and the purchase form."
+            "reason": "The example distinguishes the $30 total continuation from a separate 1.5-fold daily budget test.",
+            "evidence": "Fictional teaching example: An ad spends $7 for seven useful visits against a $2 target. A $30 total, 30-day continuation is approved and recorded as such."
           },
           "handoff": {
             "state": "pass",
-            "reason": "Editors record the product once and preserve the appropriate offer selection for the person responsible for the ad.",
-            "evidence": "I verified both 12,852-byte prompt downloads, both ZIP CRCs and the generated guide in both prompts. The owner retains the readiness decision."
+            "reason": "New audiences and scheduled performance checks have different next steps.",
+            "evidence": "Give new-audience ideas to execute switch boosts to new audiences and due performance checks to analyze cost per result and engagement. The campaign owner controls the total commitment and any further increase."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I110."
+          }
+        }
+      }
+    },
+    "sequence-content-from-awareness-to-conversion": {
+      "source_sha256": "6f18a5db40d2d9164849a623e91ee81653108e4ace18e76be721c6d88b3f00e5",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
+      "incrementalReview": {
+        "beforeSourceSha256": "3e8c58f2dfdb7580f46f3bcc350785e27152972b1c7924854966885b2ee39ad6",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening starts with the help a person needs at each stage.",
+            "evidence": "People need different help at each stage of a choice. Some need a clear answer."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "Each post has a purpose and metric, and the review looks at downstream quality.",
+            "evidence": "Write the path in plain terms: introduce why this matters, show how the work helps, then offer a fitting next step. The owned 3×3 method collects three WHY, three HOW and three WHAT pieces; do not fill missing slots with weak or invented proof."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example shows three usable pieces and keeps the other six slots open.",
+            "evidence": "Fictional teaching example: A repair shop has an owner’s WHY story, a seat-fix HOW clip and a WHAT post explaining a tune-up appointment. It has only these three qualified pieces, so the 3×3 plan records six open slots."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The guide routes missing source material to its owner and results to cost analysis.",
+            "evidence": "Send missing source content to its content owner through record one minute videos. Give the stage report to analyze cost per result and engagement and any budget decision to the campaign owner."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I111."
+          }
+        }
+      }
+    },
+    "set-1-day-budget-per-ad-set": {
+      "source_sha256": "64240e8fe48766051cdbab8eeee3902d099dcc7198f54ef521cf122ff58b1544",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
+      "incrementalReview": {
+        "beforeSourceSha256": "5ecc5dc3330fdd6bfb150ccc335cbcc519d5e2cc9533e1fc1d2f61fd69b9ca7a",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The reader can price a test before committing money.",
+            "evidence": "A small ad test needs a clear price. This guide helps you set a starting budget and check the total cost."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The guide checks currency, minimums, pacing and delivery against the allowed total.",
+            "evidence": "Confirm the goal and qualified source content before funding anything. The method starts with a small paid test of proven work; small spend still has a real cost and does not guarantee useful sample size."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "Five seven-day tests at one dollar per day total $35. The example catches a $21 limit.",
+            "evidence": "Fictional teaching example: Five eligible seven-day tests at a nominal $1/day plan $35 in total. Two start Monday and three start Wednesday, so their end dates differ."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The priced rows feed test setup. The campaign owner receives any unresolved minimum.",
+            "evidence": "Send the priced, checked rows to run multiple simultaneous tests or the specific platform setup task. The campaign owner receives any unsupported minimum or total-cost conflict."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I112."
+          }
+        }
+      }
+    },
+    "set-up-digital-plumbing-pixels-tracking": {
+      "source_sha256": "db0deb4723ebfca9db3308d3097f40da24f104f3914bbc074b11c367a4857977",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
+      "incrementalReview": {
+        "beforeSourceSha256": "460b5521f011a85d5fddd32f88ba536df76971d516411f13b60e967673dd0a43",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The reader starts with the business result an ad should produce.",
+            "evidence": "You need to know what an ad did for your business. This guide helps you check the path from a click or view to the result you care about."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The guide traces a defined event through the systems that receive it.",
+            "evidence": "Name the result: an on-platform view, a submitted lead, a call, a booking or a purchase. Draw the actual path and its evidence points."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The fictional empty form shows why a button click can overcount leads.",
+            "evidence": "Fictional teaching example: A shop wants quote requests from its website. The existing form sends to a test inbox under the agreed test plan."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The next planner gets the tested path and any missing measurement.",
+            "evidence": "Send the checked measurement record to the campaign owner for set 1 day budget per ad set. Route specific installation or consent defects to the actual site/integration owner using the maintained Digital Plumbing tasks."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I113."
+          }
+        }
+      }
+    },
+    "set-up-meta-business-manager-and-public-figure-pages": {
+      "source_sha256": "6568d829e1d61ddf9e8f2f18db97323a9c1c65e2b34e061c01e8ba6007ab980f",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
+      "incrementalReview": {
+        "beforeSourceSha256": "d5a4fb5b597038ed830ca00096318adb85ea1260a2083348122fdc626e13bf67",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening explains who should control the assets.",
+            "evidence": "Your page and ad tools should stay under the right owner’s control. This guide helps you check what exists and fill the real gaps."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The operator checks the person, business and existing roles before acting.",
+            "evidence": "Identify whether the page represents the person or the company. Keep real names, headshot/logo, bio and website consistent with that entity."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The bike shop example distinguishes viewing reports from editing the profile.",
+            "evidence": "Fictional teaching example: A bike shop owner already has a personal-brand Page and a business ad account. The operator can view reports but cannot edit the Page bio."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The campaign owner receives the checked asset map and unresolved steps.",
+            "evidence": "Give the checked asset map to create facebook instagram campaigns with location targeting or boost one minute videos for personal branding when that campaign is in scope. The actual account administrator owns any remaining access step."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I114."
+          }
+        }
+      }
+    },
+    "set-up-tiktok-campaigns": {
+      "source_sha256": "915a5b8aa76ea1b5845cb37c4a9550b249280190154b6e3878d3e1496232eedf",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
+      "incrementalReview": {
+        "beforeSourceSha256": "d76b4d772d42888645b762048865e6b896da99c41fcc5d9093e53980352ed1c4",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening flags the possibility that the setup costs more than a dollar per day.",
+            "evidence": "You have a useful clip and want to test it on TikTok. The test may cost more than one dollar a day."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "A bounded test depends on rights, the selected setup and measurable response.",
+            "evidence": "Use the owned Dollar-a-Day discipline: proven useful content first, then a bounded test. A winner from another platform is a candidate, not proof it will perform the same on TikTok."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The fictional budget falls short of the selected minimum, so the example holds the paid test.",
+            "evidence": "Fictional teaching example: A shop has only $21 authorized for all testing this week. Its seat-fix clip is a good organic candidate, but the chosen TikTok ad setup requires a daily amount above $20 at the ad-group level."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The owner resolves the mismatch before an eligible campaign proceeds to cost analysis.",
+            "evidence": "Send a feasible authorized campaign’s log to analyze cost per result and engagement. The campaign owner resolves a budget mismatch; the content owner retains useful clips for appropriate organic or later paid work."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I115."
+          }
+        }
+      }
+    },
+    "use-dollar-a-day-to-influence-media-coverage": {
+      "source_sha256": "fe931a858e729146b058ac48d07a451a10362968f1e93333f3296a04eb1e49cb",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
+      "incrementalReview": {
+        "beforeSourceSha256": "84b5fb70031ac7b83783412ca710a11b44163a0252ddce183be952eaec0e07c6",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening asks which readers a story could help.",
+            "evidence": "You have a useful story that could help a writer’s readers. This guide helps you share that proof and track real interest."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The operator checks outlet fit, source evidence and actual coverage.",
+            "evidence": "Define the desired coverage by topic and outlet fit. Research a manageable list of journalists, editors or hosts whose actual work serves that audience."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The shop example distinguishes a local audience from guaranteed access to an editor.",
+            "evidence": "Fictional teaching example: A repair shop publishes a documented guide to common school-bike faults using permissioned, anonymous aggregate service data. A local transport newsletter is a relevant reader match."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Verified mentions and paid performance go to the appropriate reviewers.",
+            "evidence": "Give verified public mentions to the content owner for source-accurate use. Give paid results to analyze cost per result and engagement."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I116."
+          }
+        }
+      }
+    },
+    "verify-prerequisites-product-customers-content": {
+      "source_sha256": "ee2c9441eff2f326bb52bce24aadb531e9eccf88cc8fa2bcb2f78dc34029bedc",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
+      "incrementalReview": {
+        "beforeSourceSha256": "8cbf519d833c5d9c971252e3a618c6480d61be5877632bb90fa32d75bd9b76fe",
+        "previousReviewDate": "2026-12-02",
+        "previousReviewer": "Home Codex independent source and visitor reviewer",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening ties an ad decision to an offer and evidence of customer value.",
+            "evidence": "Ads help more people see what your business does. Before you spend, check that the offer helps people and that you have proof to share."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The steps test delivery, customer response and useful content before budget planning.",
+            "evidence": "Name the exact offer and buyer need. Read evidence of actual delivery and customer value, not only the owner’s pitch."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The two live finishes open the intended options on one product page. The separate shop exercise is labeled fictional.",
+            "evidence": "Which finish would a Nova Reverie shopper see? Open Rowan’s Nova Reverie product page, then open the links for Stainless and 6K Mirror."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The evidence goes to measurement planning and the appropriate owner follows up on each gap.",
+            "evidence": "Supported premises go to set up digital plumbing pixels tracking and identify signals worth amplifying. The actual business, evidence or content owner receives each named gap before the affected paid step proceeds."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I117."
           }
         }
       }
@@ -3504,15 +4007,46 @@
       }
     },
     "execute-switch-boost-to-target-new-audiences": {
-      "source_sha256": "a6c6bf84084e5c18203d843aed416cc7e7e74f483588eae3384543467e26d1dc",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "7ccd505f02bd66ddc383d814eb8a634e265068f8026a3980c4d2e05e8cefd847",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "c3ab6f128ff74be64559059c91e988e2e8cef025c8d7291031a6c685f39fca36",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "a6c6bf84084e5c18203d843aed416cc7e7e74f483588eae3384543467e26d1dc",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "Readers can test an existing success with a second audience.",
+            "evidence": "A post has helped one group of people. You want to test whether it helps another group too."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The test keeps a named baseline and comparable cost and outcome definitions.",
+            "evidence": "Confirm the original pair met its stated goal with enough evidence for a new test. Keep its actual post, audience, metric, window and budget record available; a display name alone is not enough."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The operator finds the same test already staged and uses that record.",
+            "evidence": "Fictional teaching example: The Promote log has one seat-fix winner in Cedar Town. A new Maple Town preset is eligible and relevant."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The two related guides share one record when they describe the same test.",
+            "evidence": "This is the Promote-stage entry to execute switch boosts to new audiences; use one real test record when the scopes overlap. Qualified pairs can feed sequence content cold warm conversion or a reviewed budget decision."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I65."
+          }
+        }
       }
     },
     "list-top-3-5-recommendations-for-next-7-days": {
@@ -3552,27 +4086,89 @@
       }
     },
     "run-dollar-a-day-campaign-on-winning-content": {
-      "source_sha256": "7d94763c1be46079f47b3ae403e2e8625d408cf56fa596638edee2fc7a5da60b",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "6456d08f4f9774a12a2cdf7ee6e6b055ba410d70fc927362a38348560b4f5d8e",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "fd1bd6078ffe23e72b76ae433f1ab48983e921a885ffb72ed0c5f768384bfbf4",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "7d94763c1be46079f47b3ae403e2e8625d408cf56fa596638edee2fc7a5da60b",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening explains why an existing strong post merits a small test.",
+            "evidence": "You have posts that people already find useful. This guide helps you test them with a small ad budget and learn from the results."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "Readers confirm the offer and goal before staging or extending a test.",
+            "evidence": "Review verify prerequisites product customers content and the actual goal. A catalog complete label is not a client-readiness pass or spend permission."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The fictional two-clip example checks for a staged test and avoids duplicating it.",
+            "evidence": "Fictional teaching example: A shop has two qualified clips and $14 for their nominal seven-day tests in an eligible account. The shared log shows one clip already has a staged test, so the campaign completes that row and adds only the missing one."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The campaign report guides the next analysis or audience test.",
+            "evidence": "The campaign report feeds apply metrics decomposition when a component needs analysis, execute switch boost to target new audiences for an eligible new audience, or sequence content cold warm conversion when a stage path is ready. Choose the actual needed handoff, not all of them by default."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I69."
+          }
+        }
       }
     },
     "sequence-content-cold-warm-conversion": {
-      "source_sha256": "5d6d97ac4a6a1c2f2ce720119fa459c95b9907c71d7ddeae56b7393a57bb79e1",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
+      "source_sha256": "5fbe8cda4a77b5f4f4c39e9bc85139217c5038fc221d2e77d9a4810cc2e4e7ef",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex incremental destination review",
+      "scope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
       "incrementalReview": {
-        "beforeSourceSha256": "f1099192ad46eabc66ea48147ebbbebbc532c72b10d7bcf185f251541aef2083",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+        "beforeSourceSha256": "5d6d97ac4a6a1c2f2ce720119fa459c95b9907c71d7ddeae56b7393a57bb79e1",
+        "previousReviewDate": "2026-10-13",
+        "previousReviewer": "Codex incremental destination review with independent GPT-6 Luna review",
+        "sourceCommit": "e3d6be70b9afb6362ac9ca9c13060e47c23375cc",
+        "change": "Corrected the topic destination and replaced the stale mapping note with a labeled interview link. Consolidated the duplicate method reference."
+      },
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The reader can distinguish an introductory answer from proof and an offer.",
+            "evidence": "A new reader may need an answer before they are ready to buy. A returning reader may need proof or a clear next step."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The plan gives each post a job and checks the matching stage metric.",
+            "evidence": "Read each post and give it a primary job: introduce why it matters, explain how the work helps, or offer a relevant next action. The owned WHY/HOW/WHAT method is useful context; do not force a piece into a stage solely from its title."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example documents an audience too small for the proposed offer test.",
+            "evidence": "Fictional teaching example: A shop maps its founder story to introduction, a repair demonstration to depth and a tune-up page to the offer. The platform reports too few eligible site visitors for the intended offer audience, though it has enough on-platform engagement for a depth test."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Overlapping sequences share one parent plan.",
+            "evidence": "This Promote-stage map uses the same method as sequence content from awareness to conversion; keep one parent plan when scopes overlap. A supported website-visitor follow-up can go to set up remarketing ads for landing page abandoners."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The method and the practitioner accounts are labeled separately.",
+            "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I70."
+          }
+        }
       }
     },
     "set-up-remarketing-ads-for-landing-page-abandoners": {

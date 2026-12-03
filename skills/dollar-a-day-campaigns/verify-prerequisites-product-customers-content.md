@@ -3,7 +3,7 @@ name: verify-prerequisites-product-customers-content
 description: "Check what you sell and the proof that it helps. Do this before you pay for ads."
 category: Dollar a Day Campaigns
 stage: Promote
-definitive_article: /dad
+definitive_article: https://blitzmetrics.com/dollar-a-day/
 status: complete
 ---
 
@@ -79,11 +79,10 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Definitive article & links
 
-- Maintained method: https://blitzmetrics.com/dollar-a-day/
-- Source mapping needs reconciliation: the preserved `definitive_article: /dad` points to the coaching program. The method page above is `/dollar-a-day/`; this record does not certify the coaching page as a task recipe.
+- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
+- [Practitioner interviews and examples](https://blitzmetrics.com/dad/)
 - Exact task: [Verify prerequisites (product, customers, content)](https://local-service-spotlight.github.io/task-library/?task=verify-prerequisites-product-customers-content#task-verify-prerequisites-product-customers-content)
 - Writing standard: [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
-- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
 - [Goals, Content, and Targeting](https://blitzmetrics.com/gct-business-strategy/)
 - [One-minute video guide](https://blitzmetrics.com/one-minute-video-guide/)
 - [Content Factory](https://localservicespotlight.com/content-factory/)

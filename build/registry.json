@@ -267,6 +267,7 @@
   },
   "execute-switch-boost-to-target-new-audiences": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Content Factory — Promote"
   },
   "list-top-3-5-recommendations-for-next-7-days": {
@@ -285,10 +286,12 @@
   },
   "run-dollar-a-day-campaign-on-winning-content": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Content Factory — Promote"
   },
   "sequence-content-cold-warm-conversion": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Content Factory — Promote"
   },
   "set-up-remarketing-ads-for-landing-page-abandoners": {
@@ -428,38 +431,47 @@
   },
   "analyze-cost-per-result-and-engagement": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "boost-one-minute-videos-for-personal-branding": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "build-audience-layers": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "create-facebook-instagram-campaigns-with-location-targeting": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "create-youtube-campaigns-using-aducate-model": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "execute-switch-boosts-to-new-audiences": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "identify-signals-worth-amplifying": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "kill-underperforming-ads": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "run-multiple-simultaneous-tests": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "run-twitter-x-promotion-for-thought-leader-threads": {
@@ -468,34 +480,42 @@
   },
   "scale-winners-by-increasing-budget-gradually": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "sequence-content-from-awareness-to-conversion": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "set-1-day-budget-per-ad-set": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "set-up-digital-plumbing-pixels-tracking": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "set-up-meta-business-manager-and-public-figure-pages": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "set-up-tiktok-campaigns": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "use-dollar-a-day-to-influence-media-coverage": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "verify-prerequisites-product-customers-content": {
    "source": "local",
+   "article_kind": "topic-hub",
    "category": "Dollar a Day Campaigns"
   },
   "audit-internal-links-between-all-blog-posts": {

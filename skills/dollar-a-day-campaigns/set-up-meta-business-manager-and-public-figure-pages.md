@@ -3,7 +3,7 @@ name: set-up-meta-business-manager-and-public-figure-pages
 description: "Check who owns the ad tools and the public page. Set up only the parts the job needs."
 category: Dollar a Day Campaigns
 stage: Promote
-definitive_article: /dad
+definitive_article: https://blitzmetrics.com/dollar-a-day/
 status: needs-work
 ---
 
@@ -72,11 +72,10 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Definitive article & links
 
-- Maintained method: https://blitzmetrics.com/dollar-a-day/
-- Source mapping needs reconciliation: the preserved `definitive_article: /dad` points to the coaching program. The method page above is `/dollar-a-day/`; this record does not certify the coaching page as a task recipe.
+- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
+- [Practitioner interviews and examples](https://blitzmetrics.com/dad/)
 - Exact task: [Set up Meta Business Manager and Public Figure pages](https://local-service-spotlight.github.io/task-library/?task=set-up-meta-business-manager-and-public-figure-pages#task-set-up-meta-business-manager-and-public-figure-pages)
 - Writing standard: [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
-- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
 - [Digital Plumbing training](https://blitzmetrics.com/digital-plumbing/)
 - [Meta Facebook Page access](https://www.facebook.com/help/187316341316631)
 

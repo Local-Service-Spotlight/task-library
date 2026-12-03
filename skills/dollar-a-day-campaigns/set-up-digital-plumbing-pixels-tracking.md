@@ -3,7 +3,7 @@ name: set-up-digital-plumbing-pixels-tracking
 description: "Check that an ad result can be traced. Fix the missing part before you rely on the count."
 category: Dollar a Day Campaigns
 stage: Promote
-definitive_article: /dad
+definitive_article: https://blitzmetrics.com/dollar-a-day/
 status: complete
 ---
 
@@ -72,11 +72,10 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Definitive article & links
 
-- Maintained method: https://blitzmetrics.com/dollar-a-day/
-- Source mapping needs reconciliation: the preserved `definitive_article: /dad` points to the coaching program. The method page above is `/dollar-a-day/`; this record does not certify the coaching page as a task recipe.
+- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
+- [Practitioner interviews and examples](https://blitzmetrics.com/dad/)
 - Exact task: [Set up digital plumbing (pixels, tracking)](https://local-service-spotlight.github.io/task-library/?task=set-up-digital-plumbing-pixels-tracking#task-set-up-digital-plumbing-pixels-tracking)
 - Writing standard: [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
-- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
 - [Digital Plumbing training](https://blitzmetrics.com/digital-plumbing/)
 - [Google Tag Manager preview and debug](https://support.google.com/tagmanager/answer/6107056?hl=en)
 - [Google Analytics DebugView](https://support.google.com/analytics/answer/7201382?hl=en)
