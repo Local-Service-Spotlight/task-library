@@ -1203,13 +1203,13 @@
    "category": "Gaps & Tasks to Create"
   },
   "google-ads-analyzer": {
-   "source": "github:Goodrich-Dev/google-ads-maa-skills@main:skills/google-ads-analyzer/SKILL.md",
+   "source": "github:Local-Service-Spotlight/google-ads-maa-skills@main:skills/google-ads-analyzer/SKILL.md",
    "format": "claude-skill",
    "category": "Strategy & Measurement",
    "stage": "—",
    "status": "complete",
    "flag": "external claude-skill (owner: Daniel Goodrich); repo also holds 5 sibling skills — add entries when mapped",
-   "download": "https://github.com/Goodrich-Dev/google-ads-maa-skills/archive/refs/heads/main.zip"
+   "download": "https://github.com/Local-Service-Spotlight/google-ads-maa-skills/archive/refs/heads/main.zip"
   },
   "positive-mentions-harvester": {
    "source": "github:dennisyu/local-service-spotlight-skills@86e7acdd22325566203e213b8c0c86e8583576e9:skills/positive-mentions-harvester/SKILL.md",

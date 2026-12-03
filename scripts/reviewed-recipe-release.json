@@ -1,12 +1,11 @@
 {
   "editorialSources": {
-    "skills/knowledge-system-maintenance/generate-knowledge-capture-note-within-24-hours.md": "de6aff1caf27c26affbe1033be9ee554f339e28e095f36be300db3f3367ae6bb",
-    "skills/knowledge-system-maintenance/provide-knowledge-capture-note-template.md": "4441f0ac7be37f0a8fc4984fdf1b3ea179700a018b3303741a1080da5415d453"
+    "build/.cache/google-ads-analyzer.md": "f1bc8c3c57caeccf5abb4eba86378d289b542be4150994acd22f1c57f169967e",
+    "build/registry.json": "c48f3577ce3baccc5128af465f3c0b3aaf78235f252463419f207f0eda1fbc83"
   },
-  "firstPublicationFrom": "e6981b0733bbb57a6c4a08540634729ca1fa15c2",
+  "firstPublicationFrom": "245c999aa89a8ce5da62d465a4cf1d69a9f31d9c",
   "previousRecipes": {
-    "generate-knowledge-capture-note-within-24-hours": "4dac5fe559a6f753f47cd12c1d38b5904a2fc01b222a7d7ef324da73d119b519",
-    "provide-knowledge-capture-note-template": "4bbab3dbb71ddcdb7c3a3e313fc433cee20ad8f3668d68acdd392e08034a96dd"
+    "google-ads-analyzer": "6f78bc3ec59c825b10212bbfd4db763cfe9471789e7db0c33fa3ba66f70c2d31"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -16,15 +15,15 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "8c7ba3a1678e224e20a1c0f0f331c7ca9f097820c2d408ace1e43ead41899766",
-    "TaskLibrary-Skills-ready.zip": "10ab05f663f5edadcb785de1f13025b5ce43289c0df8c009e59840484446ea79",
+    "TaskLibrary-Skills-all.zip": "83ebab0ede9743102263fc306c45a73794a66ffe93214dd7a55943c0787b54fb",
+    "TaskLibrary-Skills-ready.zip": "ca65e64ad1a7bee96211e5d228dceec038d41e88681655d5a23193d6480cf43f",
     "app.js": "43004a3222f9e55302f51fc5d965aa6bf72b17d7c18467c5bf8b6e4996eec46d",
-    "data.json": "dfefc41dcfc8252814a51b5ad30658f5089347228de759278656265490effb73",
+    "data.json": "131c7b6e99bac57dc6eae3648cb53d6e0fc5a839d4bd3a00ac90d10bb3ef5ea2",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "d84f5e063679557c59fc8d0dda980855c1e1ff582b72c9d186af824145158cb1",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "18113170f77b6cdd47202cc3dd44b2ccf3cf786a9faea182f83cf2cafb180b5c",
+    "learning-paths.json": "24afac036bee169340a0ae6572d27f34272e84577bc132219dbc2bfa785c012c",
     "library-index.html": "a221079904c2dbb8f8d4729a9aba8ffd7c82fdd4da2b961fe2ecd3db6ef44b1d",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
@@ -42,16 +41,15 @@
     "packs/dollar-a-day.zip": "c71f8c218a9be68ef14fc5a525d00b661e27aed9a340977f3c0f1f452e886f4b",
     "packs/index.json": "032d0ac1195a2c4585cf10d8381aedd8e47eb90b8343ad5e94a50b9e2b77af16",
     "packs/website-qa.zip": "8e5b2f2094c2191024c82bbba90f1ad3639aef0f14cdffab877a38f9fe74b2b0",
-    "packs/wichita-google-ads.zip": "4b033918f3d1420d2d8d3b0e101893afbcb9dd910d16eb94178f84396878b326",
+    "packs/wichita-google-ads.zip": "0df873668a5e0dd8c53e772b0b98229a5ca91db6ab12ec560b1db02c17fc16f6",
     "training.css": "abe9c40b0e3a6f5124b1bf5eba93c476cc09cbd4450261cc77bf82edc88b1147",
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
     "verification-queue.csv": "631fa90836b77cfb37e0f9b8b85aa48412cfbe4dce62bce17e3a755a766018bc",
     "verification-queue.html": "cd4b573c497d1b2ee141d23f7557ccb7f8eb3a2c769890c3020061b82b504869",
-    "verification-queue.json": "20ef77df6724b2bc46eb2bf9829d4cc678f3ddc755b4546fdc643e59ce7d6c92"
+    "verification-queue.json": "3856201838a3de625f9b108339b93a8b0d59a136447284c6148473f8450b30d0"
   },
   "reviewedRecipes": {
-    "generate-knowledge-capture-note-within-24-hours": "4d408fcbfb638d6a97d82cefe3426aa034ede955277875ead094700e8f5ea304",
-    "provide-knowledge-capture-note-template": "74d74b0c7a2ae8874bdfb35f23a18a8bdd544fb2d6a50f0d9bb5e329eecc8fbc"
+    "google-ads-analyzer": "57517c3410e12f99a8f5fa28edd5e5f2f187abca2cd84b6daffcb494dbda3547"
   }
 }
