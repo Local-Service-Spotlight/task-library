@@ -1,10 +1,14 @@
 {
   "editorialSources": {
-    "skills/personal-branding/link-all-content-back-to-personal-brand-site.md": "506b0b9c68b41bbacf14b7f2c77af66ade90e088e0b9e467a25db572cfa2b1b2"
+    "app.js": "43004a3222f9e55302f51fc5d965aa6bf72b17d7c18467c5bf8b6e4996eec46d",
+    "dashboard/app.js": "43004a3222f9e55302f51fc5d965aa6bf72b17d7c18467c5bf8b6e4996eec46d",
+    "dashboard/index.html": "d84f5e063679557c59fc8d0dda980855c1e1ff582b72c9d186af824145158cb1",
+    "scripts/check_embedded_reveal.cjs": "d677a5b4caec2c35c9ee074915a640670656af81e466f21271eb947ed0f9c3d4"
   },
-  "firstPublicationFrom": "ba215b66a9c32e58005896039c0097ffadb58a6a",
+  "firstPublicationFrom": "3ea2e58c8daa2c5affa9d8940788543de877ebb1",
   "previousRecipes": {
-    "link-all-content-back-to-personal-brand-site": "37f45d25350a55f4a096d501a77be630ef9e2417815b0e6900ccbab72c804fa6"
+    "link-all-content-back-to-personal-brand-site": "fca5797a1223c4d3267b7196df92628d2e3b84e4851a3658e719e30e85bdf444",
+    "upload-processed-video-to-youtube": "e33e1c1dc1c2fd4c4d0e4386a9efd7291e4152a6730a7d592de742ab1195bbcd"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -16,10 +20,10 @@
   "reviewedFiles": {
     "TaskLibrary-Skills-all.zip": "e8507154d19d245973dacd737b7b8688f90ac3708e27fab65bc5dff43c0d0c88",
     "TaskLibrary-Skills-ready.zip": "10ab05f663f5edadcb785de1f13025b5ce43289c0df8c009e59840484446ea79",
-    "app.js": "dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073",
+    "app.js": "43004a3222f9e55302f51fc5d965aa6bf72b17d7c18467c5bf8b6e4996eec46d",
     "data.json": "3ed6a84d034f4be2d78ec825b1747d6424e59c609481a81c456bfb9a88e8e9b5",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
-    "index.html": "cb53aa005964530a9cd667c665e44f20ed59494b1b4c73ceefb58c7a9ceffa92",
+    "index.html": "d84f5e063679557c59fc8d0dda980855c1e1ff582b72c9d186af824145158cb1",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
     "learning-paths.json": "2105dc5729af3e66110f3eb3c9db40afc4c99f1aba8476d39776e9e082ee6915",
@@ -49,6 +53,7 @@
     "verification-queue.json": "81ce24072dce4a7f3eabe5c6b1f48a1b9ade7b348b136aa6a87720f30d6909f2"
   },
   "reviewedRecipes": {
-    "link-all-content-back-to-personal-brand-site": "fca5797a1223c4d3267b7196df92628d2e3b84e4851a3658e719e30e85bdf444"
+    "link-all-content-back-to-personal-brand-site": "fca5797a1223c4d3267b7196df92628d2e3b84e4851a3658e719e30e85bdf444",
+    "upload-processed-video-to-youtube": "e33e1c1dc1c2fd4c4d0e4386a9efd7291e4152a6730a7d592de742ab1195bbcd"
   }
 }
