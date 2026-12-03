@@ -432,6 +432,20 @@
 #btl-app .btl-task-path li{counter-increment:path;border:1px solid rgba(158,193,255,.35);border-radius:8px;padding:10px;font-size:13px;line-height:1.45;color:#edf4ff;background:rgba(79,140,255,.08)}
 #btl-app .btl-task-path li::before{content:counter(path) ". ";font-weight:800;color:#a9c9ff}
 #btl-app .btl-task-path figcaption{font-size:12px;color:var(--mut);margin-top:7px}
+
+/* Narrow embedded guides scroll from the title through the diagram and links. */
+#btl-app .btl-modal.btl-compact-guide{padding-inline:4px}
+#btl-app .btl-compact-guide .btl-m-head{padding:8px}
+#btl-app .btl-compact-guide .btl-m-actions{gap:6px}
+#btl-app .btl-compact-guide .btl-btn-small{padding:6px;min-height:44px;flex:1}
+#btl-app .btl-compact-guide .btl-m-close{width:44px;height:44px;flex:none}
+#btl-app .btl-compact-guide .btl-m-body{padding:12px;overflow-wrap:anywhere}
+#btl-app .btl-compact-guide #btl-m-title{margin:0}
+#btl-app .btl-compact-guide .btl-task-path ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+#btl-app .btl-compact-guide .btl-task-path li{margin:0;padding:8px}
+#btl-app .btl-compact-guide .btl-m-info{margin:16px 0}
+#btl-app .btl-compact-guide .btl-m-sub{gap:8px}
+#btl-app .btl-compact-guide .btl-slug{max-width:100%;white-space:normal}
 #btl-app .btl-run-details{font-size:13px;margin:0 0 16px;color:var(--mut)}
 #btl-app .btl-fm summary{cursor:pointer}
 #btl-app .btl-prompt-preview{margin:12px 0;font-size:13px}

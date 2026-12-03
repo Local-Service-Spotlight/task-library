@@ -753,8 +753,39 @@ function revealEmbeddedElement(node){
   window.parent.postMessage({btlRevealY: Math.max(0, node.getBoundingClientRect().top)}, '*');
 }
 
+// In a narrow frame the fixed badges and links can leave only a few lines
+// for reading. Keep the controls in reach and scroll the rest in reading order.
+const guideInfo = mTitle.parentElement;
+const guideHeader = guideInfo.parentElement;
+let pathSlot = null;
+function fitEmbeddedGuide(compact){
+  if (modal.classList.contains('btl-compact-guide') === compact) return;
+  const focused = document.activeElement;
+  modal.classList.toggle('btl-compact-guide', compact);
+  if (compact){
+    const path = mBody.querySelector('.btl-task-path');
+    mBody.prepend(mTitle);
+    mTitle.after(guideInfo);
+    if (path){
+      pathSlot = document.createComment('guide path');
+      path.replaceWith(pathSlot);
+      mTitle.after(path);
+    }
+  } else {
+    if (pathSlot) pathSlot.replaceWith(mBody.querySelector('.btl-task-path'));
+    pathSlot = null;
+    guideInfo.insertBefore(mTitle, mSub);
+    guideHeader.prepend(guideInfo);
+  }
+  if (!modal.hidden && guideInfo.contains(focused)){
+    focused.focus({preventScroll:true});
+    if (compact) focused.scrollIntoView({block:'nearest', inline:'nearest'});
+  }
+}
+
 function openModal(t){
   if (!t) return;
+  fitEmbeddedGuide(false);
   modalTask = t;
   lastFocus = document.activeElement;
   const st = STATUS[t.status] || STATUS.gap;
@@ -772,6 +803,7 @@ function openModal(t){
   prevOverflow = document.body.style.overflow;
   const embedded = window.self !== window.top;
   if (embedded){
+    fitEmbeddedGuide(window.innerWidth <= 540);
     /* Inside the WP iframe the frame is content-height, so fixed+vh sizing
        breaks: anchor the panel at the clicked row (guaranteed on-screen)
        and cap its height to a real screen's worth. */
@@ -799,6 +831,7 @@ function openModal(t){
 function closeModal(){
   if (modal.hidden) return;
   modal.hidden = true;
+  fitEmbeddedGuide(false);
   modal.style.position = ''; modal.style.height = ''; modal.style.alignItems = '';
   const panel = modal.querySelector('.btl-m-panel');
   if (panel){ panel.style.marginTop = ''; panel.style.maxHeight = ''; panel.style.animation = ''; }
@@ -812,6 +845,7 @@ function closeModal(){
    after that resize, when the browser has clamped the frame scroll position. */
 window.addEventListener('resize', function(){
   if (window.self === window.top || modal.hidden) return;
+  fitEmbeddedGuide(window.innerWidth <= 540);
   requestAnimationFrame(function(){ if (!modal.hidden) revealEmbeddedElement(mPanel); });
 });
 
