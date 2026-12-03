@@ -589,16 +589,76 @@
       }
     },
     "provide-knowledge-capture-note-template": {
-      "source_sha256": "aef7ef2c3bc8827ff71c5ea02150565161d29f10821c6923de220424a00f92e9",
-      "reviewed_at": "2026-09-06",
-      "reviewer": "Codex editorial review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate."
+      "source_sha256": "4441f0ac7be37f0a8fc4984fdf1b3ea179700a018b3303741a1080da5415d453",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide, source evidence, privacy, preview and prompt.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The reader starts with an actual lesson and a shared form.",
+            "evidence": "The opening and exercise show four readable steps."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "A reader can copy the four fields without adding a second template.",
+            "evidence": "Story permission and exact return travel inside Source and Destination."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "All 15 distinct destinations across the guides returned 200 in the recorded checks.",
+            "evidence": "I checked both saved articles. The story anchors land on each other and the separate name link goes home."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The dated observation supports the link example. Permission for copying stays unknown.",
+            "evidence": "The earlier builder observation is dated and makes no claim about lost sales."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The distribution owner checks actual uptake.",
+            "evidence": "Saving a note or form is separate from changing a procedure."
+          }
+        }
+      }
     },
     "generate-knowledge-capture-note-within-24-hours": {
-      "source_sha256": "7b7f49e8c59e6e173d3484d7471fe47474949afe9cd7a1246a9c1848765ae275",
-      "reviewed_at": "2026-09-06",
-      "reviewer": "Codex editorial review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate."
+      "source_sha256": "de6aff1caf27c26affbe1033be9ee554f339e28e095f36be300db3f3367ae6bb",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact guide, source evidence, privacy, preview and prompt.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The real lesson and its start time are clear.",
+            "evidence": "The opening and exercise show four readable steps."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The learner records both timestamps and a missed deadline.",
+            "evidence": "Story permission and exact return travel inside Source and Destination."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "All 15 distinct destinations across the guides returned 200 in the recorded checks.",
+            "evidence": "I checked both saved articles. The story anchors land on each other and the separate name link goes home."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The dated observation supports the link example. Permission for copying stays unknown.",
+            "evidence": "The time exercise is fictional."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The guide names a routing task.",
+            "evidence": "Saving a note or form is separate from changing a procedure."
+          }
+        }
+      }
     },
     "add-knowledge-capture-to-existing-workflows": {
       "source_sha256": "831901ed973b26395a2ed8abbbcf7f11069efe7e412ed02d475f763b97ac4e82",
