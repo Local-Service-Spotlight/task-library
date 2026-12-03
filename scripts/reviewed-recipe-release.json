@@ -1,10 +1,10 @@
 {
   "editorialSources": {
-    "skills/content-factory-process/step-8-add-photos-and-featured-image.md": "577f13339ce0c413cc916a9b2757c37607c51535f8e7f940c64da054ead8a3d6"
+    "skills/personal-branding/link-all-content-back-to-personal-brand-site.md": "506b0b9c68b41bbacf14b7f2c77af66ade90e088e0b9e467a25db572cfa2b1b2"
   },
-  "firstPublicationFrom": "1e96313c68155be117d971d58c433f34792a583f",
+  "firstPublicationFrom": "ba215b66a9c32e58005896039c0097ffadb58a6a",
   "previousRecipes": {
-    "step-8-add-photos-and-featured-image": "ce572fede75c541a3165da929e0908134bd555855499cbb69e8b019dc5f235bf"
+    "link-all-content-back-to-personal-brand-site": "37f45d25350a55f4a096d501a77be630ef9e2417815b0e6900ccbab72c804fa6"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -14,15 +14,15 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "8e4062c5ce7596051e233028d381e701f711db8dfb2d635663631c2346203056",
+    "TaskLibrary-Skills-all.zip": "e8507154d19d245973dacd737b7b8688f90ac3708e27fab65bc5dff43c0d0c88",
     "TaskLibrary-Skills-ready.zip": "10ab05f663f5edadcb785de1f13025b5ce43289c0df8c009e59840484446ea79",
     "app.js": "dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073",
-    "data.json": "513cb971f82ba0b7724383da4592be332958485ed58493ef7e3775953492bdbb",
+    "data.json": "3ed6a84d034f4be2d78ec825b1747d6424e59c609481a81c456bfb9a88e8e9b5",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "cb53aa005964530a9cd667c665e44f20ed59494b1b4c73ceefb58c7a9ceffa92",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "4b67aa8a099848b2cf897461d9e0b57056e368fffdbd67479527d44acd3121ef",
+    "learning-paths.json": "2105dc5729af3e66110f3eb3c9db40afc4c99f1aba8476d39776e9e082ee6915",
     "library-index.html": "a221079904c2dbb8f8d4729a9aba8ffd7c82fdd4da2b961fe2ecd3db6ef44b1d",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
@@ -44,11 +44,11 @@
     "training.css": "abe9c40b0e3a6f5124b1bf5eba93c476cc09cbd4450261cc77bf82edc88b1147",
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
-    "verification-queue.csv": "f776f60840d9c97f53db92b6aab41a050c9b39fbcf3c835f66db5871606c1c0b",
-    "verification-queue.html": "f78784eb5ca10f09ae905d13c4bb2f24821b7c8be7ad13b4e03247ce8d25ac71",
-    "verification-queue.json": "c955761d58c34111a3f5c54bec1f1ee535d3fbfe423165a53efc29a3bb8b3daf"
+    "verification-queue.csv": "c2cf4881dff2cf20c6132dcd5ecbce2426ad2c5a07ee34cdbfb9ddf1d9302076",
+    "verification-queue.html": "83bc8b5e758e379b8a5ea326a41b66dd953f4fd30b34e18206541eacdc41f57f",
+    "verification-queue.json": "81ce24072dce4a7f3eabe5c6b1f48a1b9ade7b348b136aa6a87720f30d6909f2"
   },
   "reviewedRecipes": {
-    "step-8-add-photos-and-featured-image": "b6afcd83b3ead2d1a7a685e7c52e3c29d0ffefa38f8eaed5a99d2b397db1cab1"
+    "link-all-content-back-to-personal-brand-site": "fca5797a1223c4d3267b7196df92628d2e3b84e4851a3658e719e30e85bdf444"
   }
 }
