@@ -379,15 +379,39 @@
       }
     },
     "step-10-embed-source-video": {
-      "source_sha256": "406431b1d3d6ea2831fb374e5b55ab9d6cabc95a3831e2d447f59cc2cb4ee8c7",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "f94e5fe66c1628483a0c84507a7a5af075412bed511becbc7bc42a9092bf9184",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "90ac457222a4ef7e96118fe9c084e5583be575981e71cce9a440ab745e3d81ab",
+      "reviewed_at": "2026-12-03",
+      "reviewer": "Home Codex independent guide reviewer",
+      "scope": "Exact source, case evidence, phone and desktop previews, destination results and downloaded prompts.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The phone preview starts with a speaker and episode match.",
+            "evidence": "The opening makes identity the first step before embedding."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "Editors can decide when to stop and where to record the conflict.",
+            "evidence": "The steps check the episode, individual, rights, player and captions."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "Readers can reach the identity check, tracker and writing guidance.",
+            "evidence": "All fourteen destinations returned HTTP 200."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The anonymous example agrees with both profiles and the episode source.",
+            "evidence": "The desktop example distinguishes the rejected match from the fictional repair example."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The proofreader receives the evidence and remaining limits.",
+            "evidence": "Both saved prompts matched byte for byte and include the identity check."
+          }
+        }
       }
     },
     "step-11-proofread-with-grammarly-or-chatgpt": {
