@@ -1,11 +1,12 @@
 {
   "version": 1,
   "framework": {
-    "version": "2026-08-06",
+    "version": "2026-11-06",
     "acceptanceStatus": "Accepted by framework owner Dennis Yu.",
-    "decisionDate": "2026-08-09",
+    "decisionDate": "2026-11-06",
     "decisionTimezone": "America/Los_Angeles",
-    "acceptingCommit": "3a82b85071e47a9e4ee336cec854d3e004ff0c5f",
+    "acceptingCommit": "a2773ca987b559b8429bc640fb763e85ea55383e",
+    "acceptanceReceipt": "https://github.com/dennisyu/local-service-spotlight-skills/pull/146",
     "sourceReference": "nine-triangles/references/canonical-framework.md",
     "triangles": {
       "SBP": [
@@ -13,9 +14,9 @@
         "Business",
         "Partner"
       ],
-      "AEC": [
-        "Audience",
-        "Engagement",
+      "ACC": [
+        "Awareness",
+        "Consideration",
         "Conversion"
       ],
       "GCT": [
@@ -53,9 +54,19 @@
         "Operations",
         "Finance"
       ]
+    },
+    "priorAcceptance": {
+      "version": "2026-08-06",
+      "decisionDate": "2026-08-09",
+      "decisionTimezone": "America/Los_Angeles",
+      "acceptingCommit": "3a82b85071e47a9e4ee336cec854d3e004ff0c5f",
+      "legacyFunnel": {
+        "identifier": "AEC"
+      },
+      "scope": "Lineage only; the November6 ruling supersedes funnel naming, not the other eight triangles."
     }
   },
-  "libraryUpdated": "November 4, 2026",
+  "libraryUpdated": "December 3, 2026",
   "paths": [
     {
       "id": "implement-agents",
@@ -538,7 +549,7 @@
       "article": "https://blitzmetrics.com/website-qa-audit",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=audit-internal-links-between-all-blog-posts#task-audit-internal-links-between-all-blog-posts",
       "status": "complete",
-      "contentSha256": "4c5d7cbbc1dbe8146cb6abfbc2e401ff6a9c02ee8101d7bc96398f5e1e2e855f"
+      "contentSha256": "23796ced173d901c3b824302a146622db46c51a10b7e7ccd5c8c9ae8760637aa"
     },
     {
       "slug": "audit-local-service-website",
@@ -997,7 +1008,7 @@
       "article": "https://blitzmetrics.com/definitive-article-guide/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=create-or-update-a-definitive-article#task-create-or-update-a-definitive-article",
       "status": "needs-work",
-      "contentSha256": "68e1070c44ee2864a24501849231723d8413569ec37fed3fddb19d6b5378c308"
+      "contentSha256": "9ab77c0317ce4ad6137c956e3a81342aacbe7dc37edc73b859040542ca997ab4"
     },
     {
       "slug": "create-quote-cards-from-strongest-statements",
@@ -1051,7 +1062,7 @@
       "article": null,
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=create-xml-sitemap-and-reference-in-robots-txt#task-create-xml-sitemap-and-reference-in-robots-txt",
       "status": "needs-work",
-      "contentSha256": "4c1704b128beb4fbc3e4f95c7bf9d39c4a52f606b8d65d2acac5c7076d2690ef"
+      "contentSha256": "e5a4648659af8258426704155dbb5f2d3741020d9706cfd4bd43f352163688e4"
     },
     {
       "slug": "create-youtube-campaigns-using-aducate-model",
@@ -1243,7 +1254,7 @@
       "article": null,
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=film-conference-presentations#task-film-conference-presentations",
       "status": "needs-work",
-      "contentSha256": "45a25b230b5df43913331236ec4841d9d13980580820afe6f8968a0ab70ad194"
+      "contentSha256": "46dc41b7f515effc7fa841cc10e47c2179399a731ba17b2a721bbb25f486c090"
     },
     {
       "slug": "fit-every-new-piece-into-the-tree-structure",
@@ -1265,12 +1276,12 @@
     },
     {
       "slug": "funnel-levels-audience-engagement-conversion",
-      "title": "Funnel levels (Audience, Engagement, Conversion)",
+      "title": "Funnel levels (Awareness, Consideration, Conversion)",
       "description": "Judge each piece of marketing by the job it should do.",
-      "article": "https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/",
+      "article": "https://theninetriangles.com/acc/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=funnel-levels-audience-engagement-conversion#task-funnel-levels-audience-engagement-conversion",
       "status": "complete",
-      "contentSha256": "bcea49fff260ff8a3749ef440d7616aec5e8a810eb50031d5c18a5d2bbdc4dfe"
+      "contentSha256": "0d8379efbe95d1462ab24a488337b238363cf4a4412671edb990bff9587f3b21"
     },
     {
       "slug": "gct-goals-content-targeting",
@@ -1555,10 +1566,10 @@
       "slug": "learn-do-teach-apprentice-model",
       "title": "Learn, Do, Teach apprentice model",
       "description": "Help a teammate learn a job well enough to show someone else.",
-      "article": "https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/",
+      "article": "https://theninetriangles.com/ldt/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=learn-do-teach-apprentice-model#task-learn-do-teach-apprentice-model",
       "status": "complete",
-      "contentSha256": "d88f979b6158ca03feb417a328f26135e4f05451176604e08d13438ac012fb1f"
+      "contentSha256": "e961c1fd6e56447671f3c70b0c8f928575d1d0bcd0ddc1ccac795bb71831e2f0"
     },
     {
       "slug": "link-all-content-back-to-personal-brand-site",
@@ -1591,10 +1602,10 @@
       "slug": "maa-cycle-metrics-analysis-action",
       "title": "MAA cycle (Metrics, Analysis, Action)",
       "description": "Turn reports into a clear next step for your team.",
-      "article": "https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/",
+      "article": "https://theninetriangles.com/maa/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=maa-cycle-metrics-analysis-action#task-maa-cycle-metrics-analysis-action",
       "status": "complete",
-      "contentSha256": "5efe5324b53a0d1bf51540dd1091fdbeb02d40cdea03385cf393d19bfc9a7512"
+      "contentSha256": "91310aff46b2df81f72b841e94dc63258c26c32a836bfcfb28a7a794fecfc5a7"
     },
     {
       "slug": "maintain-canonical-honor-and-story-leaves",
@@ -1720,7 +1731,7 @@
       "article": "https://blitzmetrics.com/seo-tree",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=place-content-on-seo-tree-with-proper-links#task-place-content-on-seo-tree-with-proper-links",
       "status": "complete",
-      "contentSha256": "33e42014e277fdf01a0b255dfad44a822a14bb306abacd7026b786184ac6c9e1",
+      "contentSha256": "5c8c6adc61af8b0a44dc4fac28915a5de06d84657e3c83587e7cdcf1c7544341",
       "supplementalExampleUrls": [
         "https://local-service-spotlight.github.io/task-library/maintenance/site-guide-seo-placement-2026-10-15.html"
       ]
@@ -1795,7 +1806,7 @@
       "article": "https://blitzmetrics.com/seo-tree-site-directory/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=publish-seo-tree-site-directory#task-publish-seo-tree-site-directory",
       "status": "needs-work",
-      "contentSha256": "419a5d6c41be8d9c85915d3e90c5a94e3e712b785c2378135c3495c662ea98b0"
+      "contentSha256": "b73ca54808c6f53a7dca2a4e729ff9152568ff4b1d321c2b35f0fad14d855b5a"
     },
     {
       "slug": "publish-skill-and-task-page",
@@ -1804,7 +1815,7 @@
       "article": "https://blitzmetrics.com/skill-publishing-standard/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=publish-skill-and-task-page#task-publish-skill-and-task-page",
       "status": "complete",
-      "contentSha256": "230f3362ac9954852a0464f27e17ec1843d14d25fca7bbbc2b7451e4710f0316"
+      "contentSha256": "b75cb2d978e3704ab69424b13796e62d903b2ccc789d5856b0044e4d932aa356"
     },
     {
       "slug": "record-one-minute-thank-you-video",
@@ -2308,7 +2319,7 @@
       "article": "https://blitzmetrics.com/internal-linking",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=step-1-inventory-content-and-establish-gct-per-page#task-step-1-inventory-content-and-establish-gct-per-page",
       "status": "complete",
-      "contentSha256": "d81e71554bbb25d118c934c7ef780288e0e92262593fcb90c6631ec0f240bf02"
+      "contentSha256": "8316b51762ddaa47a0da3071ff1c999dbf1a17488836786e9b015f6c00542e2f"
     },
     {
       "slug": "step-1-upload-video-to-google-drive-and-descript",
@@ -2767,7 +2778,7 @@
       "article": "https://blitzmetrics.com/digital-plumbing",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=verify-google-search-console-and-connect-to-ga4#task-verify-google-search-console-and-connect-to-ga4",
       "status": "needs-work",
-      "contentSha256": "453b65fb8a30b37e04a962396cbfe5ab72545e40b189bfac47eb93babb5dc787"
+      "contentSha256": "c05a85027091ca56d625f21cc38b34914ccd3c658e9abeb03af25f06579ca6a4"
     },
     {
       "slug": "verify-gtm-installed-and-firing-on-every-page",

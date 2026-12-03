@@ -3,13 +3,15 @@ name: funnel-levels-audience-engagement-conversion
 description: "Judge each piece of marketing by the job it should do."
 category: Strategy & Measurement
 stage: —
-definitive_article: /9-triangles-framework-scalable-home-service-businesses/
+definitive_article: https://theninetriangles.com/acc/
 status: complete
 ---
 
 # Funnel levels (Awareness, Consideration, Conversion)
 
 Judge each piece of marketing by the job it should do. This guide helps your team see where people move from first notice to a sale. Start with your live pages and ads, then name the main job of each.
+
+The [Nine Triangles funnel guide](https://theninetriangles.com/acc/) explains why a first view, a click to learn more and a booking call for different measures. Decide which action a reader should take on this page before choosing its metric.
 
 **The path:** Active work → Main job → Right metric → Next step
 
@@ -66,7 +68,7 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Mapped Nine Triangles topic hub](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [How the framework applies to a home-service business](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=funnel-levels-audience-engagement-conversion#task-funnel-levels-audience-engagement-conversion)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
@@ -74,8 +76,8 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Review and evidence still needed
 
-The mapped topic hub has a separate article-review hold. Its link is retained for context; correcting this recipe does not clear that hold or certify the hub. The accepted operating reference above governs framework names when older material disagrees.
+The linked home-service essay has its own article review still open. Use the operating reference under Inputs for the accepted framework names.
 
 The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
 
-A relevant real execution, source evidence, independent reviewer and accepted handoff remain to be recorded. The fictional example teaches the method and does not fill a real-run evidence gap. The opening and full method need a named semantic reviewer; the task-specific path is source guidance, with visible desktop/mobile presentation still to check.
+A relevant real execution, source evidence, independent reviewer and accepted handoff remain to be recorded. The fictional example teaches the method and does not fill a real-run evidence gap. Record the operator, source evidence and reviewer when someone runs the task on a real project.

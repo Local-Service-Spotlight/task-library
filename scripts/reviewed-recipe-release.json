@@ -1,10 +1,14 @@
 {
   "editorialSources": {
-    "skills/content-factory-post/place-content-on-seo-tree-with-proper-links.md": "8e59912299403d0baf29269c485ba8cc91d6a625a3934de564d89e783ea8904d"
+    "skills/strategy-measurement/funnel-levels-audience-engagement-conversion.md": "58ceef1d98c233328c238b600414e5cf91f67f59e8619b3fa0e3538af739f2b8",
+    "skills/strategy-measurement/learn-do-teach-apprentice-model.md": "30d8c7bf9386e6813e6c0d66dcf8527502f2427bec586ed9d6dcf617b361c151",
+    "skills/strategy-measurement/maa-cycle-metrics-analysis-action.md": "2ad3f197a1d8d9adcb6a6c9f5838cb744beb3365cf66b14d2c5027bf0a8f59af"
   },
-  "firstPublicationFrom": "277845a968888ba8d1d087f5517e8282250d5b59",
+  "firstPublicationFrom": "a2b7f2538f084cd454ca73c2124d7c3db3979899",
   "previousRecipes": {
-    "place-content-on-seo-tree-with-proper-links": "4aed710616e09954323237c62ad935fef1de6beab8369b49a9db509f463f25bd"
+    "funnel-levels-audience-engagement-conversion": "7433d009a727abad006dc5ade42f21691f4c5a1dd0fd268f13772c534f156848",
+    "learn-do-teach-apprentice-model": "2584e69259cd58e58313637401f30ad1faa2585a140fbbd531793c5eae8ef734",
+    "maa-cycle-metrics-analysis-action": "dd397552bf1bbe0972a7060deadecee6ff4694a95fae11c9c992e9047ac89cd6"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -14,16 +18,16 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "5eed2ea033ca5e78d0b74b8aec20fe6f2aff0e0d24efa17114f140cced2d989d",
-    "TaskLibrary-Skills-ready.zip": "28783023469bf9833ad4fb707d96c564df9f796e2f008f2b6587041a807b9d61",
+    "TaskLibrary-Skills-all.zip": "3b35c8504a4c981c4ddfca6386abcfeec63ff35ac60c8f2be6e0a81280934c2c",
+    "TaskLibrary-Skills-ready.zip": "b82da001b3edc0f52e3c9f799e2c7bd8dae657106db12896b50846c112ec0c39",
     "app.js": "dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073",
-    "data.json": "388e091606948caeecdcc43f2331180f1e89115747ef4fb273427927047e0f7f",
+    "data.json": "7ef490764413c868145c776b46a24f7ea506b75261fc1d84b53e295a56897154",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "cb53aa005964530a9cd667c665e44f20ed59494b1b4c73ceefb58c7a9ceffa92",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "67f7c38f310bea7d09c9b60a79049e4d8b217fa2ba14d3c34ed59423b89087d7",
-    "library-index.html": "d7e9ce30700df88225dd20cf20f2bb33b9520529ccc466db2a9dcd3c1b28b960",
+    "learning-paths.json": "1d816755f75c1709400a1414960e46f47b92c66bca100bf1f914ff652f6c26cc",
+    "library-index.html": "d2afab43ecaaa014680f8a84e18413229b30b2596996f5cdb168d2f2a854fe98",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
     "maintenance/proof-resolution-2026-10-14.html": "2f16a3d8321cc45637e332580a3caa23c1cbe20e46d60b9ef3fd29d347313748",
@@ -33,22 +37,24 @@
     "maintenance/site-guide-seo-placement-2026-10-15.html": "8ec35acfdee6373e196781063da6f682835810772ddcb6baaa1d198216869076",
     "maintenance/two-task-certification-2026-10-15.html": "a706f21d6c749b38be3953c94bbc9970b0288daf312ba252a7e37967d6800a69",
     "maintenance/wordpress-runtime-routing-2026-10-12.html": "395126b767b2949454030b7c19b1d91cc186eb96f9c9f1930098711dc9fe022d",
-    "meta-orbits.json": "87e675cc4819015196e914507b2161c3666f2e6a04f190ca1b669b82d8480c67",
+    "meta-orbits.json": "d1f5ec251ccd3453304869cd4d2acf373bb32fb19a76f349c87cdaebf930d784",
     "pack-builder.html": "5e3d709ef3a95b363a9c86367d38da6405575688ffc910b703d451b335cc1feb",
-    "packs/dealcon.zip": "dab401bbbe503e014a2c0c51e238a885e3226c9fa20d5421bee899c1af29c097",
+    "packs/dealcon.zip": "d9698dac9f7887b4ad37fc57965f4e0299d4b19244254d4b46ee6c2bc5229062",
     "packs/digital-plumbing.zip": "9c246646e5eebcb8ec4814658495122fc586505f6b9f78152b526b958261f590",
     "packs/dollar-a-day.zip": "1ee92a923359814992f1bf8174600928d11417f68a53fb812694734aee16155f",
     "packs/index.json": "032d0ac1195a2c4585cf10d8381aedd8e47eb90b8343ad5e94a50b9e2b77af16",
     "packs/website-qa.zip": "6b4805b87d1c9b00a15cc3067611b6ad48d97691ad9f5d2dbc552d561a6b14a8",
-    "packs/wichita-google-ads.zip": "f3e1686860285c28300bee5e4d8251b9075341256c5d539d1ed1be15dac8a182",
+    "packs/wichita-google-ads.zip": "bfe1d18849550c29c7c03a63b1bb9e7d2467adc852e24627cddab60e10b1a0f7",
     "training.css": "abe9c40b0e3a6f5124b1bf5eba93c476cc09cbd4450261cc77bf82edc88b1147",
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
-    "verification-queue.csv": "4e77dddeeee05a8005ff5ac0a76bb5f8d87711973838b40d07071723a1c1852f",
-    "verification-queue.html": "a35cb01036a511d9e73fb94c849915c75af888d34075b6da3275546084089ad5",
-    "verification-queue.json": "83a8f46606974840a329201a74a5b42c5930649f2dbc6acb2280c18022b31760"
+    "verification-queue.csv": "81aa2e107645e50b735a0b8c536806a084321443d4ee52e1d22440f402c540eb",
+    "verification-queue.html": "daf6cd2255d006db31263cda50cf79d8466ab39ff85f533ca67e57c47adeb3b9",
+    "verification-queue.json": "782cd1caf8ff4aca045b121e1fca48d9eeb28d2b30194268b5b9b008c58896a8"
   },
   "reviewedRecipes": {
-    "place-content-on-seo-tree-with-proper-links": "5c8c6adc61af8b0a44dc4fac28915a5de06d84657e3c83587e7cdcf1c7544341"
+    "funnel-levels-audience-engagement-conversion": "0d8379efbe95d1462ab24a488337b238363cf4a4412671edb990bff9587f3b21",
+    "learn-do-teach-apprentice-model": "e961c1fd6e56447671f3c70b0c8f928575d1d0bcd0ddc1ccac795bb71831e2f0",
+    "maa-cycle-metrics-analysis-action": "91310aff46b2df81f72b841e94dc63258c26c32a836bfcfb28a7a794fecfc5a7"
   }
 }

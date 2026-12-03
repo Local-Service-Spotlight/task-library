@@ -2005,15 +2005,39 @@
       }
     },
     "funnel-levels-audience-engagement-conversion": {
-      "source_sha256": "21b7642fd5e63caba0c3e36e8170665f611758e3c130c3ea2167a5e7c0576a68",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "91ae9a3f31ce7496bd26787e178ae92255b54ff0ff4430d6770bf303e166a13b",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "58ceef1d98c233328c238b600414e5cf91f67f59e8619b3fa0e3538af739f2b8",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent source and visitor reviewer",
+      "scope": "Task guide, prominent action, opening link, saved viewport evidence and downloaded instructions.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening connects the requested action to a measure appropriate for that stage.",
+            "evidence": "I read the task introduction and inspected the first screen at phone and desktop widths. Each shows the chapter link in context."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The operating names and definitions match the November 6 owner ruling. The guide distinguishes interaction counts from an inferred individual journey.",
+            "evidence": "I checked the instructions against the inputs, definition of done and marked teaching example."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The prominent Topic guide control and opening link reach the matching first-party chapter.",
+            "evidence": "The phone touch and desktop mouse traces each returned 200 for both controls. The destination identified itself as ACC — Awareness, Consideration, Conversion and used https://theninetriangles.com/acc/ as its canonical. The Asset Tracker value and recipe frontmatter match this address."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The fictional roofer example distinguishes video reach, guide visits and qualified inquiries. The checklist asks for the period, source and denominator.",
+            "evidence": "The source distinguishes the operating reference from the long-form applied essay. The contributor status and teaching example do not establish a completed real-world run."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The stage map goes to the reporting and content-planning owners.",
+            "evidence": "I compared both downloaded prompts, each 11,087 bytes. Both scripts-off ZIPs passed CRC and included the full generated guide embedded in the prompt. The guide calls for the actual recipe revision, execution evidence, reviewer and next owner."
+          }
+        }
       }
     },
     "gct-goals-content-targeting": {
@@ -2041,27 +2065,75 @@
       }
     },
     "learn-do-teach-apprentice-model": {
-      "source_sha256": "b855ffd6561b77ead0791401da8a3c41076ff722df4eba1a06fe934f48232c9d",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "5b38bbdd9a51b4314f5895adca05dcd05a3fb10a7d29236055b96d96f4f2b0a2",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "30d8c7bf9386e6813e6c0d66dcf8527502f2427bec586ed9d6dcf617b361c151",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent source and visitor reviewer",
+      "scope": "Task guide, prominent action, opening link, saved viewport evidence and downloaded instructions.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening asks for one real task, its guide and a reviewer.",
+            "evidence": "I read the task introduction and inspected the first screen at phone and desktop widths. Each shows the chapter link in context."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The checks distinguish explaining the task, completing it under review and observing the next learner attempt it. Two clean runs is identified as this library’s training rule.",
+            "evidence": "I checked the instructions against the inputs, definition of done and marked teaching example."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The prominent Topic guide control and opening link reach the matching first-party chapter.",
+            "evidence": "The phone touch and desktop mouse traces each returned 200 for both controls. The destination identified itself as LDT — Learn, Do, Teach and used https://theninetriangles.com/ldt/ as its canonical. The Asset Tracker value and recipe frontmatter match this address."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The fictional apprentice catches a broken-link error and the second learner misses an image defect. The guide correctly leaves teaching in progress.",
+            "evidence": "The source distinguishes the operating reference from the long-form applied essay. The contributor status and teaching example do not establish a completed real-world run."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The reviewer passes demonstrated scope and outstanding training needs to the next assignment owner.",
+            "evidence": "I compared both downloaded prompts, each 10,630 bytes. Both scripts-off ZIPs passed CRC and included the full generated guide embedded in the prompt. The guide calls for the actual recipe revision, execution evidence, reviewer and next owner."
+          }
+        }
       }
     },
     "maa-cycle-metrics-analysis-action": {
-      "source_sha256": "7c0e3101ea63e902e701269a070cf114ef50266373e5de32c9b6bc702a2506cb",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "f315605610697ef5691182fc530bed939df8c02c9b71424ec744bea4361df6da",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "2ad3f197a1d8d9adcb6a6c9f5838cb744beb3365cf66b14d2c5027bf0a8f59af",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent source and visitor reviewer",
+      "scope": "Task guide, prominent action, opening link, saved viewport evidence and downloaded instructions.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The opening starts from the goal, this week’s measurements and the previous action.",
+            "evidence": "I read the task introduction and inspected the first screen at phone and desktop widths. Each shows the chapter link in context."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The steps ask for comparable time periods, uncertainty, the action owner and a check at the next review.",
+            "evidence": "I checked the instructions against the inputs, definition of done and marked teaching example."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The prominent Topic guide control and opening link reach the matching first-party chapter.",
+            "evidence": "The phone touch and desktop mouse traces each returned 200 for both controls. The destination identified itself as MAA — Metrics, Analysis, Action and used https://theninetriangles.com/maa/ as its canonical. The Asset Tracker value and recipe frontmatter match this address."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The fictional lead and missed-call counts support checking phone coverage. The guide keeps the possible cause open until evidence is available.",
+            "evidence": "The source distinguishes the operating reference from the long-form applied essay. The contributor status and teaching example do not establish a completed real-world run."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The guide passes its inputs to the separate weekly report recipe and the person responsible for the action.",
+            "evidence": "I compared both downloaded prompts, each 10,991 bytes. Both scripts-off ZIPs passed CRC and included the full generated guide embedded in the prompt. The guide calls for the actual recipe revision, execution evidence, reviewer and next owner."
+          }
+        }
       }
     },
     "management-communicate-iterate-delegate": {
