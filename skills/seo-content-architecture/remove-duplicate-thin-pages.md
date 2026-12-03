@@ -43,9 +43,13 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 
 ## Example(s)
 
-**Fictional teaching example. This is not a client result or proof of a completed run.**
+### Which Julian David page should a reader use?
 
-A fictional site has two live pages for the same course and a short contact page. One course page contains a unique teacher interview, so the team preserves it in the main course page before proposing a redirect. The contact page remains because it serves a different need. The report records a reviewed consolidation, not three automatic deletions.
+Open [Julian David’s story on his athlete site](https://juliandavid.nz/about/) and [the original demonstration’s Story page](https://dennisyu.com/julian-david/about/). Find the paragraph about the AIMS Games in Tauranga. On both pages, Julian recalls placing third in his first climbing competition. A reader looking for Julian’s own account can start at the athlete site.
+
+Now read [Dennis Yu’s June 2026 account of building the demonstration](https://dennisyu.com/julian-david-entity-home-build/). In the opening paragraph, follow the link to Julian’s athlete website. Keep Dennis’s article at its own URL. It shows how the team built the seven-page demonstration and produced a separate 21-page audit.
+
+For the two Story pages, record both URLs in the Asset Tracker. If each page still declares itself canonical, propose pointing the demonstration’s canonical tag to the athlete’s Story page and adding a visible link there for readers. Mark the change published only after you reopen the demonstration, verify its canonical tag and follow the visible link to Julian’s Story page.
 
 ## Handoff and Content Factory context
 
@@ -82,4 +86,4 @@ Reuse the same execution ID for internal checks, revisions, retries and meta wri
 
 The contributor label describes the written guide. It does not prove account access, an actual execution or a client result. Exact-revision written review is recorded separately from actual use.
 
-The fictional example teaches the method and does not fill a real-run evidence gap. The exact written review records the actual opening, full method, sources and handoff. Check the useful opening visual in the normal rendered guide at the current required desktop and mobile sizes, including 1280 × 800 and 390 × 844. Source readability checks do not prove public presentation or task execution.
+The Julian David example lets an editor check the two biographies and the separate build account using their public pages. A completed consolidation needs its own live release record. The exact written review records the actual opening, full method, sources and handoff. Check the useful opening visual in the normal rendered guide at the current required desktop and mobile sizes, including 1280 × 800 and 390 × 844. Source readability checks do not prove public presentation or task execution.

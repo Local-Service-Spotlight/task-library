@@ -1,14 +1,10 @@
 {
   "editorialSources": {
-    "skills/strategy-measurement/funnel-levels-audience-engagement-conversion.md": "58ceef1d98c233328c238b600414e5cf91f67f59e8619b3fa0e3538af739f2b8",
-    "skills/strategy-measurement/learn-do-teach-apprentice-model.md": "30d8c7bf9386e6813e6c0d66dcf8527502f2427bec586ed9d6dcf617b361c151",
-    "skills/strategy-measurement/maa-cycle-metrics-analysis-action.md": "2ad3f197a1d8d9adcb6a6c9f5838cb744beb3365cf66b14d2c5027bf0a8f59af"
+    "skills/seo-content-architecture/remove-duplicate-thin-pages.md": "af95155d50b8593583672b6b38a889a00e06d985b6131595ce23d91abbd2ba2a"
   },
-  "firstPublicationFrom": "a2b7f2538f084cd454ca73c2124d7c3db3979899",
+  "firstPublicationFrom": "a5cd413f679ed916d3165176738fbbd3f6345e78",
   "previousRecipes": {
-    "funnel-levels-audience-engagement-conversion": "7433d009a727abad006dc5ade42f21691f4c5a1dd0fd268f13772c534f156848",
-    "learn-do-teach-apprentice-model": "2584e69259cd58e58313637401f30ad1faa2585a140fbbd531793c5eae8ef734",
-    "maa-cycle-metrics-analysis-action": "dd397552bf1bbe0972a7060deadecee6ff4694a95fae11c9c992e9047ac89cd6"
+    "remove-duplicate-thin-pages": "cad16c59292573884549aef432bca178d371986c537105ab3a751c667d176949"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -18,15 +14,15 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "3b35c8504a4c981c4ddfca6386abcfeec63ff35ac60c8f2be6e0a81280934c2c",
-    "TaskLibrary-Skills-ready.zip": "b82da001b3edc0f52e3c9f799e2c7bd8dae657106db12896b50846c112ec0c39",
+    "TaskLibrary-Skills-all.zip": "f7a7fe934c6f3ecd9912a1953c1a62e01acaca8d396481178183b629102f82f5",
+    "TaskLibrary-Skills-ready.zip": "3990b45333d9176c05bff7d48eca7b4d57d5450eee22f615a1b57f547245ce74",
     "app.js": "dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073",
-    "data.json": "7ef490764413c868145c776b46a24f7ea506b75261fc1d84b53e295a56897154",
+    "data.json": "d0a1329f7383d5a1e0d472a95de93e3ee0aa5de52c9aded56b2ecc84f9d65357",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "cb53aa005964530a9cd667c665e44f20ed59494b1b4c73ceefb58c7a9ceffa92",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "1d816755f75c1709400a1414960e46f47b92c66bca100bf1f914ff652f6c26cc",
+    "learning-paths.json": "c5f1cd982d3907b341f1cffc0174ddcb732e5a79f1354264f96f8295d52b31a2",
     "library-index.html": "d2afab43ecaaa014680f8a84e18413229b30b2596996f5cdb168d2f2a854fe98",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
@@ -49,12 +45,10 @@
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
     "verification-queue.csv": "81aa2e107645e50b735a0b8c536806a084321443d4ee52e1d22440f402c540eb",
-    "verification-queue.html": "daf6cd2255d006db31263cda50cf79d8466ab39ff85f533ca67e57c47adeb3b9",
-    "verification-queue.json": "782cd1caf8ff4aca045b121e1fca48d9eeb28d2b30194268b5b9b008c58896a8"
+    "verification-queue.html": "61656882aa3865b0c19409ad23251d4b414e97990e29739507d6bb8986778f8e",
+    "verification-queue.json": "5441c554c82c154046cec3f1752ea12c5975c729eb56a5218710f3472109a864"
   },
   "reviewedRecipes": {
-    "funnel-levels-audience-engagement-conversion": "0d8379efbe95d1462ab24a488337b238363cf4a4412671edb990bff9587f3b21",
-    "learn-do-teach-apprentice-model": "e961c1fd6e56447671f3c70b0c8f928575d1d0bcd0ddc1ccac795bb71831e2f0",
-    "maa-cycle-metrics-analysis-action": "91310aff46b2df81f72b841e94dc63258c26c32a836bfcfb28a7a794fecfc5a7"
+    "remove-duplicate-thin-pages": "d10683f9a0a2073d75b5501730122333dfb0aa47f15feb23e77a987dc170017b"
   }
 }

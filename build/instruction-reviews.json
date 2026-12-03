@@ -3834,37 +3834,37 @@
       }
     },
     "remove-duplicate-thin-pages": {
-      "source_sha256": "f197ff47b9a565d2e0e3c661dec9dbfa2c3d6e17880c51ee57deecb9c45d9468",
-      "reviewed_at": "2026-10-15",
-      "reviewer": "Codex independent written review, configured gpt-6.1-sol high",
-      "scope": "All five written instruction requirements pass for exact candidate bytes. Full method, destructive-change safeguards, actual destination meanings, fictional-example honesty and receiving evidence reviewed. Actual unchanged-layout Chrome candidate preview checked at1280x800/390x844. No source application, public delivery, real client execution, novice use, installation or schedule is inferred. Public exact-revision review: https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/seo-hub-supporting-guides-2026-10-15.md",
+      "source_sha256": "af95155d50b8593583672b6b38a889a00e06d985b6131595ce23d91abbd2ba2a",
+      "reviewed_at": "2026-12-02",
+      "reviewer": "Home Codex independent source and visitor reviewer",
+      "scope": "Final one-guide copy, source destinations, responsive previews and downloads",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "Exact three-sentence opening explains the reader outcome, method and useful linked first action; the full method delivers its promise. Reviewed actual Chrome preview at CSS1280x800 and390x844 in unchanged deployed layout: initial purpose and four relevant path cards are readable; actual linked body opening was separately brought into view and matched candidate. No observed horizontal overflow. Preview does not prove public delivery or real use.",
-            "evidence": "Help readers find one useful answer and keep the facts they need. This guide checks which pages to keep, join or remove. Use the [SEO Tree map](https://blitzmetrics.com/seo-tree/) to choose the page that best serves each need. Body: Choose one useful answer where intent really overlaps while retaining facts/media/functions. Seven steps deliver review by intent, unique-material preservation, keep/improve/merge/canonical-review/remove choices, an exact authorized routing plan, recovery evidence and live old/new checks."
+            "reason": "An editor can identify the desired outcome and the source inventory they need.",
+            "evidence": "The opening asks readers to keep the right answer and preserve facts. The inputs identify source URLs, evidence, edit scope and recovery."
           },
           "recipe": {
             "state": "pass",
-            "reason": "Trigger and inventory/map/source inputs identify suspects without treating word count as a verdict. Exact authorized disposition, source owner/recovery copy, protected unique material, meaningful route map and old/new live-function checks give a repeatable measurable contract. A canonical hint does not delete content or guarantee Google selection.",
-            "evidence": "Inputs; Steps1-7; Definition of done. “Missing measurement is unknown, not proof that a page has no value.” “The existing source/redirect owner, recovery copy and explicit authority for the exact consolidation, deletion or route change.”"
+            "reason": "The example tests two pages for equivalent intent and preserves a separate first-person case study.",
+            "evidence": "I read all seven steps and the added three paragraphs. Readers first compare the pages, then check the source article and decide which URLs and content should survive."
           },
           "links": {
             "state": "pass",
-            "reason": "Fresh normal-browser-UA captures return200 and their meanings were read. SEO Tree owns topic relationships; Article Guidelines owns claim/visual checks; prerequisite inventory/map and receiving placement/QA/MAA tasks match actual inputs and outputs. Agent/skill/install references separate a recipe from tools, access and a configured job. Google primary guidance supports method limits; exact deployed task routes were checked.",
-            "evidence": "https://blitzmetrics.com/seo-tree/; https://localservicespotlight.com/article-guidelines/; https://localservicespotlight.com/content-factory/; https://blitzmetrics.com/build-agents/; https://localservicespotlight.com/plugin/; https://localservicespotlight.com/install/; exact task-route records and captured body meanings; primary method references."
+            "reason": "Each example citation leads to the document it describes.",
+            "evidence": "The two About pages describe Julian placing third at the AIMS Games in Tauranga, and the published build account points to his own home in its opening paragraph. The saved 21-link read contains a successful response for each label."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The course/contact example is explicitly fictional and preserves a distinct contact function and unique interview. No real consolidation or ranking result is claimed. Permanent redirects require a relevant replacement; no equivalent may correctly use404/410. Exact source guards, recovery, loop/chain avoidance and old/new checks retain destruction safeguards.",
-            "evidence": "Fictional teaching example; Steps2,4-7 preserve media/attribution/functions. Google canonical guidance supports signals rather than guarantees; site-move guidance supports relevant replacements, no irrelevant redirects and404/410 for removed content."
+            "reason": "The worked example uses verifiable, public firsthand material.",
+            "evidence": "I checked the competition paragraph against both full public HTML bodies, the June account against the live article, and the task section in the 390px and 1280px renders. The seven-page build and 21-page audit are reported in the project account. The example makes no private disclosure or ranking claim."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The authorized source/route owner receives exact disposition and recovery plan; link QA receives actual live destination checks; measurement receives accepted release date, affected URLs and known baseline. Process evaluates source value; Post saves/checks approved changes. The guide creates no permission, scheduler or compulsory promotion.",
-            "evidence": "Handoff and Content Factory context; exact disposition/recovery plan → source/route owner; live destination checks → link QA; accepted date/URLs/baseline → measurement."
+            "reason": "The Asset Tracker receives both URLs and the responsible publisher can verify the visible link and declared canonical after release.",
+            "evidence": "Both 12,766-byte prompt downloads matched, and both scripts-off ZIPs passed CRC and contained the generated guide inside the saved prompt. A proposed correction remains clearly distinguished from a public change."
           }
         }
       }
