@@ -3,7 +3,7 @@ name: sequence-content-from-awareness-to-conversion
 description: "Give each post a clear job. Help people learn, see proof and take a useful next step."
 category: Dollar a Day Campaigns
 stage: Promote
-definitive_article: /dad
+definitive_article: https://blitzmetrics.com/dollar-a-day/
 status: needs-work
 ---
 
@@ -72,11 +72,10 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Definitive article & links
 
-- Maintained method: https://blitzmetrics.com/dollar-a-day/
-- Source mapping needs reconciliation: the preserved `definitive_article: /dad` points to the coaching program. The method page above is `/dollar-a-day/`; this record does not certify the coaching page as a task recipe.
+- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
+- [Practitioner interviews and examples](https://blitzmetrics.com/dad/)
 - Exact task: [Sequence content from awareness to conversion](https://local-service-spotlight.github.io/task-library/?task=sequence-content-from-awareness-to-conversion#task-sequence-content-from-awareness-to-conversion)
 - Writing standard: [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
-- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
 - [Goals, Content, and Targeting](https://blitzmetrics.com/gct-business-strategy/)
 - [Metrics, Analysis, and Action](https://blitzmetrics.com/maa/)
 - [Meta Advantage+ audience help](https://www.facebook.com/business/ads/meta-advantage-plus/audience)

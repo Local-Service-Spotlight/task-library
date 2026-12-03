@@ -3,7 +3,7 @@ name: create-youtube-campaigns-using-aducate-model
 description: "Use a helpful video in a small ad test. Check the cost, views and next step."
 category: Dollar a Day Campaigns
 stage: Promote
-definitive_article: /dad
+definitive_article: https://blitzmetrics.com/dollar-a-day/
 status: needs-work
 ---
 
@@ -72,11 +72,10 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Definitive article & links
 
-- Maintained method: https://blitzmetrics.com/dollar-a-day/
-- Source mapping needs reconciliation: the preserved `definitive_article: /dad` points to the coaching program. The method page above is `/dollar-a-day/`; this record does not certify the coaching page as a task recipe.
+- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
+- [Practitioner interviews and examples](https://blitzmetrics.com/dad/)
 - Exact task: [Create YouTube campaigns using ADUCATE model](https://local-service-spotlight.github.io/task-library/?task=create-youtube-campaigns-using-aducate-model#task-create-youtube-campaigns-using-aducate-model)
 - Writing standard: [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
-- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
 - [Goals, Content, and Targeting](https://blitzmetrics.com/gct-business-strategy/)
 - [One-minute video guide](https://blitzmetrics.com/one-minute-video-guide/)
 - [Google video ad formats](https://support.google.com/google-ads/answer/2375464?hl=en)

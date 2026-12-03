@@ -3,7 +3,7 @@ name: sequence-content-cold-warm-conversion
 description: "Put useful posts in a clear order. Match each one to what the reader needs next."
 category: Content Factory — Promote
 stage: Promote
-definitive_article: /dad
+definitive_article: https://blitzmetrics.com/dollar-a-day/
 status: needs-work
 ---
 
@@ -72,11 +72,10 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Definitive article & links
 
-- Maintained method: https://blitzmetrics.com/dollar-a-day/
-- Source mapping needs reconciliation: the preserved `definitive_article: /dad` points to the coaching program. The method page above is `/dollar-a-day/`; this record does not certify the coaching page as a task recipe.
+- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
+- [Practitioner interviews and examples](https://blitzmetrics.com/dad/)
 - Exact task: [Sequence content: cold → warm → conversion](https://local-service-spotlight.github.io/task-library/?task=sequence-content-cold-warm-conversion#task-sequence-content-cold-warm-conversion)
 - Writing standard: [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
-- [Dollar-a-Day method](https://blitzmetrics.com/dollar-a-day/)
 - [Goals, Content, and Targeting](https://blitzmetrics.com/gct-business-strategy/)
 - [Social Amplification Engine](https://blitzmetrics.com/social-amplification/)
 - [Meta Advantage+ audience help](https://www.facebook.com/business/ads/meta-advantage-plus/audience)
