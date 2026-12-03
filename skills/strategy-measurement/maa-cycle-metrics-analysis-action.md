@@ -3,13 +3,15 @@ name: maa-cycle-metrics-analysis-action
 description: "Turn reports into a clear next step for your team."
 category: Strategy & Measurement
 stage: —
-definitive_article: /9-triangles-framework-scalable-home-service-businesses/
+definitive_article: https://theninetriangles.com/maa/
 status: complete
 ---
 
 # MAA cycle (Metrics, Analysis, Action)
 
 Turn reports into a clear next step for your team. This guide links each key number to what it means and what to do next. Start with the goal, this week’s facts and the last plan.
+
+The [Metrics, Analysis, Action triangle](https://theninetriangles.com/maa/) explains the decision at the end of the report. Name who will take the action and when, then start the next review by checking what happened.
 
 **The path:** Metrics → Analysis → Action → Check the next result
 
@@ -67,7 +69,7 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Mapped Nine Triangles topic hub](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [How the framework applies to a home-service business](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=maa-cycle-metrics-analysis-action#task-maa-cycle-metrics-analysis-action)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
@@ -75,8 +77,8 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Review and evidence still needed
 
-The mapped topic hub has a separate article-review hold. Its link is retained for context; correcting this recipe does not clear that hold or certify the hub. The accepted operating reference above governs framework names when older material disagrees.
+The linked home-service essay has its own article review still open. Use the operating reference under Inputs for the accepted framework names.
 
 The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
 
-A relevant real execution, source evidence, independent reviewer and accepted handoff remain to be recorded. The fictional example teaches the method and does not fill a real-run evidence gap. The opening and full method need a named semantic reviewer; the task-specific path is source guidance, with visible desktop/mobile presentation still to check.
+A relevant real execution, source evidence, independent reviewer and accepted handoff remain to be recorded. The fictional example teaches the method and does not fill a real-run evidence gap. Record the operator, source evidence and reviewer when someone runs the task on a real project.

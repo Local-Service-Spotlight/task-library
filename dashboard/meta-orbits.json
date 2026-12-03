@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-10-23T05:58:21+00:00",
+ "generatedAt": "2026-12-03T00:07:23+00:00",
  "countDefinition": "Verified meta-article sources explicitly classified by the recorded evidence method and linked to the normalized canonical hub. Unknown is never coerced to zero.",
  "strengthBands": [
   {
@@ -35,11 +35,11 @@
   }
  ],
  "stats": {
-  "articleHubs": 53,
-  "definitiveArticles": 16,
+  "articleHubs": 56,
+  "definitiveArticles": 19,
   "verifiedMetaArticles": 90,
   "metaOrbitHubsWithEvidence": 15,
-  "metaOrbitHubsUnknown": 38
+  "metaOrbitHubsUnknown": 41
  },
  "hubs": [
   {
@@ -47,17 +47,14 @@
    "url": "https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/",
    "state": "wip",
    "articleKind": "topic-hub",
-   "taskCount": 10,
-   "completeTaskCount": 10,
-   "importance": 5,
-   "importanceTotal": 33,
+   "taskCount": 7,
+   "completeTaskCount": 7,
+   "importance": 3,
+   "importanceTotal": 21,
    "taskSlugs": [
     "content-strategy-90-greatest-hits-10-new",
-    "funnel-levels-audience-engagement-conversion",
     "gct-goals-content-targeting",
     "kill-underperformers-scale-winners",
-    "learn-do-teach-apprentice-model",
-    "maa-cycle-metrics-analysis-action",
     "management-communicate-iterate-delegate",
     "personal-efficiency-do-delegate-delete",
     "systematization-content-checklists-software",
@@ -2951,6 +2948,78 @@
    "taskCoverage": null,
    "priorityCoverage": null,
    "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Flocalservicespotlight.com%2Fthe-success-tracker-how-ai-apprentices-managing-local-service-clients-stay-organized-and-prove-results%2F",
+   "records": []
+  },
+  {
+   "key": "theninetriangles.com/acc",
+   "url": "https://theninetriangles.com/acc/",
+   "state": "ready",
+   "articleKind": "topic-hub",
+   "taskCount": 1,
+   "completeTaskCount": 1,
+   "importance": 5,
+   "importanceTotal": 5,
+   "taskSlugs": [
+    "funnel-levels-audience-engagement-conversion"
+   ],
+   "metaArticleCount": null,
+   "metaCountStatus": "unknown",
+   "metaOrbitStrength": null,
+   "metaOrbitTier": "Unknown",
+   "metaArticles": [],
+   "taskMetaCounts": null,
+   "tasksWithMeta": null,
+   "taskCoverage": null,
+   "priorityCoverage": null,
+   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Ftheninetriangles.com%2Facc%2F",
+   "records": []
+  },
+  {
+   "key": "theninetriangles.com/ldt",
+   "url": "https://theninetriangles.com/ldt/",
+   "state": "ready",
+   "articleKind": "topic-hub",
+   "taskCount": 1,
+   "completeTaskCount": 1,
+   "importance": 3,
+   "importanceTotal": 3,
+   "taskSlugs": [
+    "learn-do-teach-apprentice-model"
+   ],
+   "metaArticleCount": null,
+   "metaCountStatus": "unknown",
+   "metaOrbitStrength": null,
+   "metaOrbitTier": "Unknown",
+   "metaArticles": [],
+   "taskMetaCounts": null,
+   "tasksWithMeta": null,
+   "taskCoverage": null,
+   "priorityCoverage": null,
+   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Ftheninetriangles.com%2Fldt%2F",
+   "records": []
+  },
+  {
+   "key": "theninetriangles.com/maa",
+   "url": "https://theninetriangles.com/maa/",
+   "state": "ready",
+   "articleKind": "topic-hub",
+   "taskCount": 1,
+   "completeTaskCount": 1,
+   "importance": 4,
+   "importanceTotal": 4,
+   "taskSlugs": [
+    "maa-cycle-metrics-analysis-action"
+   ],
+   "metaArticleCount": null,
+   "metaCountStatus": "unknown",
+   "metaOrbitStrength": null,
+   "metaOrbitTier": "Unknown",
+   "metaArticles": [],
+   "taskMetaCounts": null,
+   "tasksWithMeta": null,
+   "taskCoverage": null,
+   "priorityCoverage": null,
+   "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?article=https%3A%2F%2Ftheninetriangles.com%2Fmaa%2F",
    "records": []
   }
  ]
