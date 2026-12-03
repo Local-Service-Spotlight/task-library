@@ -3,13 +3,13 @@ name: personal-efficiency-do-delegate-delete
 description: "Clear the next step for work that lands in your inbox."
 category: Strategy & Measurement
 stage: —
-definitive_article: /9-triangles-framework-scalable-home-service-businesses/
+definitive_article: https://theninetriangles.com/ddd/
 status: complete
 ---
 
 # Personal Efficiency (Do, Delegate, Delete)
 
-Clear the next step for work that lands in your inbox. This guide helps you do it, hand it to the right person or set it aside with a clear reason. Start with one inbox and your current goals.
+Use the [Do, Delegate, Delete triangle](https://theninetriangles.com/ddd/) to clear your inbox while keeping track of open work. Pick one of the three actions for each item. If you hand it off, keep the next check with the task.
 
 **The path:** Incoming item → Do / Delegate / Delete → Evidence → Follow-up
 
@@ -38,10 +38,13 @@ Quality assurance (QA) means checking the result against its agreed requirements
 - [ ] Every reviewed item has a supported disposition and an exact next action if open.
 - [ ] No duplicate handoff, unsupported send, irreversible removal or lost active evidence occurred.
 - [ ] Waiting and blocked work remain tracked; completion reflects actual action.
+- [ ] Before sending a request, I checked who already owns the work and what decision they still need.
 
 ## Example(s)
 
-**Fictional teaching example. This is not a client result or proof of a completed run.**
+In [Agents Own It](https://dennisyu.com/agents-own-it/), Dennis Yu describes the small questions his assistants kept sending him. His team first checks who can act. If the right owner already has the task, add the evidence there. If a status note needs no decision, drop the extra request and keep the work on record.
+
+**Practice case**
 
 A fictional owner has a simple file request, a tax document and a repair quote awaiting a vendor. The allowed file reply is sent and checked. The tax document is routed to its existing owner, and the quote stays waiting with its next check. Archiving the inbox view does not mark the quote delivered.
 
@@ -65,7 +68,8 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Maintained source guide](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [The personal efficiency guide](https://blitzmetrics.com/ddd-personal-efficiency/)
+- [How the Nine Triangles apply to a home-service business](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=personal-efficiency-do-delegate-delete#task-personal-efficiency-do-delegate-delete)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
@@ -73,6 +77,4 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Review and evidence still needed
 
-The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
-
-A relevant real execution, source evidence, independent reviewer and accepted handoff remain to be recorded. The fictional example teaches the method and does not fill a real-run evidence gap. The opening and full method need a named semantic reviewer; the task-specific path is source guidance, with visible desktop/mobile presentation still to check.
+The original contributor marked this guide `complete`. The home-service essay has a separate review open. When you use these steps on a real job, save the inputs, result, independent review and handoff in that run. The practice case is fictional.

@@ -3,13 +3,13 @@ name: systematization-content-checklists-software
 description: "Turn a job your team knows into steps others can use."
 category: Strategy & Measurement
 stage: —
-definitive_article: /9-triangles-framework-scalable-home-service-businesses/
+definitive_article: https://theninetriangles.com/ccs/
 status: complete
 ---
 
 # Systematization (Content → Checklists → Software)
 
-Turn a job your team knows into steps others can use. This guide helps you test the steps before you build tools around them. Start with one real task and the person who can show it well.
+Use the [Content, Checklists, Software triangle](https://theninetriangles.com/ccs/) to help someone else do a job you know well. Show someone the job. Watch them use the written steps. Pick a repeatable check for the tool to run.
 
 **The path:** Real work → Canonical guide → Tested checklist → Bounded software
 
@@ -38,10 +38,13 @@ Quality assurance (QA) means checking the result against its agreed requirements
 - [ ] One canonical recipe and usable checklist trace to real work.
 - [ ] The agreed multi-operator test gate has distinct run evidence or remains unfinished.
 - [ ] Any automated portion has authorized scope, failure handling and observed tests; unresolved judgment is explicit.
+- [ ] I can name one decision an operator had to make and one check a tool can repeat against the approved result.
 
 ## Example(s)
 
-**Fictional teaching example. This is not a client result or proof of a completed run.**
+When we [updated twenty Dollar-a-Day guides](https://github.com/Local-Service-Spotlight/task-library/pull/133#issuecomment-7368217896), a reviewer had to decide which page taught the method and which held the interviews. Once that choice was clear, we could test both links in each guide at two screen widths. All eighty clicks and taps reached the expected pages. If the method changes, a reviewer must choose the new destination before the same check can be trusted again.
+
+**Practice case**
 
 A fictional team records three real invoice-check attempts in its practice setting. Two operators miss a field that the guide never named, so the guide changes. A fourth attempt has not happened. The new checklist is saved, but the team does not claim its revised process has passed or that a new script can send invoices.
 
@@ -65,7 +68,8 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Maintained source guide](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [The guide to turning word of mouth into a repeatable process](https://blitzmetrics.com/ccs-word-of-mouth/)
+- [How the Nine Triangles apply to a home-service business](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=systematization-content-checklists-software#task-systematization-content-checklists-software)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
@@ -73,6 +77,4 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Review and evidence still needed
 
-The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
-
-A relevant real execution, source evidence, independent reviewer and accepted handoff remain to be recorded. The fictional example teaches the method and does not fill a real-run evidence gap. The opening and full method need a named semantic reviewer; the task-specific path is source guidance, with visible desktop/mobile presentation still to check.
+The original contributor marked this guide `complete`. The home-service essay has a separate review open. When you use these steps on a real job, save the inputs, result, independent review and handoff in that run. The practice case is fictional.

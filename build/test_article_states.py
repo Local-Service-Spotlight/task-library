@@ -436,12 +436,12 @@ class BuiltArticleInventory(unittest.TestCase):
         cls.tasks = [t for c in cls.data['categories'] for t in c['tasks']]
 
     def test_current_inventory_has_exact_derived_counts(self):
-        self.assertEqual(self.data['stats']['articleHubs'], 56)
-        self.assertEqual(self.data['stats']['definitiveArticles'], 19)
+        self.assertEqual(self.data['stats']['articleHubs'], 61)
+        self.assertEqual(self.data['stats']['definitiveArticles'], 24)
 
         tasks = copy.deepcopy(self.tasks)
         derived = task_build.derive_article_states(tasks)
-        self.assertEqual(derived, {'articleHubs': 56, 'definitiveArticles': 19})
+        self.assertEqual(derived, {'articleHubs': 61, 'definitiveArticles': 24})
 
     def test_registered_recipes_keep_wip_and_ledger_backed_history(self):
         by_slug = {t['slug']: t for t in self.tasks}
@@ -533,11 +533,19 @@ class BuiltArticleInventory(unittest.TestCase):
         mapped = [t for t in self.tasks
                   if task_build.normalize_article_url(t.get('article')) == key]
 
-        self.assertEqual(len(mapped), 7)
+        self.assertEqual({task['slug'] for task in mapped}, {
+            'content-strategy-90-greatest-hits-10-new',
+            'kill-underperformers-scale-winners',
+        })
         chapters = {
             'funnel-levels-audience-engagement-conversion': 'acc',
+            'gct-goals-content-targeting': 'gct',
             'learn-do-teach-apprentice-model': 'ldt',
             'maa-cycle-metrics-analysis-action': 'maa',
+            'management-communicate-iterate-delegate': 'cid',
+            'personal-efficiency-do-delegate-delete': 'ddd',
+            'systematization-content-checklists-software': 'ccs',
+            'three-pillars-marketing-operations-finance': 'mof',
         }
         by_slug = {task['slug']: task for task in self.tasks}
         for slug, chapter in chapters.items():
@@ -600,7 +608,7 @@ class BuiltArticleInventory(unittest.TestCase):
             'blitzmetrics.com/blog-posting-guidelines' for t in self.tasks))
 
     def test_every_hub_has_a_reverse_article_route(self):
-        self.assertEqual(len(self.data['articleHubs']), 56)
+        self.assertEqual(len(self.data['articleHubs']), 61)
         for hub in self.data['articleHubs']:
             self.assertTrue(hub['taskLibraryUrl'].startswith(
                 'https://local-service-spotlight.github.io/task-library/?article='))
@@ -638,8 +646,9 @@ class BuiltArticleInventory(unittest.TestCase):
 
         self.assertEqual(self.data['stats']['verifiedMetaArticles'], 90)
         self.assertEqual(self.data['stats']['metaOrbitHubsWithEvidence'], 15)
-        self.assertEqual(self.data['stats']['metaOrbitHubsUnknown'], 41)
-        chapters = {f'theninetriangles.com/{slug}' for slug in ('acc', 'ldt', 'maa')}
+        self.assertEqual(self.data['stats']['metaOrbitHubsUnknown'], 46)
+        chapters = {f'theninetriangles.com/{slug}'
+                    for slug in ('acc', 'ccs', 'cid', 'ddd', 'gct', 'ldt', 'maa', 'mof')}
         ready = set(expected) | chapters | {
             'blitzmetrics.com/skill-publishing-standard',
             'blitzmetrics.com/from-one-email-to-a-live-personal-brand-site',
