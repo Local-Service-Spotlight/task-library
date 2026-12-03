@@ -9,7 +9,7 @@ status: needs-work
 
 # Establish entity identity
 
-Check which web pages are about you. This helps your team keep your facts apart from those of someone with the same name. Pass the checked facts to [the site code setup](https://local-service-spotlight.github.io/task-library/?task=implement-person-schema-with-sameas-links#task-implement-person-schema-with-sameas-links) so search tools can read the same facts as your readers.
+Find the page a person uses as their home. Match their name and work before you link to them. In the example below, check how two names point to the same painter. Pass the checked facts to [the site code setup](https://local-service-spotlight.github.io/task-library/?task=implement-person-schema-with-sameas-links#task-implement-person-schema-with-sameas-links) so search tools can read the same facts as your readers.
 
 **The path:** Known person → Profile inventory → Fact and identity checks → Corrected source map
 
@@ -41,15 +41,19 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 
 - [ ] Accepted pages unambiguously describe the intended person; aliases and collisions remain documented.
 - [ ] Corrected owned facts are read back and outside corrections have their actual state.
-- [ ] The identity map distinguishes Person and company and supplies verified sources to schema work.
+- [ ] Open the personal home and the company site separately. Record which page links to which. Put the business in the organization field and send only verified same-person URLs to the Person schema task.
 - [ ] The exact output, source revision, reviewer evidence and remaining owner action are saved.
 - [ ] For any reader-facing output, the short grade-five opening states the reader’s useful outcome and supporting method or proof. The body delivers that promise; a useful authentic visual appears in the first screen. Retain exact text and quoted reviewer evidence.
 
 ## Example(s)
 
-**Fictional teaching example. This is not a client result or proof of a completed run.**
+### Which page belongs to Nic Schirliu?
 
-A fictional designer shares her name with an actor. A podcast page names her design firm, while a film page belongs to the actor. The team accepts the podcast profile and excludes the film page. An old employer bio stays as dated career history, with only its broken current-site link proposed for repair.
+Open [Nic Schirliu’s homepage](https://nicolaeschirliu.com/) and [his account of how he got into painting](https://nicolaeschirliu.com/about/). He gives Nicolae as his full first name and Nic as the name he uses. He names and links [American Classic Painters](https://americanclassicpainters.com/) as the company he owns. In [his conversation with project manager Gabriel](https://nicolaeschirliu.com/blog/how-we-check-quality/), Nic describes checking a finished job himself, fixing issues with the crew, then walking it again with the homeowner. That story gives a reader a way to check what Nic actually does.
+
+**Try the match.** In the Asset Tracker, which URL would you attach to Nic’s name? Use his homepage for the person, save his About page as evidence for the two names, and put the business URL in the company field. Follow the company link on his About page. Count a link back to Nic only if you can open one on the company site. If another page gives only a similar first name and a painting job, mark the match `unknown` until a source ties that person to this home.
+
+**Practice with a name collision.** A fictional designer shares her name with an actor. A podcast page names her design firm, while a film page belongs to the actor. The team accepts the podcast profile and excludes the film page. An old employer bio stays as dated career history, with only its broken current-site link proposed for repair.
 
 ## Handoff and Content Factory context
 
@@ -71,7 +75,7 @@ Reuse the same execution ID for internal checks, revisions, retries and meta wri
 
 ## Definitive article & links
 
-- [Maintained source guide](https://blitzmetrics.com/knowledge-panel/)
+- [Google Knowledge Panels, section 2, “Make a checked identity map”](https://blitzmetrics.com/knowledge-panel/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=establish-entity-identity#task-establish-entity-identity)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
@@ -86,4 +90,4 @@ Reuse the same execution ID for internal checks, revisions, retries and meta wri
 
 The inherited contributor status is `needs-work`. It is preserved, not promoted by this rewrite. That label alone does not prove document readiness, account access, an actual execution or a client result.
 
-The fictional example teaches the method and does not fill a real-run evidence gap. A named semantic reviewer must check the actual opening, full method, sources and handoff. Check the useful opening visual in the normal rendered guide at the current required desktop and mobile sizes, including 1280 × 800 and 390 × 844. Source readability checks do not prove public presentation or task execution.
+The worked example uses Nic’s published account. A dated execution record is still needed for anyone reporting a completed identity audit. A named semantic reviewer must check the actual opening, full method, sources and handoff. Check the useful opening visual in the normal rendered guide at the current required desktop and mobile sizes, including 1280 × 800 and 390 × 844. Source readability checks do not prove public presentation or task execution.
