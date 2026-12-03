@@ -37,12 +37,19 @@ Ads help more people see what your business does. Before you spend, check that t
 ## Definition of done (QA checklist)
 
 - [ ] The exact offer and business evidence support the product finding.
+- [ ] For an offer with a choice of finish, size or color, open the link as a shopper. Record the product’s main URL and the link that selects the advertised option. Pass this check when the page opens with that option selected.
 - [ ] Customer proof is verifiable, permissioned and not manufactured.
 - [ ] Organic content has relevant source metrics or a stated gap.
 - [ ] All three findings preserve unknowns and name the next owner.
 - [ ] Readiness, budget authority and actual campaign outcome are separate states.
 
 ## Example(s)
+
+### Which finish would a Nova Reverie shopper see?
+
+Open [Rowan’s Nova Reverie product page](https://rowanappliance.com/products/rowan-nova-reverie-espresso-machine), then open the links for [Stainless](https://rowanappliance.com/products/rowan-nova-reverie-espresso-machine?variant=67923818348743) and [6K Mirror](https://rowanappliance.com/products/rowan-nova-reverie-espresso-machine?variant=67923818381511). Both finishes share a product page. For an ad showing the mirror finish, save the main product URL once in the Asset Tracker and the 6K Mirror link in the offer record. Open the saved offer link in a fresh browser window. If it selects Stainless, return the link for correction.
+
+This check tells you which finish a shopper sees. To judge readiness for ads, the order owner checks fulfilled orders, the customer-proof owner checks accounts people have agreed to share, and the business owner checks margin and decides on spend.
 
 **Fictional teaching example:** A repair shop has real completed jobs, three verified customer reviews and a seat-fix clip with useful questions. Its owner has not supplied the margin or target lead cost. The report marks product delivery and customer proof as supported, and the paid-cost premise as unknown. The operator can finish this inspection and route the missing economics to the owner. It does not invent a target to pass the gate or claim the clip has already brought paid customers.
 
@@ -83,6 +90,6 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Review and evidence still needed
 
-The source contributor status is preserved. It is not certification of this draft or proof of account access, completed work or a live outcome. The worked example teaches the method and is explicitly fictional.
+The source contributor status is preserved. It is not certification of this draft or proof of account access, completed work or a live outcome. The storefront example tests an offer link. The repair-shop exercise is fictional.
 - No actual sales records, customer permissions or financial target is supplied here.
 - Three examples support a source checklist; they do not prove universal customer satisfaction or a future paid result.

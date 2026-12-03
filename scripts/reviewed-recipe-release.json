@@ -1,10 +1,10 @@
 {
   "editorialSources": {
-    "skills/personal-branding/establish-entity-identity.md": "b5c4d2acc9fd27faf2cd6c9d4e6c6b3a47f730b6ef8a97fd3b032b70f457f921"
+    "skills/dollar-a-day-campaigns/verify-prerequisites-product-customers-content.md": "8cbf519d833c5d9c971252e3a618c6480d61be5877632bb90fa32d75bd9b76fe"
   },
-  "firstPublicationFrom": "3e4aff6f464faa922aefb5036720ec4a77835c02",
+  "firstPublicationFrom": "0f99be9c87b57cf2bc86fda6777ce00e6e246c48",
   "previousRecipes": {
-    "establish-entity-identity": "5d58408d53752150cc31607c244cf56008e42f59b92bf50b9474fb7dfa384716"
+    "verify-prerequisites-product-customers-content": "f0f37614c8c041b2df8824190e8622b3af027d19148a6091666980d7f87c87e9"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -14,15 +14,15 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "48731eff1a5d5fc9ace34e610500bc7786da946f860943b1420d3665d7f84fe9",
-    "TaskLibrary-Skills-ready.zip": "3990b45333d9176c05bff7d48eca7b4d57d5450eee22f615a1b57f547245ce74",
+    "TaskLibrary-Skills-all.zip": "842d5e6abd2611285769fd14d8dbf4d28020d83847f9bebd14ac93ba6520bff7",
+    "TaskLibrary-Skills-ready.zip": "6348931b03449881ed60587d053d16fdad73c7663157ca693a73022fc8ba600b",
     "app.js": "dd8325396f960faf053df105b298b4dff987990add588182f2a4fe132f0ec073",
-    "data.json": "40decf8a19c09f9b567949658aa1908bab86b3bbb0e342cb5657a34efc48c9b8",
+    "data.json": "2bd7bdf2adbc489a33a425a6b9c7da40c41dbb6ad24ab71069b45cf220bf48e9",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "cb53aa005964530a9cd667c665e44f20ed59494b1b4c73ceefb58c7a9ceffa92",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "9fcf860291f4fac26b055467f688d24cf02af0ea47d13c9d8e1bb6be2f78ff65",
+    "learning-paths.json": "02ce5e79686fa5ef1830786d788cc9d28559451d53014b3140d02e2aa8500de5",
     "library-index.html": "d2afab43ecaaa014680f8a84e18413229b30b2596996f5cdb168d2f2a854fe98",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
@@ -37,18 +37,18 @@
     "pack-builder.html": "5e3d709ef3a95b363a9c86367d38da6405575688ffc910b703d451b335cc1feb",
     "packs/dealcon.zip": "d9698dac9f7887b4ad37fc57965f4e0299d4b19244254d4b46ee6c2bc5229062",
     "packs/digital-plumbing.zip": "9c246646e5eebcb8ec4814658495122fc586505f6b9f78152b526b958261f590",
-    "packs/dollar-a-day.zip": "1ee92a923359814992f1bf8174600928d11417f68a53fb812694734aee16155f",
+    "packs/dollar-a-day.zip": "9b5b530dba00edcd35b7c2050c533614de5f37f99e4280f7006328c1cb78526b",
     "packs/index.json": "032d0ac1195a2c4585cf10d8381aedd8e47eb90b8343ad5e94a50b9e2b77af16",
     "packs/website-qa.zip": "6b4805b87d1c9b00a15cc3067611b6ad48d97691ad9f5d2dbc552d561a6b14a8",
     "packs/wichita-google-ads.zip": "bfe1d18849550c29c7c03a63b1bb9e7d2467adc852e24627cddab60e10b1a0f7",
     "training.css": "abe9c40b0e3a6f5124b1bf5eba93c476cc09cbd4450261cc77bf82edc88b1147",
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
-    "verification-queue.csv": "81aa2e107645e50b735a0b8c536806a084321443d4ee52e1d22440f402c540eb",
-    "verification-queue.html": "dca56032e1b339815700b3d73cba2b91a4b9672b64216346209d141ec2140a08",
-    "verification-queue.json": "b1e5f2c4a2c2c104a07bd2fe54ff87282eed327221b5641a007942d49ae4a935"
+    "verification-queue.csv": "ab1f8f2685e86fe4d0cb6b5be3553921a7a3e5f0cd862ff9bb412e399edd3b35",
+    "verification-queue.html": "cdc480e1e4e0a0db6f1f4205a5ba4ed7bedec4402d2df062d3b12aab057b93ce",
+    "verification-queue.json": "44894633f4a33c22dfc972228535c61bc3ae97d779f8fd5450c3227b456e1457"
   },
   "reviewedRecipes": {
-    "establish-entity-identity": "6a6d58d83d5dcda31f2a8d7adf11ec4144933b5212698be211061f869d54c5c6"
+    "verify-prerequisites-product-customers-content": "b54753e2ddcecce72a0ef3581fbbb07c2375096795d7014c120859726a1170f2"
   }
 }
