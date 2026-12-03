@@ -1,14 +1,12 @@
 {
   "editorialSources": {
-    "app.js": "43004a3222f9e55302f51fc5d965aa6bf72b17d7c18467c5bf8b6e4996eec46d",
-    "dashboard/app.js": "43004a3222f9e55302f51fc5d965aa6bf72b17d7c18467c5bf8b6e4996eec46d",
-    "dashboard/index.html": "d84f5e063679557c59fc8d0dda980855c1e1ff582b72c9d186af824145158cb1",
-    "scripts/check_embedded_reveal.cjs": "d677a5b4caec2c35c9ee074915a640670656af81e466f21271eb947ed0f9c3d4"
+    "skills/knowledge-system-maintenance/generate-knowledge-capture-note-within-24-hours.md": "de6aff1caf27c26affbe1033be9ee554f339e28e095f36be300db3f3367ae6bb",
+    "skills/knowledge-system-maintenance/provide-knowledge-capture-note-template.md": "4441f0ac7be37f0a8fc4984fdf1b3ea179700a018b3303741a1080da5415d453"
   },
-  "firstPublicationFrom": "3ea2e58c8daa2c5affa9d8940788543de877ebb1",
+  "firstPublicationFrom": "e6981b0733bbb57a6c4a08540634729ca1fa15c2",
   "previousRecipes": {
-    "link-all-content-back-to-personal-brand-site": "fca5797a1223c4d3267b7196df92628d2e3b84e4851a3658e719e30e85bdf444",
-    "upload-processed-video-to-youtube": "e33e1c1dc1c2fd4c4d0e4386a9efd7291e4152a6730a7d592de742ab1195bbcd"
+    "generate-knowledge-capture-note-within-24-hours": "4dac5fe559a6f753f47cd12c1d38b5904a2fc01b222a7d7ef324da73d119b519",
+    "provide-knowledge-capture-note-template": "4bbab3dbb71ddcdb7c3a3e313fc433cee20ad8f3668d68acdd392e08034a96dd"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -18,15 +16,15 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "e8507154d19d245973dacd737b7b8688f90ac3708e27fab65bc5dff43c0d0c88",
+    "TaskLibrary-Skills-all.zip": "8c7ba3a1678e224e20a1c0f0f331c7ca9f097820c2d408ace1e43ead41899766",
     "TaskLibrary-Skills-ready.zip": "10ab05f663f5edadcb785de1f13025b5ce43289c0df8c009e59840484446ea79",
     "app.js": "43004a3222f9e55302f51fc5d965aa6bf72b17d7c18467c5bf8b6e4996eec46d",
-    "data.json": "3ed6a84d034f4be2d78ec825b1747d6424e59c609481a81c456bfb9a88e8e9b5",
+    "data.json": "dfefc41dcfc8252814a51b5ad30658f5089347228de759278656265490effb73",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "d84f5e063679557c59fc8d0dda980855c1e1ff582b72c9d186af824145158cb1",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "2105dc5729af3e66110f3eb3c9db40afc4c99f1aba8476d39776e9e082ee6915",
+    "learning-paths.json": "18113170f77b6cdd47202cc3dd44b2ccf3cf786a9faea182f83cf2cafb180b5c",
     "library-index.html": "a221079904c2dbb8f8d4729a9aba8ffd7c82fdd4da2b961fe2ecd3db6ef44b1d",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
@@ -48,12 +46,12 @@
     "training.css": "abe9c40b0e3a6f5124b1bf5eba93c476cc09cbd4450261cc77bf82edc88b1147",
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "727053dac7c3210dd2a763f0e10baeb167fc7800ecf71bdce1e6c1aa71393f98",
-    "verification-queue.csv": "c2cf4881dff2cf20c6132dcd5ecbce2426ad2c5a07ee34cdbfb9ddf1d9302076",
-    "verification-queue.html": "83bc8b5e758e379b8a5ea326a41b66dd953f4fd30b34e18206541eacdc41f57f",
-    "verification-queue.json": "81ce24072dce4a7f3eabe5c6b1f48a1b9ade7b348b136aa6a87720f30d6909f2"
+    "verification-queue.csv": "631fa90836b77cfb37e0f9b8b85aa48412cfbe4dce62bce17e3a755a766018bc",
+    "verification-queue.html": "cd4b573c497d1b2ee141d23f7557ccb7f8eb3a2c769890c3020061b82b504869",
+    "verification-queue.json": "20ef77df6724b2bc46eb2bf9829d4cc678f3ddc755b4546fdc643e59ce7d6c92"
   },
   "reviewedRecipes": {
-    "link-all-content-back-to-personal-brand-site": "fca5797a1223c4d3267b7196df92628d2e3b84e4851a3658e719e30e85bdf444",
-    "upload-processed-video-to-youtube": "e33e1c1dc1c2fd4c4d0e4386a9efd7291e4152a6730a7d592de742ab1195bbcd"
+    "generate-knowledge-capture-note-within-24-hours": "4d408fcbfb638d6a97d82cefe3426aa034ede955277875ead094700e8f5ea304",
+    "provide-knowledge-capture-note-template": "74d74b0c7a2ae8874bdfb35f23a18a8bdd544fb2d6a50f0d9bb5e329eecc8fbc"
   }
 }
