@@ -29,7 +29,7 @@ Help readers see what your site covers and where to go next. This guide builds a
 4. Build a useful clickable visual and matching visible text outline from the same data. Use clear groups, labels and real anchors that work with a keyboard. Show the actual scoped breadth; if the lead view is simplified, label its coverage and give a direct path to the complete directory.
 5. Write a short grade-five opening that explains why this specific map helps the reader and how to use it. Put meaningful map content in the first desktop and mobile screen, followed by concise role explanations and real links. Preserve authentic relevant media and avoid a full-screen decorative title card.
 6. Check every node’s destination, the text/visual agreement, public-safe source facts and the rendered page. Unknown destinations stay held or clearly labeled. Search-friendly markup can clarify visible facts but does not guarantee indexing, rankings or a search feature. Keep client metrics and private evidence out of public hidden data as well as visible copy.
-7. Publish through the existing authorized source rail and verify the ordinary anonymous URL at the current required sizes. Save the source revision, date, checked links and remaining gaps. Use the directory for future page-placement decisions and send measured offer-link questions to the Money Tree task.
+7. For a town directory, run the reader test below before release. Have the authorized publishing agent use the maintained source. Verify the public page signed out at the required sizes. Save the source revision, date, checked links and remaining gaps. Use the directory for future page-placement decisions and send measured offer-link questions to the Money Tree task.
 
 ### Check a service-area directory
 
@@ -40,6 +40,13 @@ Use one row per town in the [Asset Tracker](https://blitzmetrics.com/the-asset-t
 3. On every guide, copy the exact return link wording and follow it. Check the destination and compare any promised count with both the approved list and the guides readers can reach there. Give the publisher the mismatched rows. Repeat the check on the public pages after a correction and date the results.
 
 A service area and a physical branch are different facts. If only the town name changes between guides, record the missing local evidence.
+
+### Can a reader open the town list?
+
+1. Test the preview at 390 × 844 and 1280 × 800, first with JavaScript on and then off. Save all four opening views before scrolling. Can you find the list, see the photo and read its caption? Check what the sticky call bar covers after the page settles.
+2. Open the actual list. Use Tab and Enter on the keyboard and tap on the phone. If the list expands, close and reopen it. Check that focus and the last town stay visible above the call bar. Follow each town link and its return. Record which pages came from the preview.
+3. Before release, have the publishing agent confirm which source serves that URL. Keep the current file and a protected backup. Verify who can restore it and how. If the source has changed or recovery is unverified, pause and resolve that first.
+4. After publication, fetch the ordinary public URL signed out and repeat with a fresh request. Compare both files with the approved output byte for byte. Investigate any difference before marking it live. Repeat the four opening checks and every round trip on the public site. Date the preview and public results separately.
 
 ### Check job photos by town
 
@@ -60,6 +67,7 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 - [ ] The directory preserves its real source and route and represents the scoped published structure honestly.
 - [ ] Clickable visual, text outline and actual destinations match, with meaningful first-screen content.
 - [ ] Each approved town label opens its own guide from the main list, or the worklist names the gap. Record menu and footer placements separately. Check for excluded towns, follow every return link, compare its exact wording with the directory and verify local job claims.
+- [ ] For a town list, save the four views, keyboard and touch results, recovery check and public file comparison. Report preview and live round trips separately, including stale return labels.
 - [ ] On each town or service page, compare service names, prices and eligibility rules in cards, visible FAQs and structured answers with the business’s current service or pricing page. Label planning ranges as such. If a link promises a quote, check that it opens the business’s current quote request. On copies, correct outdated provider IDs and offer links using the business’s official pages.
 - [ ] Proof types and public/private boundaries remain truthful; normal public readback is recorded.
 - [ ] The exact output, source revision, reviewer evidence and remaining owner action are saved.
@@ -68,6 +76,8 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 ## Example(s)
 
 **What we found in a service directory.** In December 2026 we checked 52 town guides. All 52 opened. The main list led to 28 of them. The other 24 appeared only in the footer. Two extra cards named towns the business had excluded and sent readers back to the directory. Every guide had a “See all 30 towns” link. That number matched the card count, yet only 28 cards took a reader to a town guide.
+
+**Why we opened the list again on December 4.** An earlier preview failed all four opening checks. The phone view clipped or covered the photo. On desktop the photo was too small. We moved the town list under the heading and made the same photo easier to see. All four views passed. Starting from the corrected preview, we opened each of the 52 real town guides and followed its link back once. The return labels still said 30. When we opened the public directory separately, its main list still reached only 28 of 52.
 
 **Try swapping two links in a local copy.** We started with a preview where all 52 names matched their guides. We deliberately exchanged two destinations and kept the labels in place. The list still had 52 different URLs, but only 50 names led to the right guide. Try this with two similar names in your own preview. Your check should flag both rows. Restore the links and test again.
 
