@@ -4729,37 +4729,37 @@
       }
     },
     "publish-seo-tree-site-directory": {
-      "source_sha256": "a548c240a5aee45005fa99d50c6a1ce5447bd13d89a8848960e80f8ddf2f95b5",
-      "reviewed_at": "2026-12-03",
+      "source_sha256": "4e66eeeaea41340310a7e1479af449de3ff602000fc1322bbf249cf965debcb9",
+      "reviewed_at": "2026-12-04",
       "reviewer": "Home Codex independent guide reviewer",
-      "scope": "Exact source, case evidence, phone and desktop previews, destination results and downloaded prompts.",
+      "scope": "Exact guide, December 4 evidence, privacy, preview and prompt.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "The opening tells readers how to find their next page.",
-            "evidence": "The phone and desktop previews show the directory task and its four steps."
+            "reason": "The opening gives the reader a purpose and a four-step route through the directory.",
+            "evidence": "The phone and desktop previews show the existing diagram and first-run controls."
           },
           "recipe": {
             "state": "pass",
-            "reason": "Readers pair every town name with a guide and check the path back.",
-            "evidence": "The steps distinguish the main list, menu and footer and ask readers to test excluded names."
+            "reason": "An editor can reproduce the opening, keyboard, touch, destination and recovery checks.",
+            "evidence": "The four viewing conditions and separate public requests identify what visitors actually see."
           },
           "links": {
             "state": "pass",
-            "reason": "The guide links to the Asset Tracker, the method and the related tasks.",
-            "evidence": "The preview check recorded HTTP 200 for all 17 destinations."
+            "reason": "The saved checks reached all 17 destinations.",
+            "evidence": "The phone and desktop previews each opened seven links successfully."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The anonymous case matches the checked public directory and identifies the swap as a local exercise.",
-            "evidence": "The public list reached 28 guides. Swapping two destinations in a complete preview left 50 correct pairs."
+            "reason": "The dated case distinguishes the revised preview from the live directory.",
+            "evidence": "Four opening checks and 52 preview trips passed. The signed-out public list still reached 28 of 52. No client identity or private release details were added."
           },
           "handoff": {
             "state": "pass",
-            "reason": "Editors record each gap for the publisher and date the public recheck.",
-            "evidence": "The two downloaded prompts matched at 16,634 bytes and included the paired link exercise."
+            "reason": "The publishing agent verifies the maintained source and recovery before release.",
+            "evidence": "The checklist calls for public confirmation, a dated result and any remaining gaps."
           }
         }
       }
