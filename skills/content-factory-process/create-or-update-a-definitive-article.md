@@ -9,7 +9,7 @@ status: needs-work
 
 # Create or update a definitive task article
 
-Use this guide to give your team one clear set of steps for a job. That saves time and helps people check their work. It is part of our [Content Factory](https://localservicespotlight.com/content-factory/): turn what you know into a guide others can use.
+Give your team one guide for a job. It helps each person check their work. Start with a real job from the [Content Factory](https://localservicespotlight.com/content-factory/) and show how you did it.
 
 **The path:** Current owner and source → Usable recipe → Independent checks → Published or staged guide.
 
@@ -27,7 +27,7 @@ Use this guide to give your team one clear set of steps for a job. That saves ti
 
 ## Steps
 1. Search the live site, canonical directory and Task Library. Improve the current owner when it exists. Keep a topic hub, story, reference and task recipe distinct; do not create a new definitive page simply because an old article lacks a wrapper.
-2. Read the full current procedure and available execution proof. In the existing Asset Tracker, match the subject to the owner and source. For a firsthand example, record who did the work, the date, the action and observed result, and the exact timecode or artifact supporting that account. Identify what is missing or false. Verify changing technical claims against current primary product docs while linking owned training for explanations.
+2. Read the full current procedure and available execution proof. In the existing [Asset Tracker](https://blitzmetrics.com/the-asset-tracker/), match the subject to the owner and source. For a firsthand example, record who did the work, the date, the action and observed result, and the exact timecode or artifact supporting that account. Identify what is missing or false. Verify changing technical claims against current primary product docs while linking owned training for explanations.
 3. Write a specific opening in two or three plain sentences at grade 5. Say what the page helps the reader do and why it matters. In those same sentences, explain one useful connection to the larger process, a needed earlier task, or the next step, and link its maintained guide when available. Explain first-use terms and include a topic-specific meaningful lead visual.
 4. Write the full task contract: trigger/start, inputs/access, true prerequisite outputs, ordered decisions, measurable deliverable, acceptance checks and the actual next task/owner. Fix bad old steps rather than preserving them inside a new template.
 5. Include a useful worked example. Prefer relevant verified run evidence; when none exists, label a concrete teaching example as fictional and keep the real-run evidence gap explicit. Neither a fictional result nor a contributor label certifies execution.
@@ -38,6 +38,10 @@ Use this guide to give your team one clear set of steps for a job. That saves ti
 10. Write the meta article for the actual attempt and record its state under one execution ID. Give the next owner the checked artifact, evidence and open gaps. For a verified lesson that changes the recipe, update the GitHub source, article steps and Agent details. Update the checklist that would have caught the issue and name the software check that detects staleness, its owner and trigger. Then check the library card, first-run prompt and download against the new revision as each surface is released.
 
 Use the [Nine Triangles operating reference](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/skills/nine-triangles/references/canonical-framework.md) when a real run changes the recipe. Learn, Do, Teach supplies the example. Content, Checklist, Software connects the article correction to this task and its consuming system. Metrics, Analysis, Action uses the next measured result to decide whether the change worked.
+
+### Test the route a reader takes
+
+Open the article signed out. Follow its task link. If it shows a list, choose the task by name and check its slug. Open the first-run prompt and find the step you changed. Compare that step with the copy in the download. Follow the task’s article link back and check the final address and the page’s declared canonical. Record any missing step or wrong destination in the same tracker row. Give the owner of the stale copy its URL, the source revision and the words that differ.
 
 ## Agent details for the article you produce
 
@@ -58,10 +62,13 @@ Save the exact opening and artifact revision in the existing run receipt. Have t
 - [ ] One canonical owner and correct page role are preserved. The Asset Tracker entry points to the evidence and this Task Library recipe. A firsthand claim can be traced to a permitted source.
 - [ ] The full useful recipe, grade-5 opening and worked example are source-grounded; real-run gaps remain explicit. The first two or three sentences explain what, why and a useful linked connection.
 - [ ] The canonical article, exact task link, GitHub source revision, visual and text equivalent, and all five Agent details fields agree.
+- [ ] A reader can go from the article to the intended task and back. The changed step is present in each released copy.
 - [ ] The release follows the supported publishing source. Any card, first-run prompt or download awaiting sync has an explicit pending state.
 - [ ] Independent review and actual save/public evidence match the final revision, with truthful execution/meta state.
 
 ## Example(s)
+
+**A check you can repeat.** On December 12, 2026, we found a direct Task Library link in the [definitive article guide](https://blitzmetrics.com/definitive-article-guide/). Its task slug matched [this recipe](https://local-service-spotlight.github.io/task-library/?task=create-or-update-a-definitive-article#task-create-or-update-a-definitive-article). The recipe linked back to the same guide. We also checked the [source change](https://github.com/Local-Service-Spotlight/task-library/pull/118) against the published instructions. Step 2 in the Task Library recipe asks for the person who did the work, the date, what changed and the proof. Look for those same details in the prompt you save. This check covered the link and the instructions. The Task Library entry still said Needs Work.
 
 **Fictional teaching example — no new guide was published.** Maple Cycle has a short photo-request note that says only “send us pictures.” The revised task guide specifies a whole-bike view, a close-up and a note on when the issue occurs, then explains how the shop checks that package and arranges an inspection when needed.
 
@@ -102,5 +109,4 @@ Keep one stable execution ID across retries and edits. A separately scoped child
 
 ## Review and evidence still needed
 
-The source contributor status is preserved. It is not certification of this draft or proof of account access, completed work or a live outcome. The worked example teaches the method and is explicitly fictional.
-- Real examples, independent semantic acceptance, access and live revision evidence remain required where absent.
+Keep the contributor’s Needs Work label. The December link check shows where a reader can find the steps. The bike shop is fictional. Check the actual article revision with an independent reviewer and keep the source, access, execution and acceptance evidence for the next real job.
