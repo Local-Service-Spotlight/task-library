@@ -43,6 +43,13 @@ or a claim that every guide is complete.
    the method; Do needs checked work; Teach needs another learner's checked result.
    Proposed improvements return to the owning recipe once, through review.
 
+Reopened plans keep their saved library version/date and framework version/acceptance
+metadata on download, including missing or partial details. A warning identifies
+missing or changed provenance and remains after another download and reopen; saving
+does not certify a framework review. The displayed path, lesson links, lesson/material
+hashes, exercise and access boundary still resolve from current public metadata.
+Selecting a starting path creates a fresh plan using current framework metadata.
+
 The operations path includes `deliver-personal-brand-site-from-request` with an
 optional, source-linked historical case note alongside its existing assignment,
 partner review and status-draft exercise. The case link is a historical source,
