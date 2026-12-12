@@ -1327,46 +1327,76 @@
       }
     },
     "create-or-update-a-definitive-article": {
-      "source_sha256": "70bfdc25138dc36fd01fe3f3ce742c4b46c2668798c06d37c38db130bbf20f93",
-      "reviewed_at": "2026-12-01",
-      "reviewer": "Home Codex, independent source and dashboard reviewer",
-      "scope": "Reviewed the exact written guide, current public source targets, mobile and desktop candidate routes, and saved first-run text. Current production use, publication and new-user setup retain their separate evidence requirements.",
+      "source_sha256": "2a4f9b850b61a221cccc37298f02a910143faf0a8e5e46a570b6e420b2d64c82",
+      "reviewed_at": "2026-12-12",
+      "reviewer": "Codex guide editor, source and local reader checks",
+      "scope": "Written instructions, public destinations, local 390 × 844 and 1280 × 800 previews and saved prompts. Independent release review, live article acceptance, execution and novice setup remain separate.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "Three short sentences explain the task, why it saves the team time, and how the guide fits into the Content Factory. The linked process guide supported this relationship.",
-            "evidence": "“Use this guide to give your team one clear set of steps for a job. That saves time and helps people check their work.” The third sentence connects the guide to the Content Factory."
+            "reason": "A reader can make one team guide from a real job and check the work.",
+            "evidence": "“Give your team one guide for a job.” The third sentence names the Content Factory as the source of a real job. Reading grade 1.7. The phone and desktop previews both show the four steps from source to release."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The recipe moves from finding the current owner to collecting firsthand evidence, building the task guide and checking the final artifact. Publisher, consent and missing evidence are explicit.",
-            "evidence": "Steps 1–10, Agent details and Definition of done. Step 2 records actor, date, action, observed outcome and a timecode or artifact."
+            "reason": "The worker has the source, scope, required inputs and a repeatable test for the task link, prompt, download and return.",
+            "evidence": "“Test the route a reader takes” asks for the exact slug, changed step, final address and declared canonical. Steps 7 to 10 cover recovery, review, publication and the record of work."
           },
           "links": {
             "state": "pass",
-            "reason": "The teaching pages and registered task references supported the named steps. The opening-standard link initially returned 503. Its ordinary GitHub page and the pinned revision returned 200 on retry, and the source matched the maintained file.",
-            "evidence": "Maintained opening standard, Step 7 and definitive article guide. The released task registry contained the referenced task slugs, and this candidate’s query and fragment opened its exact guide."
+            "reason": "The article, tracker, operating reference, source change and related checklists opened at their intended destinations.",
+            "evidence": "Checked all 17 distinct Markdown destinations. The definitive guide links to the exact task. The first-run prompt in both previews included the new reader test."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The photo-request example is labeled fictional. The guide names an earlier execution ID and instructs the reader to use its actual record. Current execution and measured results remain unverified.",
-            "evidence": "Examples, proof checklist and Review and evidence still needed. Missing proof is called out, and new examples must identify the actor and supporting source."
+            "reason": "The real link check and fictional example have distinct limits.",
+            "evidence": "“A check you can repeat” dates the December 12 route check. Task Library step 2 requires a permitted source and specific proof. The Maple Cycle example stays fictional and the source record stays separate."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The publishing or task owner receives the checked guide and evidence, with checklist review and final publishing QA named as next tasks. Source-only staging stays distinct from publication.",
-            "evidence": "Handoff and Content Factory context; Definition of done and Write up the real run. The guide calls for the actual final source, destination readback and remaining owner."
+            "reason": "The guide gives the task or publishing owner the article and proof, including any stale copies.",
+            "evidence": "Step 10 and “Handoff and Content Factory context” identify the Process stage, source revision, remaining synchronization checks and recipient."
           }
         }
       }
     },
     "maintain-canonical-honor-and-story-leaves": {
-      "source_sha256": "4e272b870e854d8e547111e21f12c3c0d3c419dc6aa96991df661702b9550cae",
-      "reviewed_at": "2026-09-06",
-      "reviewer": "Codex editorial review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate."
+      "source_sha256": "438f0180a4347a7da23c2290a35e6396278c53ab1579f556f1ecb457e10e4fd1",
+      "reviewed_at": "2026-12-12",
+      "reviewer": "Codex guide editor, source and local reader checks",
+      "scope": "Written instructions, public destinations, local 390 × 844 and 1280 × 800 previews and saved prompts. Independent release review, live article acceptance, execution and novice setup remain separate.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "pass",
+            "reason": "The first three sentences give the reader a shared page to build, a reason to do it and the first place to look.",
+            "evidence": "“Give the stories you share with one person a home.” The opening points to the person’s page in the SEO Tree. Reading grade 3.3. Both preview widths show the path from shared work to a two-way link check."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The guide starts with identity and permission and ends with a measurable check of every link.",
+            "evidence": "“Check the person first” tests two people who share a name. “Connect the stories” covers sources, scope and placement. The checklist requires a tracker row with the actual return."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The real person, stories, identity source and next task were checked against the named destinations.",
+            "evidence": "Checked all 17 distinct Markdown destinations. The Liana Ling hub linked to each of the three stories and each story linked back. The two webinar accounts also linked directly to each other."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The example uses public pages to show why a reader needs the source for a specific claim.",
+            "evidence": "“A real link check from December 12, 2026” distinguishes the host’s account from the person’s website. The shop example stays fictional. The recipe requires separate rights and evidence for real edits."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "The site owner receives checked addresses and unresolved edits, with outreach limited to its own scope.",
+            "evidence": "“Handoff and Content Factory context” identifies Post as the stage and names the inventory, owner and conditional notification task."
+          }
+        }
+      }
     },
     "audit-internal-links-between-all-blog-posts": {
       "source_sha256": "353713320e83a6bf1d654674d1e34aae0344b946367d0b3f6a4c4fa23490cb70",
@@ -4729,37 +4759,37 @@
       }
     },
     "publish-seo-tree-site-directory": {
-      "source_sha256": "4e66eeeaea41340310a7e1479af449de3ff602000fc1322bbf249cf965debcb9",
-      "reviewed_at": "2026-12-04",
-      "reviewer": "Home Codex independent guide reviewer",
-      "scope": "Exact guide, December 4 evidence, privacy, preview and prompt.",
+      "source_sha256": "d9cc580b459c6ebd47b120d5384a710b130d1cc06a8719fd723770b5d1b36854",
+      "reviewed_at": "2026-12-12",
+      "reviewer": "Codex guide editor, source and local reader checks",
+      "scope": "Written instructions, public destinations, local 390 × 844 and 1280 × 800 previews and saved prompts. Independent release review, live article acceptance, execution and novice setup remain separate.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "The opening gives the reader a purpose and a four-step route through the directory.",
-            "evidence": "The phone and desktop previews show the existing diagram and first-run controls."
+            "reason": "Readers can find the map, see what the site covers and start from a checked list.",
+            "evidence": "“Help readers see what your site covers and where to go next.” The third sentence links the checked page list. Reading grade 2.9. Both preview widths show the four steps from hierarchy to public directory."
           },
           "recipe": {
             "state": "pass",
-            "reason": "An editor can reproduce the opening, keyboard, touch, destination and recovery checks.",
-            "evidence": "The four viewing conditions and separate public requests identify what visitors actually see."
+            "reason": "The instructions pair each approved town with the expected page and separate link, return and wording checks.",
+            "evidence": "“Keep three counts for each version” specifies the fields and how to count misses. The four opening checks, keyboard and touch test, recovery and public comparison distinguish preview from release."
           },
           "links": {
             "state": "pass",
-            "reason": "The saved checks reached all 17 destinations.",
-            "evidence": "The phone and desktop previews each opened seven links successfully."
+            "reason": "The named methods, inputs, checklist and follow-on tasks opened at the intended destinations.",
+            "evidence": "Checked all 18 distinct Markdown destinations. The Asset Tracker supports one row per town. The Nine Triangles guide identifies Metrics, Analysis, Action. The prompt downloaded at both widths includes the new counting method."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The dated case distinguishes the revised preview from the live directory.",
-            "evidence": "Four opening checks and 52 preview trips passed. The signed-out public list still reached 28 of 52. No client identity or private release details were added."
+            "reason": "The dated case distinguishes readers’ actual access from a tested preview.",
+            "evidence": "“How we scored that preview” records 52 correct destinations, 52 return trips and zero accurate counts. The separate December 4 public check remains 28 of 52. The swapped-links exercise and fictional firm stay separate."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The publishing agent verifies the maintained source and recovery before release.",
-            "evidence": "The checklist calls for public confirmation, a dated result and any remaining gaps."
+            "reason": "The site owner receives dated results and the owner of each failing page receives the affected rows.",
+            "evidence": "“Keep three counts for each version” separates the main directory from stale guide labels. The Post handoff sends checked content to placement and actual offer branches to the Money Tree task."
           }
         }
       }
