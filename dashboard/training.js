@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const state = { data: null, path: null, rows: [], selected: new Set(), minutes: 30, slides: [], slide: 0, presentationReturn: 'present-session', sourceWarnings: [], practice: null, practiceDrafts: new Map(), practiceWarnings: [], practiceProvenance: null };
+  const state = { data: null, path: null, rows: [], selected: new Set(), minutes: 30, slides: [], slide: 0, presentationReturn: 'present-session', sourceWarnings: [], planProvenance: null, practice: null, practiceDrafts: new Map(), practiceWarnings: [], practiceProvenance: null };
   const text = value => typeof value === 'string' ? value : '';
   const strings = value => Array.isArray(value) ? value.filter(item => typeof item === 'string') : [];
   function node(tag, className, value) {
@@ -207,6 +207,45 @@
   function validSession() {
     return state.path && selectedTasks().length > 0 && $('session-audience').value.trim() && $('session-goal').value.trim();
   }
+  const planProvenanceFields = ['libraryVersion', 'libraryUpdated', 'frameworkVersion', 'frameworkAcceptance'];
+  const frameworkAcceptanceFields = ['status', 'decisionDate', 'decisionTimezone', 'acceptingCommit', 'sourceReference', 'appliesTo'];
+  const hasOwn = (value, key) => Object.prototype.hasOwnProperty.call(value, key);
+  function copyPlanProvenance(value) {
+    // Missing fields stay missing: reopening an older plan is not a source review.
+    return Object.fromEntries(planProvenanceFields.filter(key => hasOwn(value, key)).map(key => [key,
+      key === 'frameworkAcceptance' ? { ...value[key] } : value[key]]));
+  }
+  function currentPlanProvenance() {
+    return {
+      libraryVersion: state.data.version,
+      libraryUpdated: state.data.libraryUpdated,
+      frameworkVersion: state.data.framework?.version ?? null,
+      frameworkAcceptance: {
+        status: text(state.data.framework?.acceptanceStatus) || null,
+        decisionDate: text(state.data.framework?.decisionDate) || null,
+        decisionTimezone: text(state.data.framework?.decisionTimezone) || null,
+        acceptingCommit: text(state.data.framework?.acceptingCommit) || null,
+        sourceReference: text(state.data.framework?.sourceReference) || null,
+        appliesTo: 'Canonical operational framework only; not approval of these teaching paths.'
+      }
+    };
+  }
+  function planProvenanceWarnings(saved) {
+    const current = currentPlanProvenance();
+    const missing = value => value === undefined || value === null || (typeof value === 'string' && !value.trim());
+    const warnings = [];
+    if (['libraryVersion', 'libraryUpdated'].some(key => missing(saved[key]))) {
+      warnings.push('This saved plan has incomplete library provenance. Its original metadata is retained; compare the current guides before teaching.');
+    } else if (['libraryVersion', 'libraryUpdated'].some(key => saved[key] !== current[key])) {
+      warnings.push('The library metadata changed since this plan was saved. Its original library version and date are retained; compare the current guides before teaching.');
+    }
+    if (missing(saved.frameworkVersion) || !saved.frameworkAcceptance || frameworkAcceptanceFields.some(key => missing(saved.frameworkAcceptance[key]))) {
+      warnings.push('This saved plan has incomplete framework provenance. Missing details stay missing; review the current framework before teaching.');
+    } else if (saved.frameworkVersion !== current.frameworkVersion || frameworkAcceptanceFields.some(key => saved.frameworkAcceptance[key] !== current.frameworkAcceptance[key])) {
+      warnings.push('The framework changed since this plan was saved. The current path uses operational version ' + (text(current.frameworkVersion) || 'unknown') + '; this plan keeps its original framework metadata. Review before teaching.');
+    }
+    return warnings;
+  }
   function listInto(id, items) {
     $(id).replaceChildren(...items.map(value => node('li', '', value)));
   }
@@ -233,6 +272,7 @@
     }
     state.path = path;
     state.sourceWarnings = [];
+    state.planProvenance = null;
     state.rows = [...new Set(strings(path.lessonSlugs))];
     state.selected = new Set(state.rows.filter(slug => taskFor(slug)));
     state.minutes = [10, 30, 60].includes(path.sessionMinutes) ? path.sessionMinutes : 30;
@@ -358,17 +398,7 @@
       version: 1,
       pathId: state.path.id,
       pathTitle: state.path.title,
-      libraryVersion: state.data.version,
-      libraryUpdated: state.data.libraryUpdated,
-      frameworkVersion: state.data.framework?.version ?? null,
-      frameworkAcceptance: {
-        status: text(state.data.framework?.acceptanceStatus) || null,
-        decisionDate: text(state.data.framework?.decisionDate) || null,
-        decisionTimezone: text(state.data.framework?.decisionTimezone) || null,
-        acceptingCommit: text(state.data.framework?.acceptingCommit) || null,
-        sourceReference: text(state.data.framework?.sourceReference) || null,
-        appliesTo: 'Canonical operational framework only; not approval of these teaching paths.'
-      },
+      ...(state.planProvenance === null ? currentPlanProvenance() : copyPlanProvenance(state.planProvenance)),
       governingTriangle: state.path.governingTriangle,
       audience: $('session-audience').value.trim(),
       goal: $('session-goal').value.trim(),
@@ -510,6 +540,8 @@
       if (!state.data.paths.some(path => path.id === saved.pathId)) throw new Error('The saved path is not in this library. Choose a current path instead.');
       // Resolve every lesson from current metadata. File URLs, exercise, triangle, and boundary are never trusted or fetched.
       choosePath(saved.pathId);
+      state.planProvenance = copyPlanProvenance(saved);
+      state.sourceWarnings.push(...planProvenanceWarnings(state.planProvenance));
       state.rows = [...ids, ...strings(state.path.lessonSlugs).filter(slug => !ids.includes(slug))];
       state.selected = new Set(ids.filter(slug => taskFor(slug)));
       state.minutes = saved.sessionMinutes;
