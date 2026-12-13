@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-03T05:10:05.986196+00:00",
+  "asOf": "2026-12-13T12:20:06.202501+00:00",
   "proofSummary": {
     "definition": "Dated output proof, separate from current-recipe acceptance and every full-verification gate. Recorded acceptance counts distinct completed execution IDs with a latest all-pass independent review per task/run; scope is limited to its named criteria. Historical proof counts distinct source jobs, never new runs. Historical acceptance requires identity, output and acceptance pass; handoff is reported separately.",
     "recordedAcceptedOutputCount": 6,
@@ -388,14 +388,15 @@
         "result": "Placed the site-delivery guide under its Personal Branding topic home. One new parent body link and two existing child return links reach checked public pages; exact saved source and phone/desktop checks pass. Handed the placement record to independent checklist review. This is one owned SEO placement, not site delivery or beginner use."
       }
     ],
-    "historicalVerifiedOutputCount": 6,
+    "historicalVerifiedOutputCount": 7,
     "historicalAcceptedOutputCount": 3,
-    "historicalIdentityOutputOnlyCount": 3,
+    "historicalIdentityOutputOnlyCount": 4,
     "historicalAcceptedHandoffPassCount": 2,
     "historicalAcceptedHandoffHoldCount": 1,
     "historicalAcceptedHandoffUnresolvedCount": 0,
     "historicalVerifiedEvidenceIds": [
       "historical-277118d625a087d83d91240c",
+      "historical-287fba92d88825bb7e5d107d",
       "historical-67283f8934345f04d0bb68a6",
       "historical-676fc94d0a3360b42c6f30a0",
       "historical-84b2c95111073421c11227b6",
@@ -1726,8 +1727,8 @@
     }
   ],
   "historicalDeliveryEvidence": {
-    "count": 6,
-    "candidateCount": 6,
+    "count": 7,
+    "candidateCount": 7,
     "records": [
       {
         "version": 1,
@@ -2009,6 +2010,49 @@
         "evidenceUrls": [
           "https://leithuwaydah.com/"
         ],
+        "privateEvidenceRecorded": true
+      },
+      {
+        "version": 1,
+        "evidenceId": "historical-287fba92d88825bb7e5d107d",
+        "taskSlugs": [
+          "publish-seo-tree-site-directory"
+        ],
+        "occurrence": {
+          "start": {
+            "precision": "unknown",
+            "value": null
+          },
+          "end": {
+            "precision": "unknown",
+            "value": null
+          }
+        },
+        "recipeRevision": {
+          "state": "unknown",
+          "canonicalURL": null
+        },
+        "observedAt": "2026-12-13T12:14:08.641737+00:00",
+        "outcome": "A December 4, 2026 directory preview linked all 52 approved town names to the right guides. On December 13 the public main list still reached 28. The other 24 appeared only in the footer. The directory update remained open.",
+        "review": {
+          "identity": {
+            "state": "pass",
+            "notes": "One original request covers this directory. The revised preview, guide visits and later checks all belong to that same job."
+          },
+          "output": {
+            "state": "pass",
+            "notes": "Preview only. I matched all 52 names and addresses in the saved preview to the expected guides and checked the 52 recorded return trips. The preview used real guide pages. The public directory still served the earlier file."
+          },
+          "acceptance": {
+            "state": "unmet",
+            "notes": "On both phone and desktop, 24 of the 52 trips still started in the footer. All 52 guide links back to the directory still said 30 towns. The public main list did not meet the requested coverage."
+          },
+          "handoff": {
+            "state": "hold",
+            "notes": "The preview reached the publication work record. Delivery and verification of the changed public directory remain open."
+          }
+        },
+        "evidenceUrls": [],
         "privateEvidenceRecorded": true
       }
     ]

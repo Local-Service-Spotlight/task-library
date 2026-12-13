@@ -389,9 +389,12 @@ function articleLink(t){
 }
 function proofSummaryHTML(p){
   if (!p) return '';
-  return '<p class="btl-chain"><strong>' + fmt(p.recordedAcceptedOutputCount) + ' recorded jobs have accepted results.</strong> ' +
-    fmt(p.historicalVerifiedOutputCount) + ' older deliveries have checked outputs; ' + fmt(p.historicalAcceptedOutputCount) +
-    ' were accepted for the scope described below. ' + fmt(p.historicalIdentityOutputOnlyCount) + ' have identity/output proof without recorded acceptance. ' +
+  const count = function(n, one, many){ return fmt(n) + ' ' + (n === 1 ? one : many); };
+  return '<p class="btl-chain"><strong>' +
+    count(p.recordedAcceptedOutputCount, 'recorded job has an accepted result.', 'recorded jobs have accepted results.') + '</strong> ' +
+    count(p.historicalVerifiedOutputCount, 'older delivery has a checked output.', 'older deliveries have checked outputs.') + ' ' +
+    count(p.historicalAcceptedOutputCount, 'was', 'were') + ' accepted for the scope described below. ' +
+    count(p.historicalIdentityOutputOnlyCount, 'has', 'have') + ' identity/output proof without recorded acceptance. ' +
     'Handoff for accepted older deliveries: ' + fmt(p.historicalAcceptedHandoffPassCount) + ' pass, ' +
     fmt(p.historicalAcceptedHandoffHoldCount) + ' held, ' + fmt(p.historicalAcceptedHandoffUnresolvedCount) +
     ' unresolved. Counts describe dated output scope; current recipe and novice checks remain separate. Installation and scheduling are not certified.</p>';

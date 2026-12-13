@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ordering": "Setup failures and evidence holds first. Within each priority lane, sort by estimated revenue role, dependencies unblocked, frequency and importance before missing-guide status and gap count. Effort and actual income remain unknown.",
-  "generatedAt": "2026-12-03T05:10:05.993858+00:00",
+  "generatedAt": "2026-12-13T12:20:06.209273+00:00",
   "definition": "Per-task standard gates derived from exact instruction reviews, explicit instruction-requirement checks, contributor status, article mapping/catalog holds, exact-revision article semantic reviews, task-attributed examples and the execution ledger. Unknown proof is never turned into a pass.",
   "stats": {
     "tasks": 276,
@@ -393,14 +393,15 @@
           "result": "Placed the site-delivery guide under its Personal Branding topic home. One new parent body link and two existing child return links reach checked public pages; exact saved source and phone/desktop checks pass. Handed the placement record to independent checklist review. This is one owned SEO placement, not site delivery or beginner use."
         }
       ],
-      "historicalVerifiedOutputCount": 6,
+      "historicalVerifiedOutputCount": 7,
       "historicalAcceptedOutputCount": 3,
-      "historicalIdentityOutputOnlyCount": 3,
+      "historicalIdentityOutputOnlyCount": 4,
       "historicalAcceptedHandoffPassCount": 2,
       "historicalAcceptedHandoffHoldCount": 1,
       "historicalAcceptedHandoffUnresolvedCount": 0,
       "historicalVerifiedEvidenceIds": [
         "historical-277118d625a087d83d91240c",
+        "historical-287fba92d88825bb7e5d107d",
         "historical-67283f8934345f04d0bb68a6",
         "historical-676fc94d0a3360b42c6f30a0",
         "historical-84b2c95111073421c11227b6",
@@ -425,10 +426,10 @@
         "unknown": 0
       },
       "instructionStandards": {
-        "pass": 55,
+        "pass": 64,
         "unmet": 1,
         "hold": 0,
-        "unknown": 220
+        "unknown": 211
       },
       "contributorComplete": {
         "pass": 132,
@@ -3019,7 +3020,7 @@
       "valueBasis": "Editorial estimate from build/factory.py; not measured income, demand or use.",
       "effortEstimate": null,
       "status": "complete",
-      "articleUrl": "https://blitzmetrics.com/dollar-a-day/",
+      "articleUrl": "https://blitzmetrics.com/digital-plumbing/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=set-up-digital-plumbing-pixels-tracking#task-set-up-digital-plumbing-pixels-tracking",
       "historicalDeliveryCount": 0,
       "historicalEvidenceIds": [],
@@ -3044,54 +3045,54 @@
       },
       "nextAction": "At least one task mapped to this hub is not contributor-complete.",
       "standardVerification": {
-        "instructionSourceSha256": "db0deb4723ebfca9db3308d3097f40da24f104f3914bbc074b11c367a4857977",
-        "articleKey": "blitzmetrics.com/dollar-a-day",
+        "instructionSourceSha256": "816219ea5fd82051ccc28fd49df3d0659940cf24bb1e6a08087f0f9edb14e799",
+        "articleKey": "blitzmetrics.com/digital-plumbing",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-12-02. Review scope and limits: Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
-            "reviewedAt": "2026-12-02",
-            "reviewer": "Home Codex incremental destination review",
-            "sourceSha256": "db0deb4723ebfca9db3308d3097f40da24f104f3914bbc074b11c367a4857977"
+            "reason": "Current source bytes match the review recorded 2026-12-03. Review scope and limits: Exact source, case evidence, phone and desktop previews, destination results and downloaded prompts.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "sourceSha256": "816219ea5fd82051ccc28fd49df3d0659940cf24bb1e6a08087f0f9edb14e799"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
             "state": "pass",
             "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
-            "reviewedAt": "2026-12-02",
-            "reviewer": "Home Codex incremental destination review",
-            "reviewScope": "Checked the changed method and practitioner references. Compared the exact files, read the opening, operating steps, evidence example and handoff, and checked the published source roles.",
-            "sourceSha256": "db0deb4723ebfca9db3308d3097f40da24f104f3914bbc074b11c367a4857977",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "reviewScope": "Exact source, case evidence, phone and desktop previews, destination results and downloaded prompts.",
+            "sourceSha256": "816219ea5fd82051ccc28fd49df3d0659940cf24bb1e6a08087f0f9edb14e799",
             "standards": {
               "version": 1,
               "checks": {
                 "opening": {
                   "state": "pass",
-                  "reason": "The reader starts with the business result an ad should produce.",
-                  "evidence": "You need to know what an ad did for your business. This guide helps you check the path from a click or view to the result you care about."
+                  "reason": "The opening asks whether the business receives the quote request.",
+                  "evidence": "The phone preview puts the goal and measurement check first."
                 },
                 "recipe": {
                   "state": "pass",
-                  "reason": "The guide traces a defined event through the systems that receive it.",
-                  "evidence": "Name the result: an on-platform view, a submitted lead, a call, a booking or a purchase. Draw the actual path and its evidence points."
-                },
-                "evidence": {
-                  "state": "pass",
-                  "reason": "The fictional empty form shows why a button click can overcount leads.",
-                  "evidence": "Fictional teaching example: A shop wants quote requests from its website. The existing form sends to a test inbox under the agreed test plan."
-                },
-                "handoff": {
-                  "state": "pass",
-                  "reason": "The next planner gets the tested path and any missing measurement.",
-                  "evidence": "Send the checked measurement record to the campaign owner for set 1 day budget per ad set. Route specific installation or consent defects to the actual site/integration owner using the maintained Digital Plumbing tasks."
+                  "reason": "Editors can trace a page action to the receiving system and identify missing evidence.",
+                  "evidence": "The steps distinguish a preview, the published setup, the analytics event and the business record."
                 },
                 "links": {
                   "state": "pass",
-                  "reason": "The method and the practitioner accounts are labeled separately.",
-                  "evidence": "The Canonical Directory identifies /dollar-a-day/ as the teaching article. Both self-canonical pages opened. I verified the exact source change and the matching teaching URL in Asset Tracker I113."
+                  "reason": "The tracking method and promotion decision each have a direct guide.",
+                  "evidence": "All thirteen destinations returned HTTP 200. The tracker points to Digital Plumbing."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "The real product example claims only the verified landing result.",
+                  "evidence": "Both layouts showed the correct selected finish and order option for each link. The separate quote example is labeled fictional."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The campaign owner receives a record of the checked steps and remaining gaps.",
+                  "evidence": "The phone and desktop prompt files matched byte for byte."
                 }
               }
             }
@@ -3107,7 +3108,7 @@
             "label": "Canonical article mapped",
             "state": "pass",
             "reason": "The task maps to a normalized canonical article URL.",
-            "articleUrl": "https://blitzmetrics.com/dollar-a-day/"
+            "articleUrl": "https://blitzmetrics.com/digital-plumbing/"
           },
           "articleCatalogGate": {
             "id": "articleCatalogGate",
@@ -4182,24 +4183,57 @@
       },
       "nextAction": "No valid canonical article URL is mapped for this task.",
       "standardVerification": {
-        "instructionSourceSha256": "4f3496a79465355b6e5cd4a26923f93d822ec81fbbd8e8b0194d9f1b6ba4a1ff",
+        "instructionSourceSha256": "d1c6adc8645ea52994879ad35fa82810a588595d1a021a62d2c2aad97aaa682e",
         "articleKey": null,
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-10-13. Review scope and limits: Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-            "reviewedAt": "2026-10-13",
-            "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-            "sourceSha256": "4f3496a79465355b6e5cd4a26923f93d822ec81fbbd8e8b0194d9f1b6ba4a1ff"
+            "reason": "Current source bytes match the review recorded 2026-12-02. Review scope and limits: Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+            "reviewedAt": "2026-12-02",
+            "reviewer": "Home Codex independent guide reviewer",
+            "sourceSha256": "d1c6adc8645ea52994879ad35fa82810a588595d1a021a62d2c2aad97aaa682e"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
-            "state": "unknown",
-            "reason": "The current exact-byte review has no structured instruction-requirements checklist.",
-            "sourceSha256": "4f3496a79465355b6e5cd4a26923f93d822ec81fbbd8e8b0194d9f1b6ba4a1ff"
+            "state": "pass",
+            "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
+            "reviewedAt": "2026-12-02",
+            "reviewer": "Home Codex independent guide reviewer",
+            "reviewScope": "Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+            "sourceSha256": "d1c6adc8645ea52994879ad35fa82810a588595d1a021a62d2c2aad97aaa682e",
+            "standards": {
+              "version": 1,
+              "checks": {
+                "opening": {
+                  "state": "pass",
+                  "reason": "The opening asks for a source post and its dated response before preparing an ad.",
+                  "evidence": "I inspected the opening at 390 and 1280 pixels. Both layouts show the task, its first action and the Topic guide control."
+                },
+                "recipe": {
+                  "state": "pass",
+                  "reason": "The recipe keeps the claim, rights and placement requirements attached to the actual export.",
+                  "evidence": "The checklist distinguishes measured organic response, a proposed variant and later test results."
+                },
+                "links": {
+                  "state": "pass",
+                  "reason": "The method and interview collection are labelled separately.",
+                  "evidence": "Both preview traces identify the expected destinations and successful responses at each width."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "The bike shop example marks all metrics as fictional.",
+                  "evidence": "The example records an unlaunched test and the source still identifies the missing dedicated article."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The promotion owner receives named assets and a hypothesis within the existing campaign scope.",
+                  "evidence": "The phone and desktop copies of the prompt matched byte for byte and included the updated source link. Both scripts-off archives passed integrity checks."
+                }
+              }
+            }
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -4260,7 +4294,6 @@
         ],
         "heldStandardGates": [],
         "unknownStandardGates": [
-          "instructionStandards",
           "articleSemanticCertification",
           "taskExampleEvidence",
           "recordedExecution",
@@ -16456,54 +16489,54 @@
       },
       "nextAction": "The contributor status is needs-work; finish and review the guide.",
       "standardVerification": {
-        "instructionSourceSha256": "70bfdc25138dc36fd01fe3f3ce742c4b46c2668798c06d37c38db130bbf20f93",
+        "instructionSourceSha256": "2a4f9b850b61a221cccc37298f02a910143faf0a8e5e46a570b6e420b2d64c82",
         "articleKey": "blitzmetrics.com/definitive-article-guide",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-12-01. Review scope and limits: Reviewed the exact written guide, current public source targets, mobile and desktop candidate routes, and saved first-run text. Current production use, publication and new-user setup retain their separate evidence requirements.",
-            "reviewedAt": "2026-12-01",
-            "reviewer": "Home Codex, independent source and dashboard reviewer",
-            "sourceSha256": "70bfdc25138dc36fd01fe3f3ce742c4b46c2668798c06d37c38db130bbf20f93"
+            "reason": "Current source bytes match the review recorded 2026-12-12. Review scope and limits: Written instructions, public destinations, local 390 × 844 and 1280 × 800 previews and saved prompts. Independent release review, live article acceptance, execution and novice setup remain separate.",
+            "reviewedAt": "2026-12-12",
+            "reviewer": "Codex guide editor, source and local reader checks",
+            "sourceSha256": "2a4f9b850b61a221cccc37298f02a910143faf0a8e5e46a570b6e420b2d64c82"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
             "state": "pass",
             "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
-            "reviewedAt": "2026-12-01",
-            "reviewer": "Home Codex, independent source and dashboard reviewer",
-            "reviewScope": "Reviewed the exact written guide, current public source targets, mobile and desktop candidate routes, and saved first-run text. Current production use, publication and new-user setup retain their separate evidence requirements.",
-            "sourceSha256": "70bfdc25138dc36fd01fe3f3ce742c4b46c2668798c06d37c38db130bbf20f93",
+            "reviewedAt": "2026-12-12",
+            "reviewer": "Codex guide editor, source and local reader checks",
+            "reviewScope": "Written instructions, public destinations, local 390 × 844 and 1280 × 800 previews and saved prompts. Independent release review, live article acceptance, execution and novice setup remain separate.",
+            "sourceSha256": "2a4f9b850b61a221cccc37298f02a910143faf0a8e5e46a570b6e420b2d64c82",
             "standards": {
               "version": 1,
               "checks": {
                 "opening": {
                   "state": "pass",
-                  "reason": "Three short sentences explain the task, why it saves the team time, and how the guide fits into the Content Factory. The linked process guide supported this relationship.",
-                  "evidence": "“Use this guide to give your team one clear set of steps for a job. That saves time and helps people check their work.” The third sentence connects the guide to the Content Factory."
+                  "reason": "A reader can make one team guide from a real job and check the work.",
+                  "evidence": "“Give your team one guide for a job.” The third sentence names the Content Factory as the source of a real job. Reading grade 1.7. The phone and desktop previews both show the four steps from source to release."
                 },
                 "recipe": {
                   "state": "pass",
-                  "reason": "The recipe moves from finding the current owner to collecting firsthand evidence, building the task guide and checking the final artifact. Publisher, consent and missing evidence are explicit.",
-                  "evidence": "Steps 1–10, Agent details and Definition of done. Step 2 records actor, date, action, observed outcome and a timecode or artifact."
+                  "reason": "The worker has the source, scope, required inputs and a repeatable test for the task link, prompt, download and return.",
+                  "evidence": "“Test the route a reader takes” asks for the exact slug, changed step, final address and declared canonical. Steps 7 to 10 cover recovery, review, publication and the record of work."
                 },
                 "links": {
                   "state": "pass",
-                  "reason": "The teaching pages and registered task references supported the named steps. The opening-standard link initially returned 503. Its ordinary GitHub page and the pinned revision returned 200 on retry, and the source matched the maintained file.",
-                  "evidence": "Maintained opening standard, Step 7 and definitive article guide. The released task registry contained the referenced task slugs, and this candidate’s query and fragment opened its exact guide."
+                  "reason": "The article, tracker, operating reference, source change and related checklists opened at their intended destinations.",
+                  "evidence": "Checked all 17 distinct Markdown destinations. The definitive guide links to the exact task. The first-run prompt in both previews included the new reader test."
                 },
                 "evidence": {
                   "state": "pass",
-                  "reason": "The photo-request example is labeled fictional. The guide names an earlier execution ID and instructs the reader to use its actual record. Current execution and measured results remain unverified.",
-                  "evidence": "Examples, proof checklist and Review and evidence still needed. Missing proof is called out, and new examples must identify the actor and supporting source."
+                  "reason": "The real link check and fictional example have distinct limits.",
+                  "evidence": "“A check you can repeat” dates the December 12 route check. Task Library step 2 requires a permitted source and specific proof. The Maple Cycle example stays fictional and the source record stays separate."
                 },
                 "handoff": {
                   "state": "pass",
-                  "reason": "The publishing or task owner receives the checked guide and evidence, with checklist review and final publishing QA named as next tasks. Source-only staging stays distinct from publication.",
-                  "evidence": "Handoff and Content Factory context; Definition of done and Write up the real run. The guide calls for the actual final source, destination readback and remaining owner."
+                  "reason": "The guide gives the task or publishing owner the article and proof, including any stale copies.",
+                  "evidence": "Step 10 and “Handoff and Content Factory context” identify the Process stage, source revision, remaining synchronization checks and recipient."
                 }
               }
             }
@@ -16735,24 +16768,57 @@
       },
       "nextAction": "The contributor status is needs-work; finish and review the guide.",
       "standardVerification": {
-        "instructionSourceSha256": "4e272b870e854d8e547111e21f12c3c0d3c419dc6aa96991df661702b9550cae",
+        "instructionSourceSha256": "438f0180a4347a7da23c2290a35e6396278c53ab1579f556f1ecb457e10e4fd1",
         "articleKey": "blitzmetrics.com/one-canonical-honor",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-09-06. Review scope and limits: Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate.",
-            "reviewedAt": "2026-09-06",
-            "reviewer": "Codex editorial review",
-            "sourceSha256": "4e272b870e854d8e547111e21f12c3c0d3c419dc6aa96991df661702b9550cae"
+            "reason": "Current source bytes match the review recorded 2026-12-12. Review scope and limits: Written instructions, public destinations, local 390 × 844 and 1280 × 800 previews and saved prompts. Independent release review, live article acceptance, execution and novice setup remain separate.",
+            "reviewedAt": "2026-12-12",
+            "reviewer": "Codex guide editor, source and local reader checks",
+            "sourceSha256": "438f0180a4347a7da23c2290a35e6396278c53ab1579f556f1ecb457e10e4fd1"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
-            "state": "unknown",
-            "reason": "The current exact-byte review has no structured instruction-requirements checklist.",
-            "sourceSha256": "4e272b870e854d8e547111e21f12c3c0d3c419dc6aa96991df661702b9550cae"
+            "state": "pass",
+            "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
+            "reviewedAt": "2026-12-12",
+            "reviewer": "Codex guide editor, source and local reader checks",
+            "reviewScope": "Written instructions, public destinations, local 390 × 844 and 1280 × 800 previews and saved prompts. Independent release review, live article acceptance, execution and novice setup remain separate.",
+            "sourceSha256": "438f0180a4347a7da23c2290a35e6396278c53ab1579f556f1ecb457e10e4fd1",
+            "standards": {
+              "version": 1,
+              "checks": {
+                "opening": {
+                  "state": "pass",
+                  "reason": "The first three sentences give the reader a shared page to build, a reason to do it and the first place to look.",
+                  "evidence": "“Give the stories you share with one person a home.” The opening points to the person’s page in the SEO Tree. Reading grade 3.3. Both preview widths show the path from shared work to a two-way link check."
+                },
+                "recipe": {
+                  "state": "pass",
+                  "reason": "The guide starts with identity and permission and ends with a measurable check of every link.",
+                  "evidence": "“Check the person first” tests two people who share a name. “Connect the stories” covers sources, scope and placement. The checklist requires a tracker row with the actual return."
+                },
+                "links": {
+                  "state": "pass",
+                  "reason": "The real person, stories, identity source and next task were checked against the named destinations.",
+                  "evidence": "Checked all 17 distinct Markdown destinations. The Liana Ling hub linked to each of the three stories and each story linked back. The two webinar accounts also linked directly to each other."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "The example uses public pages to show why a reader needs the source for a specific claim.",
+                  "evidence": "“A real link check from December 12, 2026” distinguishes the host’s account from the person’s website. The shop example stays fictional. The recipe requires separate rights and evidence for real edits."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The site owner receives checked addresses and unresolved edits, with outreach limited to its own scope.",
+                  "evidence": "“Handoff and Content Factory context” identifies Post as the stage and names the inventory, owner and conditional notification task."
+                }
+              }
+            }
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -16813,7 +16879,6 @@
         ],
         "heldStandardGates": [],
         "unknownStandardGates": [
-          "instructionStandards",
           "articleSemanticCertification",
           "taskExampleEvidence",
           "recordedExecution",
@@ -17259,7 +17324,7 @@
       },
       "nextAction": "The recorded instruction review expired because its source hash no longer matches the current bytes.",
       "standardVerification": {
-        "instructionSourceSha256": "19bf9078db1d2b55d8a4d67f86c9ebc27ff08d5c4e4fec37e42430e705b2338d",
+        "instructionSourceSha256": "f1bc8c3c57caeccf5abb4eba86378d289b542be4150994acd22f1c57f169967e",
         "articleKey": null,
         "gates": {
           "instructionRevisionReviewed": {
@@ -17267,14 +17332,14 @@
             "label": "Exact instruction revision reviewed",
             "state": "unmet",
             "reason": "The recorded instruction review expired because its source hash no longer matches the current bytes.",
-            "sourceSha256": "19bf9078db1d2b55d8a4d67f86c9ebc27ff08d5c4e4fec37e42430e705b2338d"
+            "sourceSha256": "f1bc8c3c57caeccf5abb4eba86378d289b542be4150994acd22f1c57f169967e"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
             "state": "unknown",
             "reason": "No current exact-byte instruction-requirements checklist is recorded.",
-            "sourceSha256": "19bf9078db1d2b55d8a4d67f86c9ebc27ff08d5c4e4fec37e42430e705b2338d"
+            "sourceSha256": "f1bc8c3c57caeccf5abb4eba86378d289b542be4150994acd22f1c57f169967e"
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -19780,24 +19845,57 @@
       },
       "nextAction": "The contributor status is needs-work; finish and review the guide.",
       "standardVerification": {
-        "instructionSourceSha256": "31e48f2be1109b730e81cb65c5ba8c14328a93b00c43ff6ca9535df71b4baf75",
+        "instructionSourceSha256": "506b0b9c68b41bbacf14b7f2c77af66ade90e088e0b9e467a25db572cfa2b1b2",
         "articleKey": "blitzmetrics.com/personal-brand",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-10-13. Review scope and limits: Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-            "reviewedAt": "2026-10-13",
-            "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-            "sourceSha256": "31e48f2be1109b730e81cb65c5ba8c14328a93b00c43ff6ca9535df71b4baf75"
+            "reason": "Current source bytes match the review recorded 2026-12-03. Review scope and limits: Exact guide, both source articles, preview evidence, private boundaries, prompt and handoff.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "sourceSha256": "506b0b9c68b41bbacf14b7f2c77af66ade90e088e0b9e467a25db572cfa2b1b2"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
-            "state": "unknown",
-            "reason": "The current exact-byte review has no structured instruction-requirements checklist.",
-            "sourceSha256": "31e48f2be1109b730e81cb65c5ba8c14328a93b00c43ff6ca9535df71b4baf75"
+            "state": "pass",
+            "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "reviewScope": "Exact guide, both source articles, preview evidence, private boundaries, prompt and handoff.",
+            "sourceSha256": "506b0b9c68b41bbacf14b7f2c77af66ade90e088e0b9e467a25db572cfa2b1b2",
+            "standards": {
+              "version": 1,
+              "checks": {
+                "opening": {
+                  "state": "pass",
+                  "reason": "The reader can test a single story and its return without first assembling a complete catalog.",
+                  "evidence": "The opening names the work list and gives a direct question. Both first screens show the four steps."
+                },
+                "recipe": {
+                  "state": "pass",
+                  "reason": "One row per pair preserves multiple stories while the group measure counts a person once.",
+                  "evidence": "Step 3 separates exact, other, absent and unchecked returns. Menu and profile placements are recorded separately."
+                },
+                "links": {
+                  "state": "pass",
+                  "reason": "All 18 recorded destinations returned 200. I independently reopened both public webinar accounts.",
+                  "evidence": "The host links to the Lamont Brothers article. That article has distinct links to the original account and the personal home."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "The two public texts support the example and the separate coach exercise is explicitly fictional.",
+                  "evidence": "The host article link returned to the exact starting URL. The personal site link lands at the root. Neither proves a ranking change."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The editor gets both URLs, precise wording, a useful reason and discretion over placement.",
+                  "evidence": "Both saved prompts match and name the private tracker. The handoff separates outstanding repairs from verified references."
+                }
+              }
+            }
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -19858,7 +19956,6 @@
         ],
         "heldStandardGates": [],
         "unknownStandardGates": [
-          "instructionStandards",
           "articleSemanticCertification",
           "taskExampleEvidence",
           "recordedExecution",
@@ -20281,77 +20378,125 @@
       "status": "needs-work",
       "articleUrl": "https://blitzmetrics.com/seo-tree-site-directory/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=publish-seo-tree-site-directory#task-publish-seo-tree-site-directory",
-      "historicalDeliveryCount": 0,
-      "historicalEvidenceIds": [],
+      "historicalDeliveryCount": 1,
+      "historicalEvidenceIds": [
+        "historical-287fba92d88825bb7e5d107d"
+      ],
       "proofSummary": {
         "definition": "Dated output proof, separate from current-recipe acceptance and every full-verification gate. Recorded acceptance counts distinct completed execution IDs with a latest all-pass independent review per task/run; scope is limited to its named criteria. Historical proof counts distinct source jobs, never new runs. Historical acceptance requires identity, output and acceptance pass; handoff is reported separately.",
         "recordedAcceptedOutputCount": 0,
         "recordedAcceptedReviewCount": 0,
         "acceptedRecordedOutputs": [],
-        "historicalVerifiedOutputCount": 0,
+        "historicalVerifiedOutputCount": 1,
         "historicalAcceptedOutputCount": 0,
-        "historicalIdentityOutputOnlyCount": 0,
+        "historicalIdentityOutputOnlyCount": 1,
         "historicalAcceptedHandoffPassCount": 0,
         "historicalAcceptedHandoffHoldCount": 0,
         "historicalAcceptedHandoffUnresolvedCount": 0,
-        "historicalVerifiedEvidenceIds": [],
+        "historicalVerifiedEvidenceIds": [
+          "historical-287fba92d88825bb7e5d107d"
+        ],
         "historicalAcceptedEvidenceIds": []
       },
       "historicalDeliveryEvidence": {
-        "count": 0,
-        "candidateCount": 0,
-        "records": []
+        "count": 1,
+        "candidateCount": 1,
+        "records": [
+          {
+            "version": 1,
+            "evidenceId": "historical-287fba92d88825bb7e5d107d",
+            "taskSlugs": [
+              "publish-seo-tree-site-directory"
+            ],
+            "occurrence": {
+              "start": {
+                "precision": "unknown",
+                "value": null
+              },
+              "end": {
+                "precision": "unknown",
+                "value": null
+              }
+            },
+            "recipeRevision": {
+              "state": "unknown",
+              "canonicalURL": null
+            },
+            "observedAt": "2026-12-13T12:14:08.641737+00:00",
+            "outcome": "A December 4, 2026 directory preview linked all 52 approved town names to the right guides. On December 13 the public main list still reached 28. The other 24 appeared only in the footer. The directory update remained open.",
+            "review": {
+              "identity": {
+                "state": "pass",
+                "notes": "One original request covers this directory. The revised preview, guide visits and later checks all belong to that same job."
+              },
+              "output": {
+                "state": "pass",
+                "notes": "Preview only. I matched all 52 names and addresses in the saved preview to the expected guides and checked the 52 recorded return trips. The preview used real guide pages. The public directory still served the earlier file."
+              },
+              "acceptance": {
+                "state": "unmet",
+                "notes": "On both phone and desktop, 24 of the 52 trips still started in the footer. All 52 guide links back to the directory still said 30 towns. The public main list did not meet the requested coverage."
+              },
+              "handoff": {
+                "state": "hold",
+                "notes": "The preview reached the publication work record. Delivery and verification of the changed public directory remain open."
+              }
+            },
+            "evidenceUrls": [],
+            "privateEvidenceRecorded": true
+          }
+        ]
       },
       "nextAction": "The contributor status is needs-work; finish and review the guide.",
       "standardVerification": {
-        "instructionSourceSha256": "b9294a884d2541559da9df311a0ebd3fe9c26da52b4213677d2383e378bda6f0",
+        "instructionSourceSha256": "e981d08ec2372cbaa5924c57d6cfd28f13f7cc58300e3fc67f3634385a151cd1",
         "articleKey": "blitzmetrics.com/seo-tree-site-directory",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-12-02. Review scope and limits: Exact directory guide, its cited destinations, first screens, new checklist item and saved downloads at two widths. Protected publication and field execution have separate records.",
-            "reviewedAt": "2026-12-02",
-            "reviewer": "Home Codex, independent written-instruction and reader review",
-            "sourceSha256": "b9294a884d2541559da9df311a0ebd3fe9c26da52b4213677d2383e378bda6f0"
+            "reason": "Current source bytes match the review recorded 2026-12-13. Review scope and limits: Written instructions, linked destinations, December 13 link counts, local previews and downloaded prompts. Independent release review, article certification, execution and new-user setup remain separate.",
+            "reviewedAt": "2026-12-13",
+            "reviewer": "Codex directory guide editor",
+            "sourceSha256": "e981d08ec2372cbaa5924c57d6cfd28f13f7cc58300e3fc67f3634385a151cd1"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
             "state": "pass",
             "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
-            "reviewedAt": "2026-12-02",
-            "reviewer": "Home Codex, independent written-instruction and reader review",
-            "reviewScope": "Exact directory guide, its cited destinations, first screens, new checklist item and saved downloads at two widths. Protected publication and field execution have separate records.",
-            "sourceSha256": "b9294a884d2541559da9df311a0ebd3fe9c26da52b4213677d2383e378bda6f0",
+            "reviewedAt": "2026-12-13",
+            "reviewer": "Codex directory guide editor",
+            "reviewScope": "Written instructions, linked destinations, December 13 link counts, local previews and downloaded prompts. Independent release review, article certification, execution and new-user setup remain separate.",
+            "sourceSha256": "e981d08ec2372cbaa5924c57d6cfd28f13f7cc58300e3fc67f3634385a151cd1",
             "standards": {
               "version": 1,
               "checks": {
                 "opening": {
                   "state": "pass",
-                  "reason": "The opening says what the map lets a reader find and gives the worker a concrete starting point.",
-                  "evidence": "The guide begins “Help readers see what your site covers and where to go next.” It then ties the map to the checked page list and the person’s or business’s home. I read the three sentences and viewed the four visible stages at 390 × 844 and 1280 × 800. A manual Flesch–Kincaid Grade Level check yielded about 2.9 (40 words, 45 syllables and three sentences)."
+                  "reason": "The reader can see what the map does, why it helps and how to start.",
+                  "evidence": "“Help readers see what your site covers and where to go next.” The third sentence links the checked page list. The opening scores about grade 2.9. The phone and desktop previews show the four steps from checked hierarchy to public directory."
                 },
                 "recipe": {
                   "state": "pass",
-                  "reason": "The worker can compare a repeated claim on a real service card, in the visible FAQ and in the structured answer with the same business’s maintained service or pricing page.",
-                  "evidence": "I compared the full old and new guides. One acceptance checkbox was inserted. It distinguishes planning ranges, checks the actual destination for a link promising a quote, and calls for correcting an outdated provider ID or offer link on a copy. Existing prerequisites, private tracking, builder protection and the authorized publishing step remain visible."
+                  "reason": "The main list, the return trip and its wording retain separate checks. A second test counts how many other guides point to each town.",
+                  "evidence": "“Can readers find a town from another guide?” calls for the source guide, label, address and how each was checked. It counts each referring guide once, keeps zeros visible and excludes menus, footers and the directory. The checklist includes a public retest."
                 },
                 "links": {
                   "state": "pass",
-                  "reason": "Each named prerequisite, primary reference and receiving task leads to the matching resource.",
-                  "evidence": "I counted all 21 Markdown link occurrences, 19 distinct label-and-URL pairs and 17 distinct URLs. All 17 current destinations returned 200. I checked the recorded titles, including the hierarchy prerequisite, Asset Tracker, page-placement guide, Money Tree and Google’s structured-data reference. Article Guidelines appears three times with the same label."
+                  "reason": "The links match the named inputs, method and next tasks.",
+                  "evidence": "All 18 distinct destinations returned HTTP 200. The task links match the hierarchy, placement, directory and Money Tree entries. The Asset Tracker and Nine Triangles links support the worklist and follow-up steps."
                 },
                 "evidence": {
                   "state": "pass",
-                  "reason": "The item uses observable facts from the business’s own pages and preserves the difference between an indicative range and an offer for a particular job.",
-                  "evidence": "I compared the new item with the signed private source reviews for the actual service-name, identity and price discrepancies. The public item gives no client name, rate, private detail, financial outcome or ranking claim. The existing teaching example is identified as fictional. The checkbox and public-proof notes were legible at both checked widths and the modal fit the viewport."
+                  "reason": "The new dated example reports what the public page code showed. It makes no claim about how close the towns are.",
+                  "evidence": "The December 13 example separates 28 main list entries from 24 missing towns. Checking 199 nearby links found 193 matching guides and six links to the directory. The 24 missing towns had no incoming links from those sections. The earlier preview and fictional exercise remain separate."
                 },
                 "handoff": {
                   "state": "pass",
-                  "reason": "The directory and remaining discrepancies go to the existing publisher and page-placement tasks, and measured offer questions go to the Money Tree task.",
-                  "evidence": "Both saved first-run prompts contain the exact generated guide and the new item once. The downloads are identical (15,278 bytes, SHA-256 ecae581f39d3d33fab3946b5465340dbfa7ff8f330d971c160eb78f0583405aa). Both scripts-off archives passed ZIP integrity and contained the same source guide with its generated library context. The contributor’s needs-work status and real-execution requirements are unchanged."
+                  "reason": "Guide owners receive the affected rows, and the site owner gets dated release evidence.",
+                  "evidence": "“Can readers find a town from another guide?” sends repeated lists for local review and changed links for retesting. “Handoff and Content Factory context” sends the checked directory to the next placement task and measured offer work to the Money Tree task. The directory belongs in Post."
                 }
               }
             }
@@ -21905,24 +22050,57 @@
       },
       "nextAction": "The contributor status is needs-work; finish and review the guide.",
       "standardVerification": {
-        "instructionSourceSha256": "3285b9b116ce749a7cf9d796171890edf2414803bbb9b87c319394a64193496f",
+        "instructionSourceSha256": "c90808d3cca30856e9519edd3c76788410262ed62be08c4bfbc7858e2b08e0e1",
         "articleKey": "blitzmetrics.com/website-qa-audit",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-10-13. Review scope and limits: Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-            "reviewedAt": "2026-10-13",
-            "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-            "sourceSha256": "3285b9b116ce749a7cf9d796171890edf2414803bbb9b87c319394a64193496f"
+            "reason": "Current source bytes match the review recorded 2026-12-02. Review scope and limits: Exact source, both preview layouts, case, links, downloaded prompts and archive integrity.",
+            "reviewedAt": "2026-12-02",
+            "reviewer": "Home Codex independent guide reviewer",
+            "sourceSha256": "c90808d3cca30856e9519edd3c76788410262ed62be08c4bfbc7858e2b08e0e1"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
-            "state": "unknown",
-            "reason": "The current exact-byte review has no structured instruction-requirements checklist.",
-            "sourceSha256": "3285b9b116ce749a7cf9d796171890edf2414803bbb9b87c319394a64193496f"
+            "state": "pass",
+            "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
+            "reviewedAt": "2026-12-02",
+            "reviewer": "Home Codex independent guide reviewer",
+            "reviewScope": "Exact source, both preview layouts, case, links, downloaded prompts and archive integrity.",
+            "sourceSha256": "c90808d3cca30856e9519edd3c76788410262ed62be08c4bfbc7858e2b08e0e1",
+            "standards": {
+              "version": 1,
+              "checks": {
+                "opening": {
+                  "state": "pass",
+                  "reason": "The opening gives the reader a concrete button test.",
+                  "evidence": "Both widths show the four actions in order."
+                },
+                "recipe": {
+                  "state": "pass",
+                  "reason": "The instructions distinguish a table, a calculation, a requested visit and confirmed receipt.",
+                  "evidence": "The steps cover both menu and persistent controls and compare the visible offer with shared descriptions."
+                },
+                "links": {
+                  "state": "pass",
+                  "reason": "The reader can reach the method, tracking and follow-up resources.",
+                  "evidence": "Each preview logged five successful HTTP 200 destinations."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "The anonymous example matches the observed menu obstruction and the separate preview repair.",
+                  "evidence": "I reviewed the corrected phone-layout wording at both widths. The case records the untested submission and pending release."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The editor, publisher and receiving team have distinct checks against the existing Asset Tracker entry.",
+                  "evidence": "Both 13,224-byte prompts matched. Both scripts-off downloads passed archive integrity checks."
+                }
+              }
+            }
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -21983,7 +22161,6 @@
         ],
         "heldStandardGates": [],
         "unknownStandardGates": [
-          "instructionStandards",
           "articleSemanticCertification",
           "taskExampleEvidence",
           "recordedExecution",
@@ -25585,24 +25762,57 @@
       },
       "nextAction": "At least one task mapped to this hub is not contributor-complete.",
       "standardVerification": {
-        "instructionSourceSha256": "091693c87228ac70ecf43157589b997c62355a25a8d59ed1a5e03e468cd99690",
+        "instructionSourceSha256": "d11b14431c027b88741a7a86e67980f87b0330e313ad21e69a3e745eb3bf2b2a",
         "articleKey": "blitzmetrics.com/website-qa-audit",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-10-13. Review scope and limits: Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-            "reviewedAt": "2026-10-13",
-            "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-            "sourceSha256": "091693c87228ac70ecf43157589b997c62355a25a8d59ed1a5e03e468cd99690"
+            "reason": "Current source bytes match the review recorded 2026-12-02. Review scope and limits: Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+            "reviewedAt": "2026-12-02",
+            "reviewer": "Home Codex independent guide reviewer",
+            "sourceSha256": "d11b14431c027b88741a7a86e67980f87b0330e313ad21e69a3e745eb3bf2b2a"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
-            "state": "unknown",
-            "reason": "The current exact-byte review has no structured instruction-requirements checklist.",
-            "sourceSha256": "091693c87228ac70ecf43157589b997c62355a25a8d59ed1a5e03e468cd99690"
+            "state": "pass",
+            "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
+            "reviewedAt": "2026-12-02",
+            "reviewer": "Home Codex independent guide reviewer",
+            "reviewScope": "Exact guide source, phone and desktop previews, destination checks and saved prompts.",
+            "sourceSha256": "d11b14431c027b88741a7a86e67980f87b0330e313ad21e69a3e745eb3bf2b2a",
+            "standards": {
+              "version": 1,
+              "checks": {
+                "opening": {
+                  "state": "pass",
+                  "reason": "The opening asks the reader to compare the sitemap with links visitors can follow.",
+                  "evidence": "I inspected the opening at 390 and 1280 pixels. Both layouts show the task, its first action and the Topic guide control."
+                },
+                "recipe": {
+                  "state": "pass",
+                  "reason": "The operator checks listed destinations, then checks navigation for omitted priority pages and repeats both after a move.",
+                  "evidence": "I compared the steps and completion criteria with the actual 53-address review."
+                },
+                "links": {
+                  "state": "pass",
+                  "reason": "The quality guide and both authors’ accounts are reachable.",
+                  "evidence": "Both preview traces identify the expected destinations and successful responses at each width."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "Liana and Dennis each describe the webinar from their own perspective.",
+                  "evidence": "I independently followed all three links on phone and desktop and saw both author accounts. The separate fictional example illustrates a custom map."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The site owner gets each exception, its evidence and the intended destination. Search Console processing remains separately observable.",
+                  "evidence": "The phone and desktop copies of the prompt matched byte for byte and included the updated source link. Both scripts-off archives passed integrity checks."
+                }
+              }
+            }
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -25662,7 +25872,6 @@
         ],
         "heldStandardGates": [],
         "unknownStandardGates": [
-          "instructionStandards",
           "articleSemanticCertification",
           "taskExampleEvidence",
           "recordedExecution",
@@ -27287,24 +27496,57 @@
       },
       "nextAction": "The contributor status is gap; finish and review the guide.",
       "standardVerification": {
-        "instructionSourceSha256": "aef7ef2c3bc8827ff71c5ea02150565161d29f10821c6923de220424a00f92e9",
+        "instructionSourceSha256": "4441f0ac7be37f0a8fc4984fdf1b3ea179700a018b3303741a1080da5415d453",
         "articleKey": "blitzmetrics.com/knowledge-system-maintenance",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-09-06. Review scope and limits: Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate.",
-            "reviewedAt": "2026-09-06",
-            "reviewer": "Codex editorial review",
-            "sourceSha256": "aef7ef2c3bc8827ff71c5ea02150565161d29f10821c6923de220424a00f92e9"
+            "reason": "Current source bytes match the review recorded 2026-12-03. Review scope and limits: Exact guide, source evidence, privacy, preview and prompt.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "sourceSha256": "4441f0ac7be37f0a8fc4984fdf1b3ea179700a018b3303741a1080da5415d453"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
-            "state": "unknown",
-            "reason": "The current exact-byte review has no structured instruction-requirements checklist.",
-            "sourceSha256": "aef7ef2c3bc8827ff71c5ea02150565161d29f10821c6923de220424a00f92e9"
+            "state": "pass",
+            "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "reviewScope": "Exact guide, source evidence, privacy, preview and prompt.",
+            "sourceSha256": "4441f0ac7be37f0a8fc4984fdf1b3ea179700a018b3303741a1080da5415d453",
+            "standards": {
+              "version": 1,
+              "checks": {
+                "opening": {
+                  "state": "pass",
+                  "reason": "The reader starts with an actual lesson and a shared form.",
+                  "evidence": "The opening and exercise show four readable steps."
+                },
+                "recipe": {
+                  "state": "pass",
+                  "reason": "A reader can copy the four fields without adding a second template.",
+                  "evidence": "Story permission and exact return travel inside Source and Destination."
+                },
+                "links": {
+                  "state": "pass",
+                  "reason": "All 15 distinct destinations across the guides returned 200 in the recorded checks.",
+                  "evidence": "I checked both saved articles. The story anchors land on each other and the separate name link goes home."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "The dated observation supports the link example. Permission for copying stays unknown.",
+                  "evidence": "The earlier builder observation is dated and makes no claim about lost sales."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The distribution owner checks actual uptake.",
+                  "evidence": "Saving a note or form is separate from changing a procedure."
+                }
+              }
+            }
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -27365,7 +27607,6 @@
         ],
         "heldStandardGates": [],
         "unknownStandardGates": [
-          "instructionStandards",
           "articleSemanticCertification",
           "taskExampleEvidence",
           "recordedExecution",
@@ -29434,24 +29675,57 @@
       },
       "nextAction": "The contributor status is needs-work; finish and review the guide.",
       "standardVerification": {
-        "instructionSourceSha256": "7b7f49e8c59e6e173d3484d7471fe47474949afe9cd7a1246a9c1848765ae275",
+        "instructionSourceSha256": "de6aff1caf27c26affbe1033be9ee554f339e28e095f36be300db3f3367ae6bb",
         "articleKey": "blitzmetrics.com/knowledge-system-maintenance",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-09-06. Review scope and limits: Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate.",
-            "reviewedAt": "2026-09-06",
-            "reviewer": "Codex editorial review",
-            "sourceSha256": "7b7f49e8c59e6e173d3484d7471fe47474949afe9cd7a1246a9c1848765ae275"
+            "reason": "Current source bytes match the review recorded 2026-12-03. Review scope and limits: Exact guide, source evidence, privacy, preview and prompt.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "sourceSha256": "de6aff1caf27c26affbe1033be9ee554f339e28e095f36be300db3f3367ae6bb"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
-            "state": "unknown",
-            "reason": "The current exact-byte review has no structured instruction-requirements checklist.",
-            "sourceSha256": "7b7f49e8c59e6e173d3484d7471fe47474949afe9cd7a1246a9c1848765ae275"
+            "state": "pass",
+            "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "reviewScope": "Exact guide, source evidence, privacy, preview and prompt.",
+            "sourceSha256": "de6aff1caf27c26affbe1033be9ee554f339e28e095f36be300db3f3367ae6bb",
+            "standards": {
+              "version": 1,
+              "checks": {
+                "opening": {
+                  "state": "pass",
+                  "reason": "The real lesson and its start time are clear.",
+                  "evidence": "The opening and exercise show four readable steps."
+                },
+                "recipe": {
+                  "state": "pass",
+                  "reason": "The learner records both timestamps and a missed deadline.",
+                  "evidence": "Story permission and exact return travel inside Source and Destination."
+                },
+                "links": {
+                  "state": "pass",
+                  "reason": "All 15 distinct destinations across the guides returned 200 in the recorded checks.",
+                  "evidence": "I checked both saved articles. The story anchors land on each other and the separate name link goes home."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "The dated observation supports the link example. Permission for copying stays unknown.",
+                  "evidence": "The time exercise is fictional."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The guide names a routing task.",
+                  "evidence": "Saving a note or form is separate from changing a procedure."
+                }
+              }
+            }
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -29512,7 +29786,6 @@
         ],
         "heldStandardGates": [],
         "unknownStandardGates": [
-          "instructionStandards",
           "articleSemanticCertification",
           "taskExampleEvidence",
           "recordedExecution",
@@ -35863,24 +36136,57 @@
       },
       "nextAction": "No exact-revision positive semantic review is recorded for this article.",
       "standardVerification": {
-        "instructionSourceSha256": "406431b1d3d6ea2831fb374e5b55ab9d6cabc95a3831e2d447f59cc2cb4ee8c7",
+        "instructionSourceSha256": "90ac457222a4ef7e96118fe9c084e5583be575981e71cce9a440ab745e3d81ab",
         "articleKey": "localservicespotlight.com/article-guidelines",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-10-13. Review scope and limits: Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-            "reviewedAt": "2026-10-13",
-            "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-            "sourceSha256": "406431b1d3d6ea2831fb374e5b55ab9d6cabc95a3831e2d447f59cc2cb4ee8c7"
+            "reason": "Current source bytes match the review recorded 2026-12-03. Review scope and limits: Exact source, case evidence, phone and desktop previews, destination results and downloaded prompts.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "sourceSha256": "90ac457222a4ef7e96118fe9c084e5583be575981e71cce9a440ab745e3d81ab"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
-            "state": "unknown",
-            "reason": "The current exact-byte review has no structured instruction-requirements checklist.",
-            "sourceSha256": "406431b1d3d6ea2831fb374e5b55ab9d6cabc95a3831e2d447f59cc2cb4ee8c7"
+            "state": "pass",
+            "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "reviewScope": "Exact source, case evidence, phone and desktop previews, destination results and downloaded prompts.",
+            "sourceSha256": "90ac457222a4ef7e96118fe9c084e5583be575981e71cce9a440ab745e3d81ab",
+            "standards": {
+              "version": 1,
+              "checks": {
+                "opening": {
+                  "state": "pass",
+                  "reason": "The phone preview starts with a speaker and episode match.",
+                  "evidence": "The opening makes identity the first step before embedding."
+                },
+                "recipe": {
+                  "state": "pass",
+                  "reason": "Editors can decide when to stop and where to record the conflict.",
+                  "evidence": "The steps check the episode, individual, rights, player and captions."
+                },
+                "links": {
+                  "state": "pass",
+                  "reason": "Readers can reach the identity check, tracker and writing guidance.",
+                  "evidence": "All fourteen destinations returned HTTP 200."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "The anonymous example agrees with both profiles and the episode source.",
+                  "evidence": "The desktop example distinguishes the rejected match from the fictional repair example."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The proofreader receives the evidence and remaining limits.",
+                  "evidence": "Both saved prompts matched byte for byte and include the identity check."
+                }
+              }
+            }
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -35939,7 +36245,6 @@
         "unmetStandardGates": [],
         "heldStandardGates": [],
         "unknownStandardGates": [
-          "instructionStandards",
           "articleSemanticCertification",
           "taskExampleEvidence",
           "recordedExecution",
@@ -36540,24 +36845,57 @@
       },
       "nextAction": "No exact-revision positive semantic review is recorded for this article.",
       "standardVerification": {
-        "instructionSourceSha256": "e52f7e01bbafb0d93bd51896cd906108fc6ff159d1e76d25b50e27aec592bd82",
+        "instructionSourceSha256": "577f13339ce0c413cc916a9b2757c37607c51535f8e7f940c64da054ead8a3d6",
         "articleKey": "localservicespotlight.com/article-guidelines",
         "gates": {
           "instructionRevisionReviewed": {
             "id": "instructionRevisionReviewed",
             "label": "Exact instruction revision reviewed",
             "state": "pass",
-            "reason": "Current source bytes match the review recorded 2026-10-13. Review scope and limits: Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-            "reviewedAt": "2026-10-13",
-            "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-            "sourceSha256": "e52f7e01bbafb0d93bd51896cd906108fc6ff159d1e76d25b50e27aec592bd82"
+            "reason": "Current source bytes match the review recorded 2026-12-03. Review scope and limits: Exact source, live correction, original frames and captions, destination evidence, preview layouts and matching saved prompts.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "sourceSha256": "577f13339ce0c413cc916a9b2757c37607c51535f8e7f940c64da054ead8a3d6"
           },
           "instructionStandards": {
             "id": "instructionStandards",
             "label": "Instruction requirements checked",
-            "state": "unknown",
-            "reason": "The current exact-byte review has no structured instruction-requirements checklist.",
-            "sourceSha256": "e52f7e01bbafb0d93bd51896cd906108fc6ff159d1e76d25b50e27aec592bd82"
+            "state": "pass",
+            "reason": "All five instruction requirements have explicit passing checks for the current source revision.",
+            "reviewedAt": "2026-12-03",
+            "reviewer": "Home Codex independent guide reviewer",
+            "reviewScope": "Exact source, live correction, original frames and captions, destination evidence, preview layouts and matching saved prompts.",
+            "sourceSha256": "577f13339ce0c413cc916a9b2757c37607c51535f8e7f940c64da054ead8a3d6",
+            "standards": {
+              "version": 1,
+              "checks": {
+                "opening": {
+                  "state": "pass",
+                  "reason": "The reader starts with the point to illustrate and a check on the individual frame.",
+                  "evidence": "The opening links to the identity guide and the phone view exposes the first action."
+                },
+                "recipe": {
+                  "state": "pass",
+                  "reason": "The steps cover permission, attribution, placement and the live return visit.",
+                  "evidence": "They trace both the visible link and the social and structured descriptions."
+                },
+                "links": {
+                  "state": "pass",
+                  "reason": "The reader can follow the original account, correction and tracker method.",
+                  "evidence": "The recorded destination visits returned 200."
+                },
+                "evidence": {
+                  "state": "pass",
+                  "reason": "The example agrees with the original captions and the earlier and corrected Honor Pages placements.",
+                  "evidence": "The first image shows Igor and Dennis according to the sources. The third includes Paul. The separate bike exercise retains its fictional label."
+                },
+                "handoff": {
+                  "state": "pass",
+                  "reason": "The next editor receives the placement map and outstanding checks.",
+                  "evidence": "The saved phone and desktop prompts match and include the Manchester example and evidence requirements."
+                }
+              }
+            }
           },
           "contributorComplete": {
             "id": "contributorComplete",
@@ -36616,7 +36954,6 @@
         "unmetStandardGates": [],
         "heldStandardGates": [],
         "unknownStandardGates": [
-          "instructionStandards",
           "articleSemanticCertification",
           "taskExampleEvidence",
           "recordedExecution",

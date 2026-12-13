@@ -66,7 +66,7 @@
       "scope": "Lineage only; the November6 ruling supersedes funnel naming, not the other eight triangles."
     }
   },
-  "libraryUpdated": "December 3, 2026",
+  "libraryUpdated": "December 13, 2026",
   "paths": [
     {
       "id": "implement-agents",
@@ -693,7 +693,7 @@
       "article": "https://blitzmetrics.com/website-qa-audit",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=check-all-cta-buttons-lead-to-correct-destinations#task-check-all-cta-buttons-lead-to-correct-destinations",
       "status": "needs-work",
-      "contentSha256": "761f91a12d7d31a721dcb3210e9db0eee5fdcc5f4022347e90b8d7de7ea495cc"
+      "contentSha256": "db0813e2fbdb91a2ab173320cbf5f79603b253f0b44ff20eaaf8855c341cf5c1"
     },
     {
       "slug": "check-each-homepage-section-includes-relevant-image",
@@ -954,7 +954,7 @@
       "article": null,
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=create-dollar-a-day-ad-creatives#task-create-dollar-a-day-ad-creatives",
       "status": "needs-work",
-      "contentSha256": "da49b89c71ebf4c108eaa45d4ac322bed719c4220207f794b80dcfa66c1666fd"
+      "contentSha256": "dcca56f03cfb8b95398256fc8dd8036b0e2c87582dd8efa909885bcc36a95634"
     },
     {
       "slug": "create-dollar-a-day-ad-creatives-from-best-content",
@@ -1008,7 +1008,7 @@
       "article": "https://blitzmetrics.com/definitive-article-guide/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=create-or-update-a-definitive-article#task-create-or-update-a-definitive-article",
       "status": "needs-work",
-      "contentSha256": "9ab77c0317ce4ad6137c956e3a81342aacbe7dc37edc73b859040542ca997ab4"
+      "contentSha256": "859beb2cc37b7419398013a969f6ad65a523193c5e4921028a6b4387af804100"
     },
     {
       "slug": "create-quote-cards-from-strongest-statements",
@@ -1308,7 +1308,7 @@
       "article": "https://blitzmetrics.com/knowledge-system-maintenance",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=generate-knowledge-capture-note-within-24-hours#task-generate-knowledge-capture-note-within-24-hours",
       "status": "needs-work",
-      "contentSha256": "4dac5fe559a6f753f47cd12c1d38b5904a2fc01b222a7d7ef324da73d119b519"
+      "contentSha256": "4d408fcbfb638d6a97d82cefe3426aa034ede955277875ead094700e8f5ea304"
     },
     {
       "slug": "get-featured-on-podcasts",
@@ -1335,7 +1335,7 @@
       "article": null,
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=google-ads-analyzer#task-google-ads-analyzer",
       "status": "complete",
-      "contentSha256": "6f78bc3ec59c825b10212bbfd4db763cfe9471789e7db0c33fa3ba66f70c2d31"
+      "contentSha256": "57517c3410e12f99a8f5fa28edd5e5f2f187abca2cd84b6daffcb494dbda3547"
     },
     {
       "slug": "grade-article-using-jennifer",
@@ -1578,7 +1578,7 @@
       "article": "https://blitzmetrics.com/personal-brand",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=link-all-content-back-to-personal-brand-site#task-link-all-content-back-to-personal-brand-site",
       "status": "needs-work",
-      "contentSha256": "37f45d25350a55f4a096d501a77be630ef9e2417815b0e6900ccbab72c804fa6"
+      "contentSha256": "fca5797a1223c4d3267b7196df92628d2e3b84e4851a3658e719e30e85bdf444"
     },
     {
       "slug": "link-leaves-to-branches-branches-to-trunk",
@@ -1614,7 +1614,7 @@
       "article": "https://blitzmetrics.com/one-canonical-honor/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=maintain-canonical-honor-and-story-leaves#task-maintain-canonical-honor-and-story-leaves",
       "status": "needs-work",
-      "contentSha256": "341bbf3a76058310f6c047a1aec070d59b7296d13d1c9e73fb756d7820b5ae64"
+      "contentSha256": "8849b4851b9c0e876a685ed27f6f32fe927efb58a9c6315788b72e3c5fa57ff9"
     },
     {
       "slug": "manage-group-member-website-request",
@@ -1797,7 +1797,7 @@
       "article": "https://blitzmetrics.com/knowledge-system-maintenance",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=provide-knowledge-capture-note-template#task-provide-knowledge-capture-note-template",
       "status": "gap",
-      "contentSha256": "4bbab3dbb71ddcdb7c3a3e313fc433cee20ad8f3668d68acdd392e08034a96dd"
+      "contentSha256": "74d74b0c7a2ae8874bdfb35f23a18a8bdd544fb2d6a50f0d9bb5e329eecc8fbc"
     },
     {
       "slug": "publish-seo-tree-site-directory",
@@ -1806,7 +1806,7 @@
       "article": "https://blitzmetrics.com/seo-tree-site-directory/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=publish-seo-tree-site-directory#task-publish-seo-tree-site-directory",
       "status": "needs-work",
-      "contentSha256": "b73ca54808c6f53a7dca2a4e729ff9152568ff4b1d321c2b35f0fad14d855b5a"
+      "contentSha256": "cc52b87de956aba2f724be2c5ddff8906ea839ace02d339685da51f520a9f62d"
     },
     {
       "slug": "publish-skill-and-task-page",
@@ -2145,10 +2145,10 @@
       "slug": "set-up-digital-plumbing-pixels-tracking",
       "title": "Set up digital plumbing (pixels, tracking)",
       "description": "Check that an ad result can be traced. Fix the missing part before you rely on the count.",
-      "article": "https://blitzmetrics.com/dollar-a-day/",
+      "article": "https://blitzmetrics.com/digital-plumbing/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=set-up-digital-plumbing-pixels-tracking#task-set-up-digital-plumbing-pixels-tracking",
       "status": "complete",
-      "contentSha256": "329420bc6f9f2c11059bdff963b61527dceb80da6b155695bb6752f9629efa2d"
+      "contentSha256": "c141b6d1dd3283cf5b28b7c77f3699c89a84a39f79eee9db1dd6578beb15fc2f"
     },
     {
       "slug": "set-up-ga4-with-internal-traffic-filtering",
@@ -2337,7 +2337,7 @@
       "article": "https://localservicespotlight.com/article-guidelines/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=step-10-embed-source-video#task-step-10-embed-source-video",
       "status": "complete",
-      "contentSha256": "b23d20c3baa71ee78d08958de401becb6970047d790236652125d86112e57d08"
+      "contentSha256": "dc0aadcc73b132c11e57a085919dc5eeda835f71e591dffb6392617e855df506"
     },
     {
       "slug": "step-11-proofread-with-grammarly-or-chatgpt",
@@ -2499,7 +2499,7 @@
       "article": "https://localservicespotlight.com/article-guidelines/",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=step-8-add-photos-and-featured-image#task-step-8-add-photos-and-featured-image",
       "status": "complete",
-      "contentSha256": "ce572fede75c541a3165da929e0908134bd555855499cbb69e8b019dc5f235bf"
+      "contentSha256": "b6afcd83b3ead2d1a7a685e7c52e3c29d0ffefa38f8eaed5a99d2b397db1cab1"
     },
     {
       "slug": "step-9-add-internal-links-with-proper-anchor-text",
@@ -2904,7 +2904,7 @@
       "article": "https://blitzmetrics.com/website-qa-audit",
       "taskLibraryUrl": "https://local-service-spotlight.github.io/task-library/?task=verify-xml-sitemap-exists-and-in-robotstxt#task-verify-xml-sitemap-exists-and-in-robotstxt",
       "status": "complete",
-      "contentSha256": "e4d0be7453c935055404dafafabfd5392077f2c797ff7c0d247a40fa7a0a0883"
+      "contentSha256": "3c903fadb7571c2259c6dda3447b99de4baa45e521226a7cb58465a3981d37aa"
     },
     {
       "slug": "write-email-newsletter-from-video-key-insight",

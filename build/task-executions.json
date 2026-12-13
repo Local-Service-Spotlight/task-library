@@ -2627,6 +2627,87 @@
           "notes": "The recipient explicitly confirms access and takes responsibility for further building and refinement; private exact response retained."
         }
       }
+    },
+    {
+      "version": 1,
+      "evidenceId": "historical-287fba92d88825bb7e5d107d",
+      "sourceIdentitySha256": "287fba92d88825bb7e5d107d1a62dc68edf91826a923676c20b0a306c6be5038",
+      "taskSlugs": [
+        "publish-seo-tree-site-directory"
+      ],
+      "occurrence": {
+        "start": {
+          "precision": "unknown",
+          "value": null
+        },
+        "end": {
+          "precision": "unknown",
+          "value": null
+        }
+      },
+      "recipeRevision": {
+        "state": "unknown",
+        "canonicalURL": null,
+        "sourceSha256": null
+      },
+      "observedAt": "2026-12-13T12:14:08.641737+00:00",
+      "recordedAt": "2026-12-13T12:14:42.464685+00:00",
+      "updatedAt": "2026-12-13T12:15:17.682408+00:00",
+      "outcome": "A December 4, 2026 directory preview linked all 52 approved town names to the right guides. On December 13 the public main list still reached 28. The other 24 appeared only in the footer. The directory update remained open.",
+      "evidence": [
+        {
+          "visibility": "private",
+          "sha256": "355d623f9ba99d2fc4b3940e3625eeae8af2a4c9aecb7e0a0cb2fb493c2f7b82"
+        },
+        {
+          "visibility": "private",
+          "sha256": "0aa58ada9d2aa261e5937e4c281033fd3d77394ae255a16f4502ebc867770ca3"
+        },
+        {
+          "visibility": "private",
+          "sha256": "d1be72dff288791fc735149b5f228c2906c84f005e910de128dad306c5cd7827"
+        },
+        {
+          "visibility": "private",
+          "sha256": "a178054411fc27b366fe9a18de8be62c7dad6d56a66da7d60b0090790472ab70"
+        },
+        {
+          "visibility": "private",
+          "sha256": "77a49a11d7b2c3349becc04e9d964e8b71edd7eb5bc48fb37ce5441b9d1be6e9"
+        },
+        {
+          "visibility": "private",
+          "sha256": "29618e6128f03de32d334827dafa5285d6e0d52505c167feb982e23294ad5ca0"
+        },
+        {
+          "visibility": "private",
+          "sha256": "9a089ab3fe20e71b537c7c78a74df35172307fdec9307d9ea0489134bae42361"
+        },
+        {
+          "visibility": "private",
+          "sha256": "c0c8249b1bf734dee69bc4381fae4caef37e2bd40da49be9db7a7bdd876644d6"
+        }
+      ],
+      "executorCode": "home-codex-directory-20261204",
+      "reviewerCode": "codex-guide13-20261213",
+      "review": {
+        "identity": {
+          "state": "pass",
+          "notes": "One original request covers this directory. The revised preview, guide visits and later checks all belong to that same job."
+        },
+        "output": {
+          "state": "pass",
+          "notes": "Preview only. I matched all 52 names and addresses in the saved preview to the expected guides and checked the 52 recorded return trips. The preview used real guide pages. The public directory still served the earlier file."
+        },
+        "acceptance": {
+          "state": "unmet",
+          "notes": "On both phone and desktop, 24 of the 52 trips still started in the footer. All 52 guide links back to the directory still said 30 towns. The public main list did not meet the requested coverage."
+        },
+        "handoff": {
+          "state": "hold",
+          "notes": "The preview reached the publication work record. Delivery and verification of the changed public directory remain open."
+        }
+      }
     }
   ]
 }
