@@ -53,7 +53,8 @@ proof.acceptedRecordedOutputs[0].criteria.result.expectedResult='The required ou
 proof.acceptedRecordedOutputs[0].criteria.result.sourceUrl='https://example.com/source-requirement';
 const accepted=typeof acceptedOutputHTML==='function' ? acceptedOutputHTML({...known,proofSummary:proof,standardVerification:{gates:{acceptedExecution:{state:'unmet',reason:'Current instructions changed'}}}},true) : '';
 const summary=typeof proofSummaryHTML==='function' ? proofSummaryHTML(proof) : '';
-process.stdout.write(JSON.stringify({accepted,summary,historical:executionHistoryHTML(historical,true),unknown:executionHistoryHTML({},true),known:executionHistoryHTML(known,true),reference:articleLink({article:'https://example.com/guide',articleState:'ready',articleKind:'reference',metaCountStatus:'verified',metaArticleCount:85,metaOrbitAudited:'2026-08-24'})}));
+const single=proofSummaryHTML({...proof,recordedAcceptedOutputCount:0,historicalVerifiedOutputCount:1,historicalAcceptedOutputCount:0});
+process.stdout.write(JSON.stringify({accepted,summary,single,historical:executionHistoryHTML(historical,true),unknown:executionHistoryHTML({},true),known:executionHistoryHTML(known,true),reference:articleLink({article:'https://example.com/guide',articleState:'ready',articleKind:'reference',metaCountStatus:'verified',metaArticleCount:85,metaOrbitAudited:'2026-08-24'})}));
 '''
         return json.loads(subprocess.check_output(['node', '-e', script], text=True))
 
@@ -71,8 +72,12 @@ process.stdout.write(JSON.stringify({accepted,summary,historical:executionHistor
         self.assertIn('https://example.com/source-requirement', result['accepted'])
         self.assertIn('&lt;script&gt;', result['accepted'])
         self.assertNotIn('<script>', result['accepted'])
-        self.assertIn('1 were accepted for the scope described below', result['summary'])
-        self.assertIn('1 have identity/output proof without recorded acceptance', result['summary'])
+        self.assertIn('1 recorded job has an accepted result.', result['summary'])
+        self.assertIn('2 older deliveries have checked outputs.', result['summary'])
+        self.assertIn('0 recorded jobs have accepted results.', result['single'])
+        self.assertIn('1 older delivery has a checked output. 0 were accepted', result['single'])
+        self.assertIn('1 was accepted for the scope described below', result['summary'])
+        self.assertIn('1 has identity/output proof without recorded acceptance', result['summary'])
         self.assertIn('0 pass, 1 held, 0 unresolved', result['summary'])
         self.assertIn('Installation and scheduling are not certified', result['summary'])
         self.assertIn('Exact recipe and instruction identities', result['accepted'])

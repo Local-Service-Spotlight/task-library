@@ -518,10 +518,16 @@ def write_artifacts(payload, out_dir):
 
 def _proof_html(summary, historical=None, detail=False):
     esc = lambda value: html.escape(str(value or ''), quote=True)
-    text = (f'{summary["recordedAcceptedOutputCount"]} recorded jobs have accepted results. '
-            f'{summary["historicalVerifiedOutputCount"]} older deliveries have checked outputs; '
-            f'{summary["historicalAcceptedOutputCount"]} were accepted for the scope described below. '
-            f'{summary["historicalIdentityOutputOnlyCount"]} have identity/output proof without recorded acceptance. '
+    def count(field, one, many):
+        n = summary[field]
+        return f'{n} {one if n == 1 else many}'
+
+    jobs = count('recordedAcceptedOutputCount', 'recorded job has an accepted result.', 'recorded jobs have accepted results.')
+    deliveries = count('historicalVerifiedOutputCount', 'older delivery has a checked output.', 'older deliveries have checked outputs.')
+    accepted = count('historicalAcceptedOutputCount', 'was', 'were')
+    checked = count('historicalIdentityOutputOnlyCount', 'has', 'have')
+    text = (f'{jobs} {deliveries} {accepted} accepted for the scope described below. '
+            f'{checked} identity/output proof without recorded acceptance. '
             f'Handoff for accepted older deliveries: {summary["historicalAcceptedHandoffPassCount"]} pass, '
             f'{summary["historicalAcceptedHandoffHoldCount"]} held, '
             f'{summary["historicalAcceptedHandoffUnresolvedCount"]} unresolved.')

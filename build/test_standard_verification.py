@@ -104,7 +104,7 @@ class StandardVerificationTests(unittest.TestCase):
             rendered = (Path(out) / 'verification-queue.html').read_text()
             self.assertIn('2026-09-15T11:30:00Z', rendered)
             self.assertIn('Scope: named criteria', rendered)
-            self.assertIn('1 were accepted for the scope described below', rendered)
+            self.assertIn('1 was accepted for the scope described below', rendered)
             self.assertIn('Handoff: hold', rendered)
             self.assertIn('Current recipe acceptance: 0 task(s) pass', rendered)
             self.assertIn('Expected: A checked result exists', rendered)

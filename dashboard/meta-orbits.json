@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T05:10:06+00:00",
+ "generatedAt": "2026-12-13T12:20:06+00:00",
  "countDefinition": "Verified meta-article sources explicitly classified by the recorded evidence method and linked to the normalized canonical hub. Unknown is never coerced to zero.",
  "strengthBands": [
   {
@@ -379,10 +379,10 @@
    "url": "https://blitzmetrics.com/digital-plumbing",
    "state": "wip",
    "articleKind": "topic-hub",
-   "taskCount": 18,
-   "completeTaskCount": 3,
+   "taskCount": 19,
+   "completeTaskCount": 4,
    "importance": 5,
-   "importanceTotal": 69,
+   "importanceTotal": 74,
    "taskSlugs": [
     "add-click-to-call-links-for-mobile",
     "add-schema-markup-person-localbusiness",
@@ -396,6 +396,7 @@
     "ensure-working-contact-form-delivers-notifications",
     "set-correct-business-categories",
     "set-up-call-tracking-for-phone-conversions",
+    "set-up-digital-plumbing-pixels-tracking",
     "set-up-youtube-channel-with-proper-branding",
     "upload-real-photos-and-set-business-hours",
     "verify-domain-ownership-and-registrar-access",
@@ -420,10 +421,10 @@
    "url": "https://blitzmetrics.com/dollar-a-day/",
    "state": "wip",
    "articleKind": "topic-hub",
-   "taskCount": 20,
-   "completeTaskCount": 10,
+   "taskCount": 19,
+   "completeTaskCount": 9,
    "importance": 5,
-   "importanceTotal": 98,
+   "importanceTotal": 93,
    "taskSlugs": [
     "analyze-cost-per-result-and-engagement",
     "boost-one-minute-videos-for-personal-branding",
@@ -440,7 +441,6 @@
     "sequence-content-cold-warm-conversion",
     "sequence-content-from-awareness-to-conversion",
     "set-1-day-budget-per-ad-set",
-    "set-up-digital-plumbing-pixels-tracking",
     "set-up-meta-business-manager-and-public-figure-pages",
     "set-up-tiktok-campaigns",
     "use-dollar-a-day-to-influence-media-coverage",
