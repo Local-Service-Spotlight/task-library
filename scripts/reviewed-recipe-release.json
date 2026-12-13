@@ -1,14 +1,10 @@
 {
   "editorialSources": {
-    "skills/content-factory-process/create-or-update-a-definitive-article.md": "2a4f9b850b61a221cccc37298f02a910143faf0a8e5e46a570b6e420b2d64c82",
-    "skills/content-factory-process/maintain-canonical-honor-and-story-leaves.md": "438f0180a4347a7da23c2290a35e6396278c53ab1579f556f1ecb457e10e4fd1",
-    "skills/seo-content-architecture/publish-seo-tree-site-directory.md": "d9cc580b459c6ebd47b120d5384a710b130d1cc06a8719fd723770b5d1b36854"
+    "skills/seo-content-architecture/publish-seo-tree-site-directory.md": "e981d08ec2372cbaa5924c57d6cfd28f13f7cc58300e3fc67f3634385a151cd1"
   },
-  "firstPublicationFrom": "aa57c56eb3a8747b135b09371c8b3f2269777d45",
+  "firstPublicationFrom": "afd4c74a9cfb8eb45e318afcc5d21c7654b46077",
   "previousRecipes": {
-    "create-or-update-a-definitive-article": "9ab77c0317ce4ad6137c956e3a81342aacbe7dc37edc73b859040542ca997ab4",
-    "maintain-canonical-honor-and-story-leaves": "341bbf3a76058310f6c047a1aec070d59b7296d13d1c9e73fb756d7820b5ae64",
-    "publish-seo-tree-site-directory": "360a25a527d7dbc39d9fc4f829f5ebdf9d554e0098be11786ac9bb272abdddb4"
+    "publish-seo-tree-site-directory": "ae4da28442d40246232427ca7c7018901292edbf554f62395e19b6ab6943031d"
   },
   "referencedVisuals": {
     "index.html#inline-svg-1": "9bfc0396dee67748d61864eac0fbabd59cfeb46464f55f8127eb9df849e4b68f",
@@ -18,15 +14,15 @@
     "training.html#inline-svg-1": "57b3dfee3ac497ffe1ec14186fc36d55f9e0045da85f25d1a5225cbd696071f7"
   },
   "reviewedFiles": {
-    "TaskLibrary-Skills-all.zip": "6123ae2ef2726411376cd8cd92d81fb7469b70c0cfe3b2735114dff8cfae58d0",
+    "TaskLibrary-Skills-all.zip": "9e3b778c738d6a9872c2e4ad24d5775c64a3dcc15867dd286737248017b02143",
     "TaskLibrary-Skills-ready.zip": "ca65e64ad1a7bee96211e5d228dceec038d41e88681655d5a23193d6480cf43f",
     "app.js": "43004a3222f9e55302f51fc5d965aa6bf72b17d7c18467c5bf8b6e4996eec46d",
-    "data.json": "d021a085424910da60399d9d4b7c1dc9490c04ff6e5dd8fb28621cfc9c991312",
+    "data.json": "87fedc970f0646e7de0f9a98ff9cbc9dce7fd86f710625a6b64ef077dea849ae",
     "executions.json": "c5c9944b4e79371774959b4ce9eb7aa84494c7297b25eed318c90bcfd55ab271",
     "index.html": "ccda2b5d106ce79ed15c1c87194b0fb36dd340581164726c58046ba9d3bb4cbf",
     "kits/audit/index.html": "546532f95ac213c6cbb6134d09c1bd9c8999ef8a611efe2dc248195c72ae55ea",
     "kits/sam/index.html": "81dd13cfff837517ee6ff1d751e8c11b7b7cea84ce651964e9284149409bf759",
-    "learning-paths.json": "2c3b409b1a18cc5d549c00519a937a14f32db3689201d5b7e892a451f5f327bc",
+    "learning-paths.json": "ee9877d9a720f680591ea26e443c79d6d66b0a0b7e24a849a30a194bd6686727",
     "library-index.html": "a221079904c2dbb8f8d4729a9aba8ffd7c82fdd4da2b961fe2ecd3db6ef44b1d",
     "maintenance/content-factory-link-2026-10-13.html": "ff3fc596e57fc8ab6c4f08b15997b6161fb35325a1363339c0bffdf96d972dac",
     "maintenance/historical-site-handoff-2026-10-19.html": "5def4f3aab63684a59e2f864e093f6436a4a2e8a7fe8b416c8f9fb3dba25b735",
@@ -49,12 +45,10 @@
     "training.html": "8f38130413e13654bf501e4d9f4a3246ddb3b4a3529156edc2afe45e0dfafc6a",
     "training.js": "d28232e40805e4b1d9aaea41521072fa9ff2bbfb7988860510fe54dc71483996",
     "verification-queue.csv": "1e9da8d17d89cc2e781d6bd631ce61478ea1d3279d697b692ba490c508de1023",
-    "verification-queue.html": "aabd6d32b9ff041047aaccf3de1b740454c8942e232f674c6c480a93b765a5b5",
-    "verification-queue.json": "2dad67b3e0ab10d88d9c9bf83fe0885f6f1ba0958d7b5e5b327961d2a1413018"
+    "verification-queue.html": "f6d6b162e3d001898316a25a7f5864a5d48e6dc8d90181d1501dad0f4a73bde4",
+    "verification-queue.json": "6cfa075e43e29a2844e8ef5f5b2f47a05b54a3333fcbc68c52aa9981170897f9"
   },
   "reviewedRecipes": {
-    "create-or-update-a-definitive-article": "859beb2cc37b7419398013a969f6ad65a523193c5e4921028a6b4387af804100",
-    "maintain-canonical-honor-and-story-leaves": "8849b4851b9c0e876a685ed27f6f32fe927efb58a9c6315788b72e3c5fa57ff9",
-    "publish-seo-tree-site-directory": "ae4da28442d40246232427ca7c7018901292edbf554f62395e19b6ab6943031d"
+    "publish-seo-tree-site-directory": "cc52b87de956aba2f724be2c5ddff8906ea839ace02d339685da51f520a9f62d"
   }
 }

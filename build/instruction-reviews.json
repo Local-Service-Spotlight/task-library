@@ -4759,37 +4759,37 @@
       }
     },
     "publish-seo-tree-site-directory": {
-      "source_sha256": "d9cc580b459c6ebd47b120d5384a710b130d1cc06a8719fd723770b5d1b36854",
-      "reviewed_at": "2026-12-12",
-      "reviewer": "Codex guide editor, source and local reader checks",
-      "scope": "Written instructions, public destinations, local 390 × 844 and 1280 × 800 previews and saved prompts. Independent release review, live article acceptance, execution and novice setup remain separate.",
+      "source_sha256": "e981d08ec2372cbaa5924c57d6cfd28f13f7cc58300e3fc67f3634385a151cd1",
+      "reviewed_at": "2026-12-13",
+      "reviewer": "Codex directory guide editor",
+      "scope": "Written instructions, linked destinations, December 13 link counts, local previews and downloaded prompts. Independent release review, article certification, execution and new-user setup remain separate.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "pass",
-            "reason": "Readers can find the map, see what the site covers and start from a checked list.",
-            "evidence": "“Help readers see what your site covers and where to go next.” The third sentence links the checked page list. Reading grade 2.9. Both preview widths show the four steps from hierarchy to public directory."
+            "reason": "The reader can see what the map does, why it helps and how to start.",
+            "evidence": "“Help readers see what your site covers and where to go next.” The third sentence links the checked page list. The opening scores about grade 2.9. The phone and desktop previews show the four steps from checked hierarchy to public directory."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The instructions pair each approved town with the expected page and separate link, return and wording checks.",
-            "evidence": "“Keep three counts for each version” specifies the fields and how to count misses. The four opening checks, keyboard and touch test, recovery and public comparison distinguish preview from release."
+            "reason": "The main list, the return trip and its wording retain separate checks. A second test counts how many other guides point to each town.",
+            "evidence": "“Can readers find a town from another guide?” calls for the source guide, label, address and how each was checked. It counts each referring guide once, keeps zeros visible and excludes menus, footers and the directory. The checklist includes a public retest."
           },
           "links": {
             "state": "pass",
-            "reason": "The named methods, inputs, checklist and follow-on tasks opened at the intended destinations.",
-            "evidence": "Checked all 18 distinct Markdown destinations. The Asset Tracker supports one row per town. The Nine Triangles guide identifies Metrics, Analysis, Action. The prompt downloaded at both widths includes the new counting method."
+            "reason": "The links match the named inputs, method and next tasks.",
+            "evidence": "All 18 distinct destinations returned HTTP 200. The task links match the hierarchy, placement, directory and Money Tree entries. The Asset Tracker and Nine Triangles links support the worklist and follow-up steps."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The dated case distinguishes readers’ actual access from a tested preview.",
-            "evidence": "“How we scored that preview” records 52 correct destinations, 52 return trips and zero accurate counts. The separate December 4 public check remains 28 of 52. The swapped-links exercise and fictional firm stay separate."
+            "reason": "The new dated example reports what the public page code showed. It makes no claim about how close the towns are.",
+            "evidence": "The December 13 example separates 28 main list entries from 24 missing towns. Checking 199 nearby links found 193 matching guides and six links to the directory. The 24 missing towns had no incoming links from those sections. The earlier preview and fictional exercise remain separate."
           },
           "handoff": {
             "state": "pass",
-            "reason": "The site owner receives dated results and the owner of each failing page receives the affected rows.",
-            "evidence": "“Keep three counts for each version” separates the main directory from stale guide labels. The Post handoff sends checked content to placement and actual offer branches to the Money Tree task."
+            "reason": "Guide owners receive the affected rows, and the site owner gets dated release evidence.",
+            "evidence": "“Can readers find a town from another guide?” sends repeated lists for local review and changed links for retesting. “Handoff and Content Factory context” sends the checked directory to the next placement task and measured offer work to the Money Tree task. The directory belongs in Post."
           }
         }
       }
