@@ -53,6 +53,15 @@ Use Metrics, Analysis, Action from the [Nine Triangles](https://blitzmetrics.com
 
 A service area and a physical branch are different facts. If only the town name changes between guides, record the missing local evidence.
 
+### Can readers find a town from another guide?
+
+A main list link takes you from the directory to a town. A link under “Nearby towns” takes you from one guide to another. Check these paths separately.
+
+1. For each “Nearby towns” link, write down the guide you started on, the town named and the linked address. Match the name and address to the approved list. Flag a link that names a town but sends readers to the directory. Say which links you opened and which you checked in the page code.
+2. On each town’s tracker row, count how many other guides link to it from that section. Count each source guide once. Keep zeros visible. Leave the directory, menus and footers out of this count.
+3. Look for guides that suggest the same towns, even in a different order. Ask the site owner which places make sense for readers. Check a map before calling a place nearby. A repeated list or a zero is a reason to look closer. Never add links just to fill a quota.
+4. Send the guide owner the affected rows. Point a town name to its approved guide. If the directory is the right next stop, label the link “View the service area.” After a fix, follow the changed links on the public pages and count again.
+
 ### Can a reader open the town list?
 
 1. Test the preview at 390 × 844 and 1280 × 800, first with JavaScript on and then off. Save all four opening views before scrolling. Can you find the list, see the photo and read its caption? Check what the sticky call bar covers after the page settles.
@@ -80,6 +89,7 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 - [ ] Clickable visual, text outline and actual destinations match, with meaningful first-screen content.
 - [ ] Each approved town label opens its own guide from the main list, or the worklist names the gap. Record menu and footer placements separately. Check for excluded towns, follow every return link, compare its exact wording with the directory and verify local job claims.
 - [ ] For a town list, save the four views, keyboard and touch results, recovery check and public file comparison. Report right guides, return trips and accurate return labels separately for each preview and public version.
+- [ ] Count links from other guides’ “Nearby towns” sections separately. Flag missing paths, repeated lists and labels that point to the wrong page. Record the owner’s decision and retest any changes.
 - [ ] On each town or service page, compare service names, prices and eligibility rules in cards, visible FAQs and structured answers with the business’s current service or pricing page. Label planning ranges as such. If a link promises a quote, check that it opens the business’s current quote request. On copies, correct outdated provider IDs and offer links using the business’s official pages.
 - [ ] Proof types and public/private boundaries remain truthful; normal public readback is recorded.
 - [ ] The exact output, source revision, reviewer evidence and remaining owner action are saved.
@@ -92,6 +102,8 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 **Why we opened the list again on December 4.** An earlier preview failed all four opening checks. The phone view clipped or covered the photo. On desktop the photo was too small. We moved the town list under the heading and made the same photo easier to see. All four views passed. Starting from the corrected preview, we opened each of the 52 real town guides and followed its link back once. The return labels still said 30. When we opened the public directory separately, its main list still reached only 28 of 52.
 
 **How we scored that preview.** All 52 names opened the right guide. All 52 return links led back to the directory. Zero of the 52 labels gave the right count. Updating the public directory could put all 52 guides within reach while leaving all 52 labels out of date. Track the list and the guide wording as separate fixes.
+
+**What the main list missed on December 13, 2026.** We could still reach 28 of the 52 guides from the main list. We checked the names and addresses of 199 “Nearby towns” links in the public page code. Of these, 193 matched the named guide and six pointed to the directory. The same 24 towns missing from the main list got no links from those sections. All 24 guides suggested the same three towns, as did one of the other 28 guides. We did not verify how close those towns were.
 
 **Try swapping two links in a local copy.** We started with a preview where all 52 names matched their guides. We deliberately exchanged two destinations and kept the labels in place. The list still had 52 different URLs, but only 50 names led to the right guide. Try this with two similar names in your own preview. Your check should flag both rows. Restore the links and test again.
 
