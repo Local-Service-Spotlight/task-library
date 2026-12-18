@@ -41,7 +41,7 @@ Relevant current route documentation, pending-test records, sender and receiver 
 
 - [ ] Exact sender, receiver, route, mode, marker, acceptance test, deadline, owner, and escalation are recorded.
 - [ ] Every claimed hop has a source and timestamp; missing evidence is unknown, not inferred.
-- [ ] A same-marker response is attributable to the intended seat with independent evidence; attended checks are not called unattended.
+- [ ] Any same-marker response is attributed to the intended seat only with independent evidence; no reply or unknown seat is recorded explicitly. Attended checks are not called unattended.
 - [ ] The separate result is checked against the acceptance test or explicitly pending, blocked, failed, or unknown.
 - [ ] Existing work was preserved; no duplicate wake, secret, or unauthorized change was introduced.
 - [ ] A dated real run and independent authorized review are linked before promotion beyond needs-work.
