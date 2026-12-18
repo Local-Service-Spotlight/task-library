@@ -1,15 +1,15 @@
 ---
 name: verify-agent-handoff
-description: Help operators verify a specific agent handoff by separating post, pickup, reply, an task result.
+description: Help operators verify a specific agent handoff by separating post, pickup, reply, and task result.
 category: Knowledge System Maintenance
 stage: —
-definitive_article: GAP - exact recipe to be documented
+definitive_article: GAP — to be written
 status: needs-work
 ---
 
 # Verify an agent handoff
 
-Draft for QA, not a validated live run or a deployment recipe. A sent message, a transport mirror, a receiver pickup, a reply, and a completed task are different claims. Do not promote this skill until a real run and independent review are linked.
+This guide helps a team check whether one agent can hand work to another. First, name the sender, receiver, and route; then check what happened at each hop. This is a draft for QA, not a deployment recipe. Keep it in needs-work until a real run and independent review are linked.
 
 The path: establish scope → check for overlap → send one bounded challenge → observe each hop → record the result and unknowns.
 
@@ -25,7 +25,7 @@ Relevant current route documentation, pending-test records, sender and receiver 
 
 1. Identify the route and exact seats, including host, account, session, and intended unattended or attended mode. Record the known state and evidence date. Check current claims and pending challenges first; do not duplicate, re-wake, or interfere with an active assignment.
 
-2. Defie one bounded challenge, acceptance test, deadline, check owner, and escalation route under the existing protocol. Obtain authorization for the communication and any required access changes. Record these before sending; do not put secrets or unrelated work in the message. Respect polling restrictions.
+2. Define one bounded challenge, acceptance test, deadline, check owner, and escalation route under the existing protocol. Obtain authorization for the communication and any required access changes. Record these before sending; do not put secrets or unrelated work in the message. Respect polling restrictions.
 
 3. Send once on the existing permitted lane. Read back the message at its destination and record the marker, route, source link, and actual UTC time. A sender's readback proves only that the record was posted.
 
@@ -35,7 +35,7 @@ Relevant current route documentation, pending-test records, sender and receiver 
 
 6. At the agreed deadline, make one read-only check and record the outcome. Preserve pending work. Escalate according to the existing protocol, rather than silently rerunning or creating a new schedule, credential, or wake.
 
-7. Save a dated run record with links, observations, gaps, reviewer, and next owner. Keep private payloads and credentials out of public records. Have a second authorized reviewer check source evidence and the claimed outcome.
+7. Save a dated run record with links, observations, gaps, reviewer, and next owner. Keep private payloads and credentials out of public records. Have a second authorized reviewer check source evidence and the claimed outcome. Hand the checked record, evidence links, and remaining gaps to the named route owner or designated operations function for a remedy, escalation, or next test. Record the recipient and next decision. This is a cross-cutting operations check, not a Content Factory stage.
 
 ## Definition of done (QA checklist)
 
@@ -45,6 +45,7 @@ Relevant current route documentation, pending-test records, sender and receiver 
 - [ ] The separate result is checked against the acceptance test or explicitly pending, blocked, failed, or unknown.
 - [ ] Existing work was preserved; no duplicate wake, secret, or unauthorized change was introduced.
 - [ ] A dated real run and independent authorized review are linked before promotion beyond needs-work.
+- [ ] Before promotion, the definitive article and relevant sibling skills link back to this skill; published content follows the [Article Guidelines](https://localservicespotlight.com/article-guidelines/).
 
 ## Example(s)
 
