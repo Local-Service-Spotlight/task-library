@@ -70,6 +70,7 @@ Reuse the same execution ID for revisions, QA, meta writing and retries within t
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [current article guide](https://blitzmetrics.com/definitive-article-guide/)
 - [How recipes and run records work together](https://localservicespotlight.com/meta-articles/)
+- Related draft: [Verify an agent handoff](verify-agent-handoff.md) (needs-work; QA guidance, not a deployment recipe).
 
 ## Review and evidence still needed
 
