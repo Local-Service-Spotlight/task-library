@@ -1,9 +1,9 @@
 ---
 name: verify-agent-handoff
-description: Distinguish a send, wake, receipt, reply, and task result.
+description: Help operators verify a specific agent handoff by separating post, pickup, reply, an task result.
 category: Knowledge System Maintenance
 stage: —
-definitive_article: https://dennisyu.com/how-agents-run-the-company/the-agent-bus/
+definitive_article: GAP - exact recipe to be documented
 status: needs-work
 ---
 
@@ -13,7 +13,7 @@ Draft for QA, not a validated live run or a deployment recipe. A sent message, a
 
 The path: establish scope → check for overlap → send one bounded challenge → observe each hop → record the result and unknowns.
 
-Start when: an authorized team needs to verify a specific sender-to-receiver route without disturbing existing work.
+**Use this when** an authorized team needs to verify a specific sender-to-receiver route without disturbing existing work.
 
 ## Inputs
 
@@ -25,11 +25,11 @@ Relevant current route documentation, pending-test records, sender and receiver 
 
 1. Identify the route and exact seats, including host, account, session, and intended unattended or attended mode. Record the known state and evidence date. Check current claims and pending challenges first; do not duplicate, re-wake, or interfere with an active assignment.
 
-2. Define one bounded challenge and a deadline. Obtain authorization fo the specific communication and any required access changes. Do not put secrets or unrelated work in the message. Respect the team's polling and escalation rules.
+2. Defie one bounded challenge, acceptance test, deadline, check owner, and escalation route under the existing protocol. Obtain authorization for the communication and any required access changes. Record these before sending; do not put secrets or unrelated work in the message. Respect polling restrictions.
 
 3. Send once on the existing permitted lane. Read back the message at its destination and record the marker, route, source link, and actual UTC time. A sender's readback proves only that the record was posted.
 
-4. Without manually prompting the receiver, inspect the permitted evidence for each hop: transport run and matched record, starter or session, receiver's same-marker receipt, and reply. Record source, timestamp, seat evidence, and whether the receiver was unattended. A mirror or shared account alone does not prove pickup or seat identity.
+4. Without manually prompting the receiver, inspect the permitted evidence for each hop: transport run and matched record, starter or session, receiver's same-marker receipt, and reply. Record source, timestamp, seat evidence, and whether the receiver was unattended. A mirror or shared account alone does not prove pickup or seat identity. Attribute a response to a seat only when independent evidence links execution to that seat; otherwise mark seat identity unknown.
 
 5. Check the receiver's separate result against the acceptance test. A receipt or reply is not task completion. Record blocked, failed, pending, and unknown separately; absence of a reply alone does not establish where the chain failed.
 
@@ -39,16 +39,24 @@ Relevant current route documentation, pending-test records, sender and receiver 
 
 ## Definition of done (QA checklist)
 
-- Exact route, sender, receiver, mode, deadline, and unique marker are recorded.
-- A source and timestamp support each claimed hop; missing evidence is labeled unknown, not inferred from a send or mirror.
-- A same-marker response is attributed to the intended seat with enough independent evidence; attended checks are not called unattended.
-- A separate result is checked against the acceptance test, or remains pending or blocked.
-- No existing pending task was disturbed; no duplicate wake, secret, or unauthorized change was introduced.
-- A real run record and independent review are linked before this skill is promoted beyond needs-work.
+- [ ] Exact sender, receiver, route, mode, marker, acceptance test, deadline, owner, and escalation are recorded.
+- [ ] Every claimed hop has a source and timestamp; missing evidence is unknown, not inferred.
+- [ ] A same-marker response is attributable to the intended seat with independent evidence; attended checks are not called unattended.
+- [ ] The separate result is checked against the acceptance test or explicitly pending, blocked, failed, or unknown.
+- [ ] Existing work was preserved; no duplicate wake, secret, or unauthorized change was introduced.
+- [ ] A dated real run and independent authorized review are linked before promotion beyond needs-work.
 
-## Example
+## Example(s)
 
 Fictional teaching example, not evidence of a completed run: a sender posts marker BLUE-42 and reads it back. The transport records a mirror, but no receiver receipt appears by the deadline. Mark the post and mirror observed; pickup and reply unknown. Do not call this a pass or diagnose a failed starter without evidence.
+
+Example needed: document a real, sanitized run and its proof after the first eligible run; this fictional example is not that record.
+
+## Definitive article & links
+
+Exact task recipe: GAP - to be documented and linked before promotion. The draft steps above have not yet been reconciled with a definitive recipe.
+
+Background only: [The Agent Bus](https://dennisyu.com/how-agents-run-the-company/the-agent-bus/) describes related transport and pickup distinctions; it is not the definitive recipe for this task.
 
 ## References and open work
 
