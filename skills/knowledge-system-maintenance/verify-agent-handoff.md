@@ -13,6 +13,8 @@ This guide helps a team check whether one agent can hand work to another. First,
 
 The path: establish scope → check for overlap → send one bounded challenge → observe each hop → record the result and unknowns.
 
+Related coordination: [Coordinate agents with shared memory](coordinate-agents-with-shared-memory.md). For transport and pickup background, see [The Agent Bus](https://dennisyu.com/how-agents-run-the-company/the-agent-bus/).
+
 **Use this when** an authorized team needs to verify a specific sender-to-receiver route without disturbing existing work.
 
 ## Inputs
@@ -55,7 +57,8 @@ Example needed: document a real, sanitized run and its proof after the first eli
 
 ## Definitive article & links
 
-Exact task recipe: GAP - to be documented and linked before promotion. The draft steps above have not yet been reconciled with a definitive recipe.
+- Hub: Exact task recipe: GAP - to be documented and linked before promotion. The draft steps above have not yet been reconciled with a definitive recipe.
+- Related: [Coordinate agents with shared memory](coordinate-agents-with-shared-memory.md).
 
 Background only: [The Agent Bus](https://dennisyu.com/how-agents-run-the-company/the-agent-bus/) describes related transport and pickup distinctions; it is not the definitive recipe for this task.
 
