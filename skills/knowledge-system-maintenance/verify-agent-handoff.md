@@ -61,4 +61,4 @@ Background only: [The Agent Bus](https://dennisyu.com/how-agents-run-the-company
 
 ## References and open work
 
-The linked Agent Bus chapter is background on the distinction between delivery and pickup, not yet a complete verification recipe. Add a sanitized, independently checked real run and update the definitive article with dated evidence before promoting this draft. Related skill: coordinate-agents-with-shared-memory.
+The linked Agent Bus chapter is background on the distinction between delivery and pickup, not yet a complete verification recipe. Add a sanitized, independently checked real run and update the definitive article with dated evidence before promoting this draft. Related skill: [coordinate-agents-with-shared-memory](coordinate-agents-with-shared-memory.md).
