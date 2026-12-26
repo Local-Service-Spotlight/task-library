@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex">
   <meta name="description" content="Plan a short teaching session from public Task Library lessons. Choose a path, practice one task, and check the result.">
   <title>Teaching paths · Task Library</title>
-  <link rel="stylesheet" href="training.css">
-  <script src="training.js?v=articles" defer></script>
+  <link rel="stylesheet" href="training.css?v=practice">
+  <script src="training.js?v=practice" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to teaching paths</a>
@@ -50,6 +50,7 @@
       <div class="path-header"><div><p class="eyebrow">Your starting path</p><h2 id="path-title" tabindex="-1"></h2><p id="path-goal" class="path-goal"></p></div><a id="path-permalink" class="text-link" href="training.html">Link to this path <span aria-hidden="true">↗</span></a></div>
       <div class="path-facts"><div><h3>Who it is for</h3><p id="path-audience"></p></div><div><h3>Governing triangle</h3><p id="path-triangle"></p></div><div><h3>Before you begin</h3><ul id="path-prerequisites"></ul></div></div>
       <p id="path-boundary" class="boundary"></p>
+      <div id="practice-shortcuts"></div>
       <p id="framework-reference" class="muted small"></p>
       <div class="builder-grid">
         <section class="lessons" aria-labelledby="lessons-title"><div class="section-heading"><div><p class="eyebrow">Use the maintained guides</p><h3 id="lessons-title">Build your lesson order</h3></div></div><p class="muted">Select lessons for this session. Up and Down change the order; source status is not a training certification.</p><ol id="lesson-list" class="lesson-list"></ol>
@@ -65,6 +66,7 @@
         <label for="practice-choice">Practice session</label><select id="practice-choice"></select>
         <div id="practice-detail" hidden><h4 id="practice-title"></h4><p id="practice-goal"></p><p id="practice-context" class="muted"></p><p id="practice-version" class="muted small"></p><button id="present-practice" class="button secondary" type="button">Present these practice steps</button><ol id="practice-steps" class="practice-steps"></ol><h4>Bring back</h4><p id="practice-deliverable"></p><h4>Check the result</h4><ul id="practice-checks"></ul>
           <div class="practice-record"><h4>Keep the first attempt and the check</h4><p class="muted">This record stays in this browser tab until you download it. No automatic save or upload. Do not enter private, client, paid-course, or instructor-answer material. Download before leaving or reloading the page.</p>
+            <details id="practice-reference"><summary>Review the opening instructions while you write</summary><div id="practice-inputs"></div></details>
             <label for="practice-first-attempt">First attempt <span class="muted">(required; keep the original)</span></label><textarea id="practice-first-attempt" rows="7" maxlength="50000" required></textarea>
             <label for="practice-check-notes">Check notes <span class="muted">(required; evidence, problems, and any help received)</span></label><textarea id="practice-check-notes" rows="5" maxlength="30000" required></textarea>
             <label for="practice-revised-output">Revised output <span class="muted">(optional; do not overwrite the first attempt)</span></label><textarea id="practice-revised-output" rows="6" maxlength="50000"></textarea>

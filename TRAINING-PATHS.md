@@ -110,7 +110,7 @@ private URLs, tokens, or client examples to this public repository or its JSON.
 A future protected viewer must use the existing authentication and permission
 boundary before fetching its files, never a public bundle with hidden answers.
 
-## Connected materials and a complete practice session
+## Connected materials and practice sessions
 
 The first reviewed batch connects seven existing sources: the JVA R3 public
 slide PDF, participant workbook and inputs; the Tampa operator exercise; the
@@ -138,11 +138,18 @@ evidence of delivery from dated buyer feedback. Mark missing evidence instead
 of inferring satisfaction, demand or profit. Keep the same three-function map
 and choose one supported constraint, a next action, an owner and a check.
 
-This is a participant reading for the original agency audience. It opens the
-publisher's web page; it has no separate download, media requirement, instructor
-key or offline companion. The plan records the source ID and checked HTML hash,
-not a copy of the page. No permission to repackage it for other audiences is
-implied. The existing practice session and paired-edition rules are unchanged.
+The article opens on the publisher's site. The plan records its source ID
+and checked HTML hash, not a copy of the page. No permission to repackage
+it for other audiences is implied.
+
+For the same audience, open [How Agencies Win: Can you prove the client is happy?](https://local-service-spotlight.github.io/task-library/training.html?path=digital-agency&practice=agency-account-review)
+or select it under **Run a practice session**. Allow about 20 minutes.
+Use the three fictional accounts to make a first call **before** reading.
+Map the evidence for all three functions, check the calls against the article,
+then record your revision and one unsent question. Download and reopen the
+practice record. The exercise does not send anything or grade the learner.
+Only participant prompts and self-checks belong in the library. Instructor
+answers stay outside the repository, presentations, exports and public site.
 
 `build/packs.json` also owns `teachingMaterials` and `practiceSessions`.
 `build/teaching_materials.py` validates allowed fields, public hosts, access

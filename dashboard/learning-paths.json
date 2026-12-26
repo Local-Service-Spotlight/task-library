@@ -459,6 +459,61 @@
         "Reopened practice record preserves first attempt, check notes, revision and next action; changed-source warnings are reviewed."
       ],
       "contentSha256": "3512cca7f5276fe2c90da49a4ad8e98c2d96b241d7d4c93a6511eef877d3cf85"
+    },
+    {
+      "id": "agency-account-review",
+      "title": "How Agencies Win: Can you prove the client is happy?",
+      "pathId": "digital-agency",
+      "audience": "Agency owners and account managers",
+      "goal": "Run a Friday review of three fictional accounts. Decide which one needs attention first and draft a question that could change your decision. Do not contact anyone.",
+      "minutes": 20,
+      "sourceVersion": "2026-12-26.1",
+      "materialIds": [
+        "how-agencies-win"
+      ],
+      "steps": [
+        {
+          "title": "1. Read the Friday log · 2 min",
+          "instruction": "It’s May 8, 2026. This week all three reports arrived on time, all invoices were paid and the team raised no concerns. Here is the complete log of the latest buyer replies:\nA · May 7 · River: “Got the report.”\nB · May 7 · Ash: “I'm happy with your work and how your team explained it.”\nC · April 28 · Sky: “Thanks.” No contact since.",
+          "materialIds": []
+        },
+        {
+          "title": "2. Make your first call · 4 min",
+          "instruction": "Before opening the article, write one line per account in First attempt. Use this format:\nAccount | green, yellow or red | buyer, date and exact words | what’s still unknown\nUse a seven-day window. Which account would you review first, and why? Keep this original call.",
+          "materialIds": []
+        },
+        {
+          "title": "3. Map the evidence · 3 min",
+          "instruction": "In First attempt, add three rows: Marketing, Operations and Finance. For each, name one measure, its source and period, or mark the evidence missing. Separate what the agency delivered from how the buyer felt. What limits your decision?",
+          "materialIds": []
+        },
+        {
+          "title": "4. Challenge your call · 5 min",
+          "instruction": "Open How Agencies Win. Read sections 1, 3, 7 and 9 in order. Apply the seven-day rule to each account. In Check notes, cite the section and dated evidence behind each decision. Note any help you used. What changes if the buyer only confirms receipt?",
+          "materialIds": [
+            "how-agencies-win"
+          ]
+        },
+        {
+          "title": "5. Draft a response · 4 min",
+          "instruction": "In Revised output, record what you changed and why, or justify keeping your calls. In One owned next step, pick one account, name a fictional owner and date, and draft one question. What observable reply would change your decision? Do not send it.",
+          "materialIds": []
+        },
+        {
+          "title": "6. Save and reopen · 2 min",
+          "instruction": "Download your practice record before leaving the page. Reopen that file under Run a practice session. Compare the original calls, checks, revision and next step. Review any source warnings. Explain one decision to a partner or aloud.",
+          "materialIds": []
+        }
+      ],
+      "deliverable": "A saved Friday review: three account decisions, a three-function map and one unsent question.",
+      "checks": [
+        "Can someone trace each color to a buyer, a date and the seven-day rule?",
+        "Does each map row cite a source and period or show what’s missing?",
+        "Is the original still visible beside your reasoning and revision?",
+        "Does one person own a dated next step with a result you could check?",
+        "Did all four entries survive reopening the file?"
+      ],
+      "contentSha256": "632dcde749073075d6ea121a534768a0fc4e2f9a1335a281e51e41baa62350cd"
     }
   ],
   "tasks": [
