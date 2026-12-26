@@ -71,7 +71,7 @@ def compose(source, paths):
             raise ValueError("duplicate material id")
         for key in ("title", "sourceOwner", "sourceVersion", "useNote"):
             plain(item[key], key)
-        if item["kind"] not in {"deck", "recording", "exercise", "workbook", "course"}:
+        if item["kind"] not in {"deck", "recording", "exercise", "workbook", "course", "article"}:
             raise ValueError("unknown material kind")
         if item["access"] not in {"public", "protected-entry"}:
             raise ValueError("unknown access tier")

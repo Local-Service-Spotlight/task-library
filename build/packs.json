@@ -223,6 +223,25 @@
         "status": 200,
         "sha256": "c7fc99b9fc7608b9c473e4887306aa0821bea3416704eefa13355402e474c3bc"
       }
+    },
+    {
+      "id": "how-agencies-win",
+      "title": "How Agencies Win: Actual Excellence and Perceived Excellence",
+      "kind": "article",
+      "access": "public",
+      "url": "https://dennisyu.com/how-agencies-win/",
+      "sourceOwner": "Dennis Yu",
+      "sourceVersion": "December 2026 · sections 1, 3, 7 and 9",
+      "checkedAt": "2026-12-26T08:26:54.195Z",
+      "useNote": "Optional reading for agency owners and account managers. For Operations, compare what you delivered with what the client said. Record the date and source for each, or mark the gap. Use a fictional example and keep client details private.",
+      "pathIds": [
+        "digital-agency"
+      ],
+      "verification": {
+        "method": "anonymous-get",
+        "status": 200,
+        "sha256": "cdfc5d3b77175dbed3bd243ec40ae112c6eefe1615bc3d112fa412e1bdab070c"
+      }
     }
   ],
   "practiceSessions": [
