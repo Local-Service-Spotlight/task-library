@@ -61,6 +61,29 @@ async function main() {
       assert.equal(new URL(await page.locator('#path-permalink').evaluate(e=>e.href)).searchParams.get('path'),teachingPath.id);
     }
     pass('Every generated teaching-path deep link resolves to its own path');
+    for (const session of data.practiceSessions || []) {
+      const url = new URL(preview);
+      url.searchParams.set('path', session.pathId);
+      url.searchParams.set('practice', session.id);
+      await page.goto(url.href, {waitUntil:'networkidle'});
+      assert.equal(await page.locator('#practice-choice').inputValue(), session.id);
+      assert.equal(await page.locator('#practice-title').textContent(), session.title);
+      assert.equal(new URL(await page.locator('#path-permalink').evaluate(e=>e.href)).searchParams.has('practice'), false);
+      await page.locator('#practice-reference summary').click();
+      assert.equal(await page.locator('#practice-inputs p').first().textContent(), session.steps[0].instruction);
+      await page.locator('#practice-first-attempt').fill('Unsaved draft for routing check');
+      await page.locator('#practice-choice').selectOption('');
+      assert.equal(new URL(page.url()).searchParams.has('practice'), false);
+      await page.locator('#practice-shortcuts button').filter({hasText: session.title}).click();
+      assert.equal(new URL(page.url()).searchParams.get('practice'), session.id);
+      assert.equal(await page.locator('#practice-first-attempt').inputValue(), 'Unsaved draft for routing check');
+      const other = data.paths.find(p => p.id !== session.pathId);
+      url.searchParams.set('path', other.id);
+      await page.goto(url.href, {waitUntil:'networkidle'});
+      assert.equal(await page.locator('#practice-detail').isVisible(), false);
+      assert.equal(await page.locator('#route-message').isVisible(), true);
+      pass('Practice link, writing reference, draft recovery and wrong-path rejection: ' + session.id);
+    }
     await page.goto(preview, {waitUntil:'networkidle'});
     assert.equal(await page.getByRole('link',{name:'Browse tasks'}).evaluate(e=>e.href),new URL('/task-library/',target.origin).href);
     const fallbackPage=await context.newPage();

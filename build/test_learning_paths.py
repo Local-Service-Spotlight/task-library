@@ -93,7 +93,8 @@ class LearningPaths(unittest.TestCase):
     def test_agency_reading_preserves_prior_catalog_and_practice(self):
         materials = self.source["teachingMaterials"]
         catalog = {"teachingMaterials": [m for m in materials if m["id"] != "how-agencies-win"],
-                   "practiceSessions": self.source["practiceSessions"]}
+                   "practiceSessions": [s for s in self.source["practiceSessions"]
+                                        if s["id"] != "agency-account-review"]}
         self.assertEqual(hashlib.sha256(json.dumps(catalog, sort_keys=True,
             separators=(",", ":")).encode()).hexdigest(),
             "5916700eb50905f32c47c3b0412792ae4e4e64fe6873b06236286793d695f0af")
@@ -106,7 +107,16 @@ class LearningPaths(unittest.TestCase):
         self.assertEqual(article["url"], "https://dennisyu.com/how-agencies-win/")
         self.assertEqual(article["verification"]["sha256"],
             "cdfc5d3b77175dbed3bd243ec40ae112c6eefe1615bc3d112fa412e1bdab070c")
-        self.assertNotIn(article["id"], [mid for s in projected["practiceSessions"] for mid in s["materialIds"]])
+        practice, = [s for s in projected["practiceSessions"] if article["id"] in s["materialIds"]]
+        self.assertEqual(practice["id"], "agency-account-review")
+        self.assertEqual(practice["pathId"], "digital-agency")
+        self.assertEqual(practice["materialIds"], [article["id"]])
+        self.assertEqual(practice["minutes"], 20)
+        self.assertEqual([i for i, step in enumerate(practice["steps"]) if step["materialIds"]], [3])
+        self.assertEqual(practice["steps"][3]["materialIds"], [article["id"]])
+        self.assertEqual(len(practice["steps"]), 6)
+        for label in ("First attempt", "Check notes", "Revised output", "One owned next step"):
+            self.assertIn(label, " ".join(s["instruction"] for s in practice["steps"]))
 
     def test_no_private_fields_or_raw_body(self):
         t = self.data["categories"][0]["tasks"][0]

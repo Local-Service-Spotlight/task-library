@@ -108,6 +108,9 @@
       return item;
     }));
     $('practice-deliverable').textContent = session.deliverable;
+    $('practice-reference').open = false;
+    $('practice-inputs').replaceChildren(...session.steps.slice(0, 2).map(step =>
+      node('p', 'practice-instruction', step.instruction)));
     listInto('practice-checks', strings(session.checks));
     const prior = state.practiceDrafts.get(session.id);
     for (const [key, field] of Object.entries(practiceFields)) $(field).value = prior?.draft[key] || '';
@@ -120,11 +123,27 @@
     const materials = pathMaterials();
     $('path-materials').replaceChildren(...(materials.length ? materials.map(materialCard) : [node('p', 'muted', 'No additional materials are connected to this path yet. Its public task guides remain available above.')]));
     const sessions = (state.data.practiceSessions || []).filter(session => session.pathId === state.path.id);
+    $('practice-shortcuts').replaceChildren(...sessions.map(session => {
+      const button = node('button', 'button secondary', 'Practice · ' + session.minutes + ' min · ' + session.title);
+      button.type = 'button';
+      button.addEventListener('click', () => openPractice(session.id, true));
+      return button;
+    }));
     $('practice-section').hidden = !sessions.length;
     const placeholder = node('option', '', 'Choose a complete practice example');
     placeholder.value = '';
     $('practice-choice').replaceChildren(placeholder, ...sessions.map(session => { const option = node('option', '', session.title); option.value = session.id; return option; }));
     choosePractice('');
+  }
+  function openPractice(id, jump = false) {
+    choosePractice(id);
+    const url = pathURL(state.path.id);
+    if (state.practice) url.searchParams.set('practice', state.practice.id);
+    window.history.replaceState({}, '', url);
+    if (jump && state.practice) {
+      $('practice-choice').focus({preventScroll: true});
+      $('practice-section').scrollIntoView();
+    }
   }
   function checkMaterialRefs(refs) {
     if (!Array.isArray(refs) || refs.length > 1000) throw new Error('Invalid material references.');
@@ -189,7 +208,7 @@
       }
       choosePath(session.pathId);
       state.practiceDrafts.set(session.id, { draft, warnings, provenance });
-      choosePractice(session.id);
+      openPractice(session.id);
       $('practice-message').textContent = 'Practice record reopened using the current library recipe and material links. Your first attempt, check notes, revised output, and next step are preserved.';
       $('practice-choice').focus();
     } catch (error) { $('practice-message').textContent = 'Practice not imported: ' + (error instanceof Error ? error.message : 'Invalid practice file.'); }
@@ -253,6 +272,7 @@
   function pathURL(id) {
     const url = new URL(window.location.href);
     url.searchParams.set('path', id);
+    url.searchParams.delete('practice');
     return url;
   }
   function choosePath(id, updateRoute = true, moveFocus = false) {
@@ -306,6 +326,14 @@
     renderOptions();
     renderPathMaterials();
     updateSummary();
+    const requested = !updateRoute && new URL(window.location.href).searchParams.get('practice');
+    if (requested) {
+      openPractice(requested, true);
+      if (!state.practice) {
+        $('route-message').textContent = 'That practice is not available on this path. No other practice was selected.';
+        $('route-message').hidden = false;
+      }
+    }
     if (moveFocus) $('path-title').focus();
   }
   function renderLessons(focusSlug, focusDirection) {
@@ -469,7 +497,7 @@
       title.textContent = slide.step.title;
       const links = node('div', 'slide-links');
       for (const material of strings(slide.step.materialIds).map(materialFor).filter(Boolean)) appendLink(links, material.title + ' ↗', safeLink(material.url));
-      children.push(node('p', 'eyebrow', 'Follow the source · keep your work'), title, node('p', '', slide.step.instruction), links);
+      children.push(node('p', 'eyebrow', 'Follow the source · keep your work'), title, node('p', 'practice-instruction', slide.step.instruction), links);
     } else if (slide.kind === 'practice-check') {
       title.textContent = 'Check, save, and reopen';
       const checks = node('ul');
@@ -586,7 +614,7 @@
   });
   $('download-session').addEventListener('click', downloadPlan);
   $('material-kind').addEventListener('change', renderCatalog);
-  $('practice-choice').addEventListener('change', () => choosePractice($('practice-choice').value));
+  $('practice-choice').addEventListener('change', () => openPractice($('practice-choice').value));
   for (const id of Object.values(practiceFields)) $(id).addEventListener('input', updatePractice);
   $('download-practice').addEventListener('click', downloadPractice);
   $('present-practice').addEventListener('click', startPracticePresentation);
