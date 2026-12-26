@@ -130,6 +130,20 @@ playback and captions remain untested. Current platform rules and spending
 approval still apply. This brings the selected catalog to eight source links,
 not eight completed courses or a complete inventory.
 
+The ninth source is [How Agencies Win](https://dennisyu.com/how-agencies-win/),
+an optional public article by Dennis Yu. In **Run a digital marketing agency**,
+use it alongside **Marketing, Operations, Finance**. After choosing a fictional
+case, read sections 1, 3, 7 and 9 in order. In the Operations row, distinguish
+evidence of delivery from dated buyer feedback. Mark missing evidence instead
+of inferring satisfaction, demand or profit. Keep the same three-function map
+and choose one supported constraint, a next action, an owner and a check.
+
+This is a participant reading for the original agency audience. It opens the
+publisher's web page; it has no separate download, media requirement, instructor
+key or offline companion. The plan records the source ID and checked HTML hash,
+not a copy of the page. No permission to repackage it for other audiences is
+implied. The existing practice session and paired-edition rules are unchanged.
+
 `build/packs.json` also owns `teachingMaterials` and `practiceSessions`.
 `build/teaching_materials.py` validates allowed fields, public hosts, access
 tiers, source checksums and cross-references. A public practice session cannot
@@ -159,7 +173,7 @@ establish learner mastery, campaign results, course access or teacher acceptance
 ## Register more existing assets
 
 Keep the existing master and paired participant/instructor release workflow.
-Before attaching an existing deck, recording, exercise or course segment, resolve:
+Before attaching an existing article, deck, recording, exercise or course segment, resolve:
 
 - canonical owner/source revision and exact asset hash;
 - permitted audience and public/protected access tier, rights and reusable scope;

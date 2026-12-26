@@ -15,7 +15,8 @@ const results = {checks: [], screenshots: [], errors: [], outboundRequests: []};
 function pass(name) { results.checks.push({name, result:'PASS'}); }
 async function main() {
   fs.mkdirSync(qa, {recursive:true});
-  const browser = await chromium.launch({headless:true, args:['--mute-audio']});
+  const browser = await chromium.launch({headless:true, args:['--mute-audio'],
+    ...(process.env.PLAYWRIGHT_CHANNEL ? {channel:process.env.PLAYWRIGHT_CHANNEL} : {})});
   try {
     const context = await browser.newContext({viewport:{width:1280,height:900},acceptDownloads:true});
     await context.addInitScript(() => {document.addEventListener('play', e => { if (e.target instanceof HTMLMediaElement) {e.target.muted=true;e.target.volume=0;e.target.pause();}}, true);});
@@ -194,8 +195,11 @@ async function main() {
         if (material.kind === 'recording') assert((await card.textContent()).includes('Nothing is played here'));
       }
       assert.equal(await page.locator('iframe,video,audio').count(),0);
-      await page.locator('#material-kind').selectOption('course');
-      assert.equal(await page.locator('#catalog-materials .material-card').count(),data.materials.filter(material=>material.kind==='course').length);
+      for (const kind of ['course','article']) {
+        await page.locator('#material-kind').selectOption(kind);
+        assert.deepEqual(await page.locator('#catalog-materials .material-card').evaluateAll(cards=>cards.map(card=>card.dataset.material)),
+          data.materials.filter(material=>material.kind===kind).map(material=>material.id));
+      }
       await page.locator('#material-kind').selectOption('all');
       pass('Connected materials resolve only catalog links with access/version labels, no media embeds, and type filtering');
       await page.goto(preview+'?path='+data.paths[0].id,{waitUntil:'networkidle'});

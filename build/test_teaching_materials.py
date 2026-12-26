@@ -17,6 +17,12 @@ class MaterialsTests(unittest.TestCase):
                         "deliverable": "Saved files", "checks": ["Fictional inputs only"], "sourceVersion": "1"}
         self.source = {"teachingMaterials": [self.material], "practiceSessions": [self.session]}
 
+    def test_article_cannot_be_a_protected_course_entry(self):
+        self.material.update(kind="article", access="protected-entry",
+                             url="https://blitzmetrics.com/ntf/")
+        with self.assertRaisesRegex(ValueError, "protected entry"):
+            tm.compose(self.source, self.paths)
+
     def test_valid_and_stable_recipe_hash(self):
         a, b = tm.compose(self.source, self.paths)
         self.assertEqual(a, [self.material])

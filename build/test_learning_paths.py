@@ -90,12 +90,23 @@ class LearningPaths(unittest.TestCase):
         self.assertIn("allowed(lesson, ['slug', 'title', 'contentSha256', 'taskLibraryUrl', 'article', 'sourceStatus'])", source)
         self.assertNotIn("supplementalExampleUrls:", source)
 
-    def test_historical_case_does_not_change_material_catalog(self):
-        catalog = {"teachingMaterials": self.source["teachingMaterials"],
+    def test_agency_reading_preserves_prior_catalog_and_practice(self):
+        materials = self.source["teachingMaterials"]
+        catalog = {"teachingMaterials": [m for m in materials if m["id"] != "how-agencies-win"],
                    "practiceSessions": self.source["practiceSessions"]}
         self.assertEqual(hashlib.sha256(json.dumps(catalog, sort_keys=True,
             separators=(",", ":")).encode()).hexdigest(),
             "5916700eb50905f32c47c3b0412792ae4e4e64fe6873b06236286793d695f0af")
+
+        projected = lp.compose(self.data, self.source)
+        article, = [m for m in projected["materials"] if m["id"] == "how-agencies-win"]
+        self.assertEqual(article["kind"], "article")
+        self.assertEqual(article["access"], "public")
+        self.assertEqual(article["pathIds"], ["digital-agency"])
+        self.assertEqual(article["url"], "https://dennisyu.com/how-agencies-win/")
+        self.assertEqual(article["verification"]["sha256"],
+            "cdfc5d3b77175dbed3bd243ec40ae112c6eefe1615bc3d112fa412e1bdab070c")
+        self.assertNotIn(article["id"], [mid for s in projected["practiceSessions"] for mid in s["materialIds"]])
 
     def test_no_private_fields_or_raw_body(self):
         t = self.data["categories"][0]["tasks"][0]
