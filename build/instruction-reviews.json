@@ -2503,15 +2503,39 @@
       }
     },
     "run-content-factory-on-any-engine": {
-      "source_sha256": "c5f549606d0ae02f925a264f5d9f91074a4fdd40c9156227f4f2d8e44f858494",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "ccd252a416083c4a743da591edc7e756a83d2456cd5d06b7816ab1728ddbf275",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "b8e736de481a3a7b1a302342bc5790beffc4e6967a49174fc7eead11022b087e",
+      "reviewed_at": "2026-12-27",
+      "reviewer": "Codex source review",
+      "scope": "Instruction text, prerequisites, public case sources and delivery boundaries only. Execution results and article certifications remain separate.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "unknown",
+            "reason": "The opening explains how to turn a real recording into useful work and introduces a visible step sequence. Readability is diagnostic. Render acceptance is separate.",
+            "evidence": "“Use the tools you have to turn real work into content people can trust. This guide shows the steps and the files each person or tool needs next. Start with one real source and the result you want to make.” Approximate Flesch-Kincaid grade 3.2 from 40 words, 46 estimated syllables and three sentences. The example follows the introduction."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The agent can start from an existing recording and finish the permitted work without creating another job.",
+            "evidence": "The interview section separates source matching, editorial choices, publication checks and prior sharing. The setup instructions distinguish access and observed results from optional automation."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The instructions point to the original lesson and the next task.",
+            "evidence": "Checked the two Chris Mechanic anchors and resolved the referenced task slugs against the published library. Both Josh Collier articles identify the respective hosts and contain different video links."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The worked example can be checked against the original pages.",
+            "evidence": "The Josh Collier Show article links five Shorts. The Coach Yu Show article places Dennis in the host role."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Each unfinished step stays with the existing owner and carries destination evidence.",
+            "evidence": "The four stages transfer rights, checked outputs, exact destinations and measured results. Blocked work stays separate."
+          }
+        }
       }
     },
     "show-whats-working-and-what-isnt": {
@@ -4054,15 +4078,39 @@
       }
     },
     "repurpose-videos-into-blog-posts-via-content-factory": {
-      "source_sha256": "ba818a05556fff28cc08a41a5835ed6c9aae5131e4b15587ed1c1988eee47b0c",
-      "reviewed_at": "2026-10-13",
-      "reviewer": "Codex incremental destination review with independent GPT-6 Luna review",
-      "scope": "Instructions, source checks, teaching example and handoff reviewed. Real-run evidence and article certification remain separate. Destination-only revision: existing prose and check verdicts retained after exact diff inspection; current Content Factory target and relationship checked. https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md",
-      "incrementalReview": {
-        "beforeSourceSha256": "377e95adfad0a0acc23f667749d403a0711c062983d523420b89c0e97e7e6293",
-        "previousReviewDate": "2026-09-06",
-        "change": "Only the Content Factory teaching URL changed; no step, example, opening, status or acceptance changed.",
-        "review": "https://github.com/Local-Service-Spotlight/task-library/blob/main/reviews/content-factory-link-2026-10-13.md"
+      "source_sha256": "44d6db120229e91c4761f84541b7216dc39682b0d8122f82792420d80892e2d8",
+      "reviewed_at": "2026-12-27",
+      "reviewer": "Codex source review",
+      "scope": "Instruction text, prerequisites, public case sources and delivery boundaries only. Execution results and article certifications remain separate.",
+      "standards": {
+        "version": 1,
+        "checks": {
+          "opening": {
+            "state": "unknown",
+            "reason": "The opening explains how to turn a real recording into useful work and introduces a visible step sequence. Readability is diagnostic. Render acceptance is separate.",
+            "evidence": "“Use one real answer to help a reader solve a problem. Show the clip next to the step they can try. For each interview, check what is live first so you only do the work that is left.” Approximate Flesch-Kincaid grade 3.0 from 38 words, 44 estimated syllables and three sentences. The example follows the introduction."
+          },
+          "recipe": {
+            "state": "pass",
+            "reason": "The agent can start from an existing recording and finish the permitted work without creating another job.",
+            "evidence": "The interview section separates source matching, editorial choices, publication checks and prior sharing. The setup instructions distinguish access and observed results from optional automation."
+          },
+          "links": {
+            "state": "pass",
+            "reason": "The instructions point to the original lesson and the next task.",
+            "evidence": "Checked the two Chris Mechanic anchors and resolved the referenced task slugs against the published library. The source link starts at 30:48. The pricing Short opens with a title about counting your own hours."
+          },
+          "evidence": {
+            "state": "pass",
+            "reason": "The worked example can be checked against the original pages.",
+            "evidence": "The article preserves the sales qualification and the pricing calculation. The repair example remains explicitly fictional."
+          },
+          "handoff": {
+            "state": "pass",
+            "reason": "Each unfinished step stays with the existing owner and carries destination evidence.",
+            "evidence": "The clip task gets accepted excerpts and the verified article URL. The linking task checks paths to the maintained site."
+          }
+        }
       }
     },
     "run-thank-you-machine-for-every-interaction": {

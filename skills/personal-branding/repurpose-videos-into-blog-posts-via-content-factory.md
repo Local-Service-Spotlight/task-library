@@ -9,11 +9,28 @@ status: needs-work
 
 # Repurpose videos into blog posts via Content Factory
 
-Make a clear page from a real video. This guide keeps your real voice and proof while making the lesson clear. Start with one checked recording and the reader it should help.
+Use one real answer to help a reader solve a problem. Show the clip next to the step they can try. For each interview, check what is live first so you only do the work that is left.
 
-**The path:** Real recording → Checked transcript → Useful article → Reviewed release
+**The path:** Find the source → Check the lesson → Link article and clips → Verify and share
 
 **Start when:** A permitted usable recording needs a source-backed article on the person’s maintained site.
+
+## Start every interview here
+
+Run this on a new recording or when you find an unfinished interview. [See the real Chris Mechanic case with screenshots](https://dennisyu.com/how-chris-mechanic-grew-webmechanix/#content-factory-case-study) and [copy the seven-step brief](https://dennisyu.com/how-chris-mechanic-grew-webmechanix/#interview-checklist).
+
+> Find the original and the work already done. Pick one question a reader needs answered. Show what the guest said, where to find it and what to try. Finish each missing piece within your authority. Return the verified links, screenshots, exceptions and who owns the next action.
+
+| Stage | What to do | Evidence to keep |
+|---|---|---|
+| Produce | Match original ID, speaker, company and date. Check the inventory, current owner, existing article, clips, rights and holds. A mention alone is insufficient. | Original link, dates, permitted uses and one existing job. Separate host and guest rights. |
+| Process | Keep the question and any words that limit the claim. Check the full answer, audio levels, cuts, names, numbers and captions. Use an authentic frame and chapters. | One row per answer with source time, in and out points, qualifier, clip and article heading. |
+| Post | Add the reel near the top, each Short beside its lesson, and the full interview with a direct link for every player. Link back from video descriptions. Set the original as each Short’s related video when supported. | Saved originals, approved account, release owner and restore path. Independent review, then verified public links and dated screenshots. |
+| Promote | Search prior sends and posts by guest, company, video ID and URL. Honor a specific contribution. Share a useful exercise only if missing and authorized. | Read back the actual message or post privately. Record delivery separately from response. Never expose member details. |
+
+**Example.** At [30:48 Chris explains how to count your own time](https://www.youtube.com/watch?v=qp4FgybHuBQ&t=1848s). Place the [pricing Short](https://www.youtube.com/shorts/Kg8pFc0rvFA) beside the calculation. Ask the reader to price their last job again with their own hours included. The sales clip keeps “We got lucky” because removing it changes the lesson. Make only as many clips as the answers support.
+
+**When you find a gap**, search before creating a new page. A blank cell can mean the link was never recorded. Check older unfinished interviews on the existing intake run even when no new video arrived. Keep one owner and one run per original. Pause only affected work for a hold, unclear rights, an uncertain send or conflicting versions. Keep the candidate and identify the next safe action. Honor a request for a draft or review only.
 
 ## Inputs
 
@@ -29,7 +46,7 @@ Make a clear page from a real video. This guide keeps your real voice and proof 
 4. Write a clear article with title under 60 characters, concise meta description under 160, useful headings and short active paragraphs. Preserve the person’s authentic first-person account and named credited quotes. Include relevant credibility proof; do not rewrite a lived example into generic advice or a claim the speaker never made.
 5. Place meaningful real media or a source-backed diagram with the short opening and embed the source video where permitted and useful. Check captions, source identity and responsive layout silently with volume zero. Do not substitute an empty featured-image box for actual first-screen evidence.
 6. Use [entity linking, choosing the right home for a named person or topic](https://blitzmetrics.com/entity-linking/) for correct person, company and method destinations; retain primary proof links where they support a claim. Link the article to its real topic and relevant offer. Set author attribution to the actual author or approved source-derived author, not an arbitrary admin or invented speaker credit.
-7. Review the source, meaning, media, links, spelling and actual desktop/mobile presentation. Preserve the existing page type, builder and durable source. Save as draft or publish through the authorized rail, then check the normal public page only if release occurred.
+7. Review the source, meaning, media, links, spelling and actual desktop/mobile presentation. Preserve the existing page type, builder and durable source. Get independent review of the exact revision. Publish cleared work through the supported route without another routine approval. Respect draft-only scope. Reopen released work signed out at 1280 × 800 and 390 × 844. Check the first screen, images, captions, overflow and every link. Confirm each player advances only after muting and setting volume to zero. If silence cannot be verified, use static evidence and mark playback untested. Check the written lesson and direct links with JavaScript off.
 8. Save transcript/source links, exact draft or public revision, review results and remaining actions in the existing content record. Hand real sources and accepted excerpts to the clip task; writing an article does not mean its social derivatives or promotion have run.
 
 ## Definition of done (QA checklist)
@@ -41,6 +58,10 @@ Quality assurance (QA) means checking the actual result against its agreed requi
 - [ ] Saved/released states, true author and durable source are recorded accurately.
 - [ ] The exact output, source revision, reviewer evidence and remaining owner action are saved.
 - [ ] For any reader-facing output, the short grade-five opening states the reader’s useful outcome and supporting method or proof. The body delivers that promise; a useful authentic visual appears in the first screen. Retain exact text and quoted reviewer evidence.
+
+## Close the loop
+
+For the original, article, reel, each Short, captions, links and each approved channel, record the state, date, exact evidence, owner and next action. Distinguish prepared, verified live, already shared, held, unknown and inapplicable with a reason. A test start cannot establish full audio quality. Use the existing 30- and 90-day checks to compare like periods for search, viewing and qualified inquiries. Keep unavailable data unknown and private metrics internal.
 
 ## Example(s)
 
