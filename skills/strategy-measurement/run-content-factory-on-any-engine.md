@@ -15,6 +15,21 @@ Use the tools you have to turn real work into content people can trust. This gui
 
 **Start when:** One recording or source set needs a coordinated Content Factory plan using the operator’s actual tools.
 
+## When the source is an interview
+
+Use the [interview recipe](https://local-service-spotlight.github.io/task-library/?task=repurpose-videos-into-blog-posts-via-content-factory#task-repurpose-videos-into-blog-posts-via-content-factory) for every new or unfinished interview within the assignment. See [what we made with Chris Mechanic](https://dennisyu.com/how-chris-mechanic-grew-webmechanix/#content-factory-case-study) and [copy the brief](https://dennisyu.com/how-chris-mechanic-grew-webmechanix/#interview-checklist). The [Content Factory skill](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/skills/content-factory/SKILL.md) includes the same steps and an optional check for missing article and source links.
+
+1. Match the original ID, guest and date. Check the current page, video links, sent items and authorized community posts before creating anything. A blank row does not mean an interview is unpublished.
+2. Keep the question, timecode and any qualification with each answer. Check captions, names, sound and edits. Place the reel near the top, each useful clip beside the lesson, and the original with a direct link. Link back from each eligible video.
+3. Preserve originals and the restore path. Have a second reviewer check the exact work. Finish authorized steps, respect private or draft scope, and keep each blocked item with its owner. Reopen the release signed out on desktop and phone. Verify direct links without JavaScript. Mute and set volume to zero before playback or mark it untested.
+4. Thank the guest for a specific lesson only where authorized and still needed. Save the links, dated screenshots, limits and next action in the existing job. Use the existing 30- and 90-day checks. Never count a missing report as zero.
+
+### Would you file these as one interview?
+
+Josh Collier and Dennis Yu recorded two conversations. On [The Josh Collier Show](https://blitzmetrics.com/how-google-ai-decide-who-you-are/), Josh asked Dennis how search systems decide who you are. That article links the full exchange and five Shorts. On [The Coach Yu Show](https://blitzmetrics.com/how-do-i-use-ai-to-stand-out-in-a-crowded-field-josh-collier/), Dennis asked Josh how to stand out with work he already had.
+
+Try this with your last two recordings. Cover the guest names and write down the host, the original link and the question each recording answers. Keep separate records when the exchanges differ. If a second link is a podcast copy of the same exchange, keep both links with one record. Before you order new clips, open the article and check which answers already have one.
+
 ## Inputs
 
 - One real recording or source set, use rights, goal, audience and owned page map.
