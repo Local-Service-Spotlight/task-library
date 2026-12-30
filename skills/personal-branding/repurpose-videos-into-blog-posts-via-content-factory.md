@@ -9,7 +9,7 @@ status: needs-work
 
 # Repurpose videos into blog posts via Content Factory
 
-Use one real answer to help a reader solve a problem. Show the clip next to the step they can try. For each interview, check what is live first so you only do the work that is left.
+Use a real answer to help a reader solve a problem. In the [Content Factory](https://localservicespotlight.com/content-factory/) Process stage, put the clip beside a step to try. Check what is live before making more.
 
 **The path:** Find the source → Check the lesson → Link article and clips → Verify and share
 
