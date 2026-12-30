@@ -2503,37 +2503,37 @@
       }
     },
     "run-content-factory-on-any-engine": {
-      "source_sha256": "b8e736de481a3a7b1a302342bc5790beffc4e6967a49174fc7eead11022b087e",
-      "reviewed_at": "2026-12-27",
-      "reviewer": "Codex source review",
-      "scope": "Instruction text, prerequisites, public case sources and delivery boundaries only. Execution results and article certifications remain separate.",
+      "source_sha256": "1ef3dec529029ca7853d05cbf497d347a83e88e4ec748e02b0ec88b504b7e07c",
+      "reviewed_at": "2026-12-30",
+      "reviewer": "Codex task-library instruction reviewer",
+      "scope": "Fresh exact-source review of the five instruction requirements only. Public rendering, live-site availability beyond cited source checks, article certification, contributor status and task execution are separate and not claimed.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "unknown",
-            "reason": "The opening explains how to turn a real recording into useful work and introduces a visible step sequence. Readability is diagnostic. Render acceptance is separate.",
-            "evidence": "“Use the tools you have to turn real work into content people can trust. This guide shows the steps and the files each person or tool needs next. Start with one real source and the result you want to make.” Approximate Flesch-Kincaid grade 3.2 from 40 words, 46 estimated syllables and three sentences. The example follows the introduction."
+            "reason": "The opening states a reader benefit, links the maintained Content Factory guide in sentence two and stays at grade-five readability. First-screen visual and layout remain unverified.",
+            "evidence": "“Use one source to make content readers can trust. Follow the [Content Factory](https://localservicespotlight.com/content-factory/) from source to checked result. Start with what readers need and the proof you have.” The opening has three sentences and a Flesch–Kincaid grade estimate below five; no rendered screenshot for these final bytes was inspected."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The agent can start from an existing recording and finish the permitted work without creating another job.",
-            "evidence": "The interview section separates source matching, editorial choices, publication checks and prior sharing. The setup instructions distinguish access and observed results from optional automation."
+            "reason": "The trigger, inputs, ordered work, boundaries, acceptance evidence and receiving owner are explicit enough for another worker to follow.",
+            "evidence": "The recipe has source, access and scope inputs; ordered Produce/Process/Post/Promote/learn steps; a single-owner and single-writer constraint; a proof-first tutorial pattern; a release/article scoreboard; and a real-run record. External work remains under its own authority."
           },
           "links": {
-            "state": "pass",
-            "reason": "The instructions point to the original lesson and the next task.",
-            "evidence": "Checked the two Chris Mechanic anchors and resolved the referenced task slugs against the published library. Both Josh Collier articles identify the respective hosts and contain different video links."
+            "state": "unknown",
+            "reason": "Internal Task Library destinations resolve and the maintained guide is linked in the opening. Current public rendering and live availability remain outside this instruction-only review.",
+            "evidence": "Four linked Task Library slugs resolve in the current registry. The maintainer-supplied guide-links audit covers 37 Markdown destinations, but this instruction review did not independently establish current public rendering or all live destinations."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The worked example can be checked against the original pages.",
-            "evidence": "The Josh Collier Show article links five Shorts. The Coach Yu Show article places Dennis in the host role."
+            "reason": "The examples preserve source-backed claims and label teaching-only material; actual-run and publication claims remain separate.",
+            "evidence": "The Josh Collier examples are unchanged from the prior exact-source review; the retrieved Coach Yu article identifies Dennis as interviewer. The new batch example is explicitly fictional, and the guide does not call it an execution or public result."
           },
           "handoff": {
             "state": "pass",
-            "reason": "Each unfinished step stays with the existing owner and carries destination evidence.",
-            "evidence": "The four stages transfer rights, checked outputs, exact destinations and measured results. Blocked work stays separate."
+            "reason": "The completed artifact, receiving function and remaining owner action are named; held work remains scoped.",
+            "evidence": "The guide passes source files, rights and checked outputs between stages, sends measured results to the existing weekly MAA report, and keeps blocked work with its owner."
           }
         }
       }
@@ -4078,37 +4078,37 @@
       }
     },
     "repurpose-videos-into-blog-posts-via-content-factory": {
-      "source_sha256": "44d6db120229e91c4761f84541b7216dc39682b0d8122f82792420d80892e2d8",
-      "reviewed_at": "2026-12-27",
-      "reviewer": "Codex source review",
-      "scope": "Instruction text, prerequisites, public case sources and delivery boundaries only. Execution results and article certifications remain separate.",
+      "source_sha256": "4e38d3a7e9ff240a621fbc249906337ca9d701fab43be6581343b4f92e799754",
+      "reviewed_at": "2026-12-30",
+      "reviewer": "Codex task-library instruction reviewer",
+      "scope": "Fresh exact-source review of the five instruction requirements only. Public rendering, live-site availability beyond cited source checks, article certification, contributor status and task execution are separate and not claimed.",
       "standards": {
         "version": 1,
         "checks": {
           "opening": {
             "state": "unknown",
-            "reason": "The opening explains how to turn a real recording into useful work and introduces a visible step sequence. Readability is diagnostic. Render acceptance is separate.",
-            "evidence": "“Use one real answer to help a reader solve a problem. Show the clip next to the step they can try. For each interview, check what is live first so you only do the work that is left.” Approximate Flesch-Kincaid grade 3.0 from 38 words, 44 estimated syllables and three sentences. The example follows the introduction."
+            "reason": "The opening states a reader benefit, links the maintained Content Factory guide in sentence two and stays at grade-five readability. First-screen visual and layout remain unverified.",
+            "evidence": "“Use a real answer to help a reader solve a problem. In the [Content Factory](https://localservicespotlight.com/content-factory/) Process stage, put the clip beside a step to try. Check what is live before making more.” The opening has three sentences and a Flesch–Kincaid grade estimate below five; no rendered screenshot for these final bytes was inspected."
           },
           "recipe": {
             "state": "pass",
-            "reason": "The agent can start from an existing recording and finish the permitted work without creating another job.",
-            "evidence": "The interview section separates source matching, editorial choices, publication checks and prior sharing. The setup instructions distinguish access and observed results from optional automation."
+            "reason": "The trigger, inputs, ordered work, boundaries, acceptance evidence and receiving owner are explicit enough for another worker to follow.",
+            "evidence": "Inputs, eight ordered steps, independent parallel deliverables, one accountable owner per deliverable and one guarded writer per canonical URL are stated. It includes rights/hold boundaries, per-row proof states, a done checklist and no unattended schedule claim."
           },
           "links": {
-            "state": "pass",
-            "reason": "The instructions point to the original lesson and the next task.",
-            "evidence": "Checked the two Chris Mechanic anchors and resolved the referenced task slugs against the published library. The source link starts at 30:48. The pricing Short opens with a title about counting your own hours."
+            "state": "unknown",
+            "reason": "Internal Task Library destinations resolve and the maintained guide is linked in the opening. Current public rendering and live availability remain outside this instruction-only review.",
+            "evidence": "Six linked Task Library slugs resolve in the current registry. The maintainer-supplied guide-links audit covers 37 Markdown destinations, but this instruction review did not independently establish current public rendering or all live destinations."
           },
           "evidence": {
             "state": "pass",
-            "reason": "The worked example can be checked against the original pages.",
-            "evidence": "The article preserves the sales qualification and the pricing calculation. The repair example remains explicitly fictional."
+            "reason": "The examples preserve source-backed claims and label teaching-only material; actual-run and publication claims remain separate.",
+            "evidence": "The Chris pricing example and its source timecode/Short are unchanged from the prior exact-source review; the repair example remains explicitly fictional. The new scoreboard examples are also explicitly fictional, and verified-live requires exact destination evidence."
           },
           "handoff": {
             "state": "pass",
-            "reason": "Each unfinished step stays with the existing owner and carries destination evidence.",
-            "evidence": "The clip task gets accepted excerpts and the verified article URL. The linking task checks paths to the maintained site."
+            "reason": "The completed artifact, receiving function and remaining owner action are named; held work remains scoped.",
+            "evidence": "Accepted excerpts and the actual article URL go to the clip task; the personal-site path task receives the new page for link checking. The scoreboard retains exceptions and next owners."
           }
         }
       }

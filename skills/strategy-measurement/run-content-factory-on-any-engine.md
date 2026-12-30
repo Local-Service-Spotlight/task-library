@@ -9,7 +9,7 @@ status: complete
 
 # Run the Content Factory with your available tools
 
-Use the tools you have to turn real work into content people can trust. This guide shows the steps and the files each person or tool needs next. Start with one real source and the result you want to make.
+Use one source to make content readers can trust. Follow the [Content Factory](https://localservicespotlight.com/content-factory/) from source to checked result. Start with what readers need and the proof you have.
 
 **The path:** Produce → Process → Post → Promote → Learn from results
 
