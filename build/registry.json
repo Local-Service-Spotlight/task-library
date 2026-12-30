@@ -1328,6 +1328,12 @@
    "article_kind": "task-recipe",
    "flag": "New reviewed source mapping; WIP. No independent execution or runtime certification claimed."
   },
+  "build-a-skin-from-a-master": {
+   "source": "local",
+   "category": "Knowledge System Maintenance",
+   "article_kind": "task-recipe",
+   "flag": "New recipe from master Appendix D; WIP. No independent execution claimed; first dry run pending."
+  },
   "publish-skill-and-task-page": {
    "source": "local",
    "category": "Knowledge System Maintenance",
