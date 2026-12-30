@@ -1,5 +1,7 @@
 # LSS Task Library
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](https://raw.githubusercontent.com/dennisyu/local-service-spotlight-skills/main/docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Use these guides to save time on work that helps your business. Pick one job and follow its steps. Use the [Task Library Dashboard](https://blitzmetrics.com/task-library-dashboard/) to find that guide, then check its result before you pass work to the next person.
 
 ```mermaid
